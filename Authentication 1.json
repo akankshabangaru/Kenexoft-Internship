@@ -1,0 +1,1770 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.03680014610290527,
+            "Prediction_Time": 0.010422706604003906,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 2.495912790298462,
+            "Prediction_Time": 0.23055648803710938,
+            "Reason": "Excellent separation. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.6089327335357666,
+            "Prediction_Time": 0.09601759910583496,
+            "Reason": "Excellent separation. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 2.5016608238220215,
+            "Prediction_Time": 0.011751413345336914,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 4.81452488899231,
+            "Prediction_Time": 0.014695167541503906,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.07037854194641113,
+            "Prediction_Time": 0.019844770431518555,
+            "Reason": "Excellent separation. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.2206945419311523,
+            "Prediction_Time": 0.0781867504119873,
+            "Reason": "Excellent separation. Heavier computation. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 8.596490144729614,
+            "Prediction_Time": 0.2856786251068115,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 4.01732063293457,
+            "Prediction_Time": 0.12001824378967285,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 0.9999999999999999,
+            "Training_Time": 21.87277388572693,
+            "Prediction_Time": 0.12321877479553223,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 2.794883966445923,
+            "Prediction_Time": 0.33942556381225586,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.52,
+            "Precision": 0.8828346456692914,
+            "Recall": 0.52,
+            "Weighted_F1": 0.5706161732398786,
+            "ROC_AUC": 0.9992364955144112,
+            "Training_Time": 0.15008783340454102,
+            "Prediction_Time": 0.0985560417175293,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.16,
+            "Precision": 0.5869373942470388,
+            "Recall": 0.16,
+            "Weighted_F1": 0.060440636474908195,
+            "ROC_AUC": 0.9681236877266655,
+            "Training_Time": 6.471012830734253,
+            "Prediction_Time": 0.30394840240478516,
+            "Reason": "Scope for improvement. Heavier computation. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Decision Tree",
+                "Random Forest",
+                "XGBoost"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Decision Tree",
+                "HistGradientBoosting",
+                "Random Forest"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Decision Tree",
+    "best_ensemble_model": "AdaBoost",
+    "final_winner": "AdaBoost",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "label",
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "benign",
+            "display": "benign"
+        },
+        {
+            "encoded": 1,
+            "raw": "false positive",
+            "display": "false positive"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "src_o3",
+            "src_o4",
+            "src_threat",
+            "dst_o3",
+            "dst_o4",
+            "dst_threat",
+            "action_e",
+            "risk_e"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 1000,
+            "anomalies": 50,
+            "normal": 950,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "Benign",
+        "risk_breakdown": {
+            "Critical": 17,
+            "High": 33,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.048745224300819956,
+            "isolation_score_max": 0.12291715995817565,
+            "isolation_score_mean": 0.04859648288828736,
+            "threat_score_mean": 79.32900000000001,
+            "confidence_mean": 10.787799999999999
+        },
+        "top_features": [
+            {
+                "feature": "src_threat",
+                "contribution_pct": 15.5
+            },
+            {
+                "feature": "dst_threat",
+                "contribution_pct": 14.9
+            },
+            {
+                "feature": "src_o3",
+                "contribution_pct": 12.8
+            },
+            {
+                "feature": "dst_o3",
+                "contribution_pct": 12.1
+            },
+            {
+                "feature": "dst_o4",
+                "contribution_pct": 12.0
+            },
+            {
+                "feature": "src_o4",
+                "contribution_pct": 11.7
+            },
+            {
+                "feature": "risk_e",
+                "contribution_pct": 10.6
+            },
+            {
+                "feature": "action_e",
+                "contribution_pct": 10.3
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Benign",
+                "anomalies": 43,
+                "total": 843,
+                "pct": 5.1
+            },
+            {
+                "attack_class": "False Positive",
+                "anomalies": 7,
+                "total": 157,
+                "pct": 4.46
+            }
+        ],
+        "records": [
+            {
+                "record_id": 15,
+                "prediction": "Benign",
+                "isolation_score": -0.0428,
+                "threat_score": 96.5,
+                "risk_level": "Critical",
+                "confidence": 34.8,
+                "reasons": [
+                    "dst_threat: High (1.98\u03c3)",
+                    "src_threat: High (1.94\u03c3)",
+                    "dst_o3: Low (1.65\u03c3)",
+                    "dst_o4: High (1.57\u03c3)",
+                    "src_o4: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 109.0,
+                "src_o4": 30.0,
+                "src_threat": 15.0,
+                "dst_o3": 9.0,
+                "dst_o4": 246.0,
+                "dst_threat": 15.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 22,
+                "prediction": "Benign",
+                "isolation_score": -0.0007,
+                "threat_score": 72.0,
+                "risk_level": "High",
+                "confidence": 0.6,
+                "reasons": [
+                    "dst_threat: High (2.26\u03c3)",
+                    "dst_o3: Low (1.23\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "src_o3: High (1.22\u03c3)",
+                    "dst_o4: Low (1.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 216.0,
+                "src_o4": 100.0,
+                "src_threat": 10.0,
+                "dst_o3": 39.0,
+                "dst_o4": 55.0,
+                "dst_threat": 16.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 78,
+                "prediction": "False Positive",
+                "isolation_score": -0.0102,
+                "threat_score": 77.5,
+                "risk_level": "High",
+                "confidence": 8.3,
+                "reasons": [
+                    "dst_o3: High (1.69\u03c3)",
+                    "dst_threat: Low (1.64\u03c3)",
+                    "dst_o4: Low (1.57\u03c3)",
+                    "src_threat: Low (1.32\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 82.0,
+                "src_o4": 169.0,
+                "src_threat": 3.0,
+                "dst_o3": 250.0,
+                "dst_o4": 18.0,
+                "dst_threat": 2.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 97,
+                "prediction": "Benign",
+                "isolation_score": -0.0067,
+                "threat_score": 75.5,
+                "risk_level": "High",
+                "confidence": 5.5,
+                "reasons": [
+                    "dst_threat: High (1.98\u03c3)",
+                    "dst_o3: High (1.67\u03c3)",
+                    "src_threat: High (1.67\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "src_o3: Low (1.16\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 39.0,
+                "src_o4": 141.0,
+                "src_threat": 14.0,
+                "dst_o3": 249.0,
+                "dst_o4": 118.0,
+                "dst_threat": 15.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 103,
+                "prediction": "Benign",
+                "isolation_score": -0.002,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "dst_o3: Low (1.72\u03c3)",
+                    "src_o3: High (1.53\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "action_e: High (1.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 239.0,
+                "src_o4": 70.0,
+                "src_threat": 15.0,
+                "dst_o3": 4.0,
+                "dst_o4": 150.0,
+                "dst_threat": 10.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 134,
+                "prediction": "False Positive",
+                "isolation_score": -0.0137,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 11.1,
+                "reasons": [
+                    "src_threat: Low (1.86\u03c3)",
+                    "src_o3: Low (1.55\u03c3)",
+                    "dst_o4: High (1.54\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "dst_threat: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 10.0,
+                "src_o4": 73.0,
+                "src_threat": 1.0,
+                "dst_o3": 88.0,
+                "dst_o4": 244.0,
+                "dst_threat": 12.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 182,
+                "prediction": "Benign",
+                "isolation_score": -0.0068,
+                "threat_score": 75.6,
+                "risk_level": "High",
+                "confidence": 5.5,
+                "reasons": [
+                    "dst_threat: Low (2.2\u03c3)",
+                    "dst_o3: High (1.69\u03c3)",
+                    "dst_o4: High (1.38\u03c3)",
+                    "src_o3: High (1.32\u03c3)",
+                    "src_threat: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 223.0,
+                "src_o4": 176.0,
+                "src_threat": 3.0,
+                "dst_o3": 250.0,
+                "dst_o4": 232.0,
+                "dst_threat": 0.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 183,
+                "prediction": "Benign",
+                "isolation_score": -0.0115,
+                "threat_score": 78.3,
+                "risk_level": "High",
+                "confidence": 9.4,
+                "reasons": [
+                    "src_threat: High (1.67\u03c3)",
+                    "dst_o3: Low (1.65\u03c3)",
+                    "src_o4: High (1.62\u03c3)",
+                    "dst_o4: High (1.31\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 199.0,
+                "src_o4": 245.0,
+                "src_threat": 14.0,
+                "dst_o3": 9.0,
+                "dst_o4": 227.0,
+                "dst_threat": 12.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 202,
+                "prediction": "Benign",
+                "isolation_score": -0.0085,
+                "threat_score": 76.6,
+                "risk_level": "High",
+                "confidence": 7.0,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "src_o4: High (1.65\u03c3)",
+                    "dst_o4: Low (1.31\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "action_e: Low (0.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 178.0,
+                "src_o4": 247.0,
+                "src_threat": 15.0,
+                "dst_o3": 195.0,
+                "dst_o4": 37.0,
+                "dst_threat": 10.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 210,
+                "prediction": "Benign",
+                "isolation_score": -0.0172,
+                "threat_score": 81.6,
+                "risk_level": "Critical",
+                "confidence": 14.0,
+                "reasons": [
+                    "src_threat: Low (2.13\u03c3)",
+                    "dst_threat: High (1.7\u03c3)",
+                    "dst_o3: Low (1.54\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "dst_o4: Low (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 180.0,
+                "src_o4": 184.0,
+                "src_threat": 0.0,
+                "dst_o3": 17.0,
+                "dst_o4": 47.0,
+                "dst_threat": 14.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 219,
+                "prediction": "Benign",
+                "isolation_score": -0.0079,
+                "threat_score": 76.2,
+                "risk_level": "High",
+                "confidence": 6.5,
+                "reasons": [
+                    "src_o3: High (1.72\u03c3)",
+                    "dst_o4: Low (1.43\u03c3)",
+                    "src_threat: Low (1.32\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "dst_threat: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 253.0,
+                "src_o4": 136.0,
+                "src_threat": 3.0,
+                "dst_o3": 208.0,
+                "dst_o4": 28.0,
+                "dst_threat": 12.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 227,
+                "prediction": "Benign",
+                "isolation_score": -0.0038,
+                "threat_score": 73.8,
+                "risk_level": "High",
+                "confidence": 3.1,
+                "reasons": [
+                    "src_threat: Low (2.13\u03c3)",
+                    "dst_o3: High (1.65\u03c3)",
+                    "src_o3: Low (1.41\u03c3)",
+                    "src_o4: Low (1.21\u03c3)",
+                    "action_e: High (1.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 20.0,
+                "src_o4": 40.0,
+                "src_threat": 0.0,
+                "dst_o3": 247.0,
+                "dst_o4": 116.0,
+                "dst_threat": 11.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 249,
+                "prediction": "Benign",
+                "isolation_score": -0.0248,
+                "threat_score": 86.0,
+                "risk_level": "Critical",
+                "confidence": 20.1,
+                "reasons": [
+                    "src_threat: High (2.21\u03c3)",
+                    "dst_o3: High (1.74\u03c3)",
+                    "dst_o4: Low (1.42\u03c3)",
+                    "src_o3: High (1.4\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 229.0,
+                "src_o4": 103.0,
+                "src_threat": 16.0,
+                "dst_o3": 254.0,
+                "dst_o4": 29.0,
+                "dst_threat": 9.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 250,
+                "prediction": "Benign",
+                "isolation_score": -0.0163,
+                "threat_score": 81.1,
+                "risk_level": "Critical",
+                "confidence": 13.2,
+                "reasons": [
+                    "src_threat: Low (1.86\u03c3)",
+                    "src_o4: High (1.55\u03c3)",
+                    "dst_o3: Low (1.54\u03c3)",
+                    "dst_threat: High (1.42\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 211.0,
+                "src_o4": 240.0,
+                "src_threat": 1.0,
+                "dst_o3": 17.0,
+                "dst_o4": 102.0,
+                "dst_threat": 13.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 259,
+                "prediction": "Benign",
+                "isolation_score": -0.0162,
+                "threat_score": 81.0,
+                "risk_level": "Critical",
+                "confidence": 13.2,
+                "reasons": [
+                    "dst_threat: Low (1.92\u03c3)",
+                    "src_o3: Low (1.61\u03c3)",
+                    "dst_o4: High (1.49\u03c3)",
+                    "src_o4: High (1.4\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 5.0,
+                "src_o4": 229.0,
+                "src_threat": 10.0,
+                "dst_o3": 131.0,
+                "dst_o4": 240.0,
+                "dst_threat": 1.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 291,
+                "prediction": "Benign",
+                "isolation_score": -0.02,
+                "threat_score": 83.2,
+                "risk_level": "Critical",
+                "confidence": 16.2,
+                "reasons": [
+                    "dst_o4: High (1.64\u03c3)",
+                    "src_o4: Low (1.6\u03c3)",
+                    "src_o3: Low (1.56\u03c3)",
+                    "src_threat: High (1.4\u03c3)",
+                    "dst_threat: Low (1.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 9.0,
+                "src_o4": 12.0,
+                "src_threat": 13.0,
+                "dst_o3": 70.0,
+                "dst_o4": 251.0,
+                "dst_threat": 3.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 310,
+                "prediction": "Benign",
+                "isolation_score": -0.0076,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "dst_o3: High (1.74\u03c3)",
+                    "src_o4: Low (1.68\u03c3)",
+                    "dst_o4: Low (1.36\u03c3)",
+                    "src_o3: High (1.33\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 224.0,
+                "src_o4": 6.0,
+                "src_threat": 10.0,
+                "dst_o3": 254.0,
+                "dst_o4": 33.0,
+                "dst_threat": 5.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 357,
+                "prediction": "False Positive",
+                "isolation_score": -0.0096,
+                "threat_score": 77.2,
+                "risk_level": "High",
+                "confidence": 7.8,
+                "reasons": [
+                    "dst_threat: High (2.26\u03c3)",
+                    "src_o4: Low (1.6\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "action_e: High (1.02\u03c3)",
+                    "dst_o4: Low (0.95\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 171.0,
+                "src_o4": 12.0,
+                "src_threat": 5.0,
+                "dst_o3": 129.0,
+                "dst_o4": 63.0,
+                "dst_threat": 16.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 392,
+                "prediction": "Benign",
+                "isolation_score": -0.0132,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 10.7,
+                "reasons": [
+                    "dst_o4: Low (1.72\u03c3)",
+                    "dst_threat: High (1.7\u03c3)",
+                    "src_o4: High (1.23\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "src_o3: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 213.0,
+                "src_o4": 217.0,
+                "src_threat": 4.0,
+                "dst_o3": 167.0,
+                "dst_o4": 7.0,
+                "dst_threat": 14.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 399,
+                "prediction": "Benign",
+                "isolation_score": -0.0147,
+                "threat_score": 80.2,
+                "risk_level": "Critical",
+                "confidence": 12.0,
+                "reasons": [
+                    "dst_threat: Low (2.2\u03c3)",
+                    "src_o4: High (1.67\u03c3)",
+                    "dst_o3: Low (1.49\u03c3)",
+                    "src_o3: Low (1.32\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 27.0,
+                "src_o4": 249.0,
+                "src_threat": 8.0,
+                "dst_o3": 20.0,
+                "dst_o4": 88.0,
+                "dst_threat": 0.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 412,
+                "prediction": "Benign",
+                "isolation_score": -0.0118,
+                "threat_score": 78.5,
+                "risk_level": "High",
+                "confidence": 9.6,
+                "reasons": [
+                    "dst_threat: Low (2.2\u03c3)",
+                    "src_threat: High (1.67\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "src_o4: Low (1.03\u03c3)",
+                    "dst_o3: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 79.0,
+                "src_o4": 53.0,
+                "src_threat": 14.0,
+                "dst_o3": 200.0,
+                "dst_o4": 160.0,
+                "dst_threat": 0.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 430,
+                "prediction": "Benign",
+                "isolation_score": -0.0158,
+                "threat_score": 80.8,
+                "risk_level": "Critical",
+                "confidence": 12.8,
+                "reasons": [
+                    "dst_threat: High (1.7\u03c3)",
+                    "dst_o4: High (1.68\u03c3)",
+                    "dst_o3: Low (1.52\u03c3)",
+                    "src_o3: High (1.52\u03c3)",
+                    "src_o4: Low (1.27\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 238.0,
+                "src_o4": 36.0,
+                "src_threat": 12.0,
+                "dst_o3": 18.0,
+                "dst_o4": 254.0,
+                "dst_threat": 14.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 442,
+                "prediction": "Benign",
+                "isolation_score": -0.0033,
+                "threat_score": 73.5,
+                "risk_level": "High",
+                "confidence": 2.7,
+                "reasons": [
+                    "dst_threat: Low (1.92\u03c3)",
+                    "dst_o3: High (1.69\u03c3)",
+                    "src_o4: High (1.49\u03c3)",
+                    "src_o3: Low (1.32\u03c3)",
+                    "action_e: High (1.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 27.0,
+                "src_o4": 236.0,
+                "src_threat": 11.0,
+                "dst_o3": 250.0,
+                "dst_o4": 177.0,
+                "dst_threat": 1.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 445,
+                "prediction": "Benign",
+                "isolation_score": -0.0076,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "src_o4: Low (1.57\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "dst_threat: Low (1.08\u03c3)",
+                    "dst_o4: High (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 59.0,
+                "src_o4": 14.0,
+                "src_threat": 15.0,
+                "dst_o3": 172.0,
+                "dst_o4": 210.0,
+                "dst_threat": 4.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 476,
+                "prediction": "Benign",
+                "isolation_score": -0.0142,
+                "threat_score": 79.9,
+                "risk_level": "High",
+                "confidence": 11.6,
+                "reasons": [
+                    "src_o4: High (1.74\u03c3)",
+                    "dst_o4: High (1.59\u03c3)",
+                    "dst_o3: High (1.34\u03c3)",
+                    "src_o3: High (1.33\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 224.0,
+                "src_o4": 254.0,
+                "src_threat": 10.0,
+                "dst_o3": 225.0,
+                "dst_o4": 247.0,
+                "dst_threat": 12.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 485,
+                "prediction": "Benign",
+                "isolation_score": -0.02,
+                "threat_score": 83.2,
+                "risk_level": "Critical",
+                "confidence": 16.3,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "src_o3: High (1.67\u03c3)",
+                    "dst_o3: Low (1.61\u03c3)",
+                    "dst_threat: Low (1.36\u03c3)",
+                    "src_o4: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 249.0,
+                "src_o4": 30.0,
+                "src_threat": 15.0,
+                "dst_o3": 12.0,
+                "dst_o4": 201.0,
+                "dst_threat": 3.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 486,
+                "prediction": "Benign",
+                "isolation_score": -0.0041,
+                "threat_score": 74.0,
+                "risk_level": "High",
+                "confidence": 3.3,
+                "reasons": [
+                    "dst_threat: Low (1.92\u03c3)",
+                    "src_o3: Low (1.56\u03c3)",
+                    "src_threat: High (1.4\u03c3)",
+                    "dst_o4: Low (1.25\u03c3)",
+                    "dst_o3: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 9.0,
+                "src_o4": 108.0,
+                "src_threat": 13.0,
+                "dst_o3": 40.0,
+                "dst_o4": 41.0,
+                "dst_threat": 1.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 518,
+                "prediction": "Benign",
+                "isolation_score": -0.0006,
+                "threat_score": 71.9,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "dst_o4: Low (1.8\u03c3)",
+                    "dst_threat: Low (1.64\u03c3)",
+                    "src_o3: Low (1.63\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "action_e: High (1.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 4.0,
+                "src_o4": 135.0,
+                "src_threat": 11.0,
+                "dst_o3": 181.0,
+                "dst_o4": 1.0,
+                "dst_threat": 2.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 520,
+                "prediction": "False Positive",
+                "isolation_score": -0.0044,
+                "threat_score": 74.1,
+                "risk_level": "High",
+                "confidence": 3.5,
+                "reasons": [
+                    "dst_threat: Low (1.92\u03c3)",
+                    "dst_o4: High (1.61\u03c3)",
+                    "src_threat: Low (1.59\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "src_o3: High (1.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 210.0,
+                "src_o4": 162.0,
+                "src_threat": 2.0,
+                "dst_o3": 70.0,
+                "dst_o4": 249.0,
+                "dst_threat": 1.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 534,
+                "prediction": "Benign",
+                "isolation_score": -0.0197,
+                "threat_score": 83.1,
+                "risk_level": "Critical",
+                "confidence": 16.0,
+                "reasons": [
+                    "dst_threat: High (1.98\u03c3)",
+                    "src_threat: Low (1.86\u03c3)",
+                    "src_o4: High (1.67\u03c3)",
+                    "src_o3: Low (1.28\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 30.0,
+                "src_o4": 249.0,
+                "src_threat": 1.0,
+                "dst_o3": 189.0,
+                "dst_o4": 134.0,
+                "dst_threat": 15.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 576,
+                "prediction": "Benign",
+                "isolation_score": -0.0137,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 11.1,
+                "reasons": [
+                    "src_threat: Low (1.86\u03c3)",
+                    "src_o4: High (1.67\u03c3)",
+                    "dst_o3: High (1.51\u03c3)",
+                    "dst_threat: High (1.42\u03c3)",
+                    "src_o3: Low (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 20.0,
+                "src_o4": 249.0,
+                "src_threat": 1.0,
+                "dst_o3": 237.0,
+                "dst_o4": 86.0,
+                "dst_threat": 13.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 588,
+                "prediction": "Benign",
+                "isolation_score": -0.0051,
+                "threat_score": 74.6,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "dst_o4: High (1.68\u03c3)",
+                    "src_o4: High (1.52\u03c3)",
+                    "dst_o3: High (1.29\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 169.0,
+                "src_o4": 238.0,
+                "src_threat": 15.0,
+                "dst_o3": 221.0,
+                "dst_o4": 254.0,
+                "dst_threat": 7.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 600,
+                "prediction": "Benign",
+                "isolation_score": -0.0107,
+                "threat_score": 77.9,
+                "risk_level": "High",
+                "confidence": 8.7,
+                "reasons": [
+                    "src_o4: Low (1.74\u03c3)",
+                    "dst_threat: High (1.7\u03c3)",
+                    "dst_o4: High (1.24\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "dst_o3: High (1.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 44.0,
+                "src_o4": 2.0,
+                "src_threat": 6.0,
+                "dst_o3": 208.0,
+                "dst_o4": 222.0,
+                "dst_threat": 14.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 618,
+                "prediction": "False Positive",
+                "isolation_score": -0.0017,
+                "threat_score": 72.6,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "src_o3: High (1.64\u03c3)",
+                    "dst_o4: Low (1.6\u03c3)",
+                    "dst_o3: Low (1.52\u03c3)",
+                    "src_o4: Low (1.36\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 247.0,
+                "src_o4": 29.0,
+                "src_threat": 12.0,
+                "dst_o3": 18.0,
+                "dst_o4": 16.0,
+                "dst_threat": 8.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 637,
+                "prediction": "Benign",
+                "isolation_score": -0.0032,
+                "threat_score": 73.5,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "dst_threat: Low (1.92\u03c3)",
+                    "dst_o4: Low (1.69\u03c3)",
+                    "src_threat: Low (1.32\u03c3)",
+                    "src_o4: Low (1.28\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 50.0,
+                "src_o4": 35.0,
+                "src_threat": 3.0,
+                "dst_o3": 110.0,
+                "dst_o4": 9.0,
+                "dst_threat": 1.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 666,
+                "prediction": "Benign",
+                "isolation_score": -0.0052,
+                "threat_score": 74.6,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "dst_o3: High (1.71\u03c3)",
+                    "src_o3: Low (1.63\u03c3)",
+                    "src_o4: High (1.22\u03c3)",
+                    "dst_o4: High (1.19\u03c3)",
+                    "dst_threat: Low (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 4.0,
+                "src_o4": 216.0,
+                "src_threat": 4.0,
+                "dst_o3": 252.0,
+                "dst_o4": 218.0,
+                "dst_threat": 4.0,
+                "action_e": 0.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 667,
+                "prediction": "Benign",
+                "isolation_score": -0.0077,
+                "threat_score": 76.1,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "src_threat: Low (2.13\u03c3)",
+                    "dst_o4: Low (1.71\u03c3)",
+                    "src_o4: Low (1.65\u03c3)",
+                    "src_o3: High (1.41\u03c3)",
+                    "dst_o3: Low (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 230.0,
+                "src_o4": 8.0,
+                "src_threat": 0.0,
+                "dst_o3": 56.0,
+                "dst_o4": 8.0,
+                "dst_threat": 6.0,
+                "action_e": 0.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 669,
+                "prediction": "Benign",
+                "isolation_score": -0.0025,
+                "threat_score": 73.1,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "dst_threat: High (2.26\u03c3)",
+                    "src_threat: Low (1.86\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "dst_o4: Low (1.17\u03c3)",
+                    "action_e: Low (0.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 81.0,
+                "src_o4": 152.0,
+                "src_threat": 1.0,
+                "dst_o3": 69.0,
+                "dst_o4": 47.0,
+                "dst_threat": 16.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 681,
+                "prediction": "Benign",
+                "isolation_score": -0.0323,
+                "threat_score": 90.4,
+                "risk_level": "Critical",
+                "confidence": 26.2,
+                "reasons": [
+                    "src_o3: High (1.71\u03c3)",
+                    "dst_threat: High (1.7\u03c3)",
+                    "dst_o3: High (1.67\u03c3)",
+                    "src_o4: High (1.45\u03c3)",
+                    "src_threat: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 252.0,
+                "src_o4": 233.0,
+                "src_threat": 3.0,
+                "dst_o3": 249.0,
+                "dst_o4": 141.0,
+                "dst_threat": 14.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 719,
+                "prediction": "Benign",
+                "isolation_score": -0.0104,
+                "threat_score": 77.7,
+                "risk_level": "High",
+                "confidence": 8.5,
+                "reasons": [
+                    "dst_threat: High (1.98\u03c3)",
+                    "src_o3: High (1.65\u03c3)",
+                    "src_o4: Low (1.6\u03c3)",
+                    "risk_e: Low (1.22\u03c3)",
+                    "src_threat: High (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 248.0,
+                "src_o4": 12.0,
+                "src_threat": 12.0,
+                "dst_o3": 109.0,
+                "dst_o4": 54.0,
+                "dst_threat": 15.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 746,
+                "prediction": "False Positive",
+                "isolation_score": -0.0029,
+                "threat_score": 73.3,
+                "risk_level": "High",
+                "confidence": 2.3,
+                "reasons": [
+                    "dst_o4: High (1.53\u03c3)",
+                    "src_threat: High (1.4\u03c3)",
+                    "dst_threat: Low (1.36\u03c3)",
+                    "src_o3: Low (1.29\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 29.0,
+                "src_o4": 188.0,
+                "src_threat": 13.0,
+                "dst_o3": 200.0,
+                "dst_o4": 243.0,
+                "dst_threat": 3.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 755,
+                "prediction": "Benign",
+                "isolation_score": -0.0143,
+                "threat_score": 79.9,
+                "risk_level": "High",
+                "confidence": 11.6,
+                "reasons": [
+                    "dst_o3: High (1.6\u03c3)",
+                    "src_o3: Low (1.56\u03c3)",
+                    "dst_o4: Low (1.5\u03c3)",
+                    "src_threat: High (1.4\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 9.0,
+                "src_o4": 212.0,
+                "src_threat": 13.0,
+                "dst_o3": 244.0,
+                "dst_o4": 23.0,
+                "dst_threat": 11.0,
+                "action_e": 0.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 760,
+                "prediction": "Benign",
+                "isolation_score": -0.0386,
+                "threat_score": 94.1,
+                "risk_level": "Critical",
+                "confidence": 31.4,
+                "reasons": [
+                    "dst_threat: High (1.98\u03c3)",
+                    "src_threat: High (1.94\u03c3)",
+                    "src_o3: Low (1.56\u03c3)",
+                    "dst_o4: High (1.35\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 9.0,
+                "src_o4": 54.0,
+                "src_threat": 15.0,
+                "dst_o3": 159.0,
+                "dst_o4": 230.0,
+                "dst_threat": 15.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 779,
+                "prediction": "Benign",
+                "isolation_score": -0.0487,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 39.7,
+                "reasons": [
+                    "src_threat: Low (2.13\u03c3)",
+                    "dst_threat: High (1.7\u03c3)",
+                    "src_o4: Low (1.65\u03c3)",
+                    "dst_o4: Low (1.61\u03c3)",
+                    "src_o3: Low (1.55\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 10.0,
+                "src_o4": 8.0,
+                "src_threat": 0.0,
+                "dst_o3": 107.0,
+                "dst_o4": 15.0,
+                "dst_threat": 14.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 823,
+                "prediction": "Benign",
+                "isolation_score": -0.0211,
+                "threat_score": 83.9,
+                "risk_level": "Critical",
+                "confidence": 17.2,
+                "reasons": [
+                    "src_threat: High (1.94\u03c3)",
+                    "dst_threat: Low (1.64\u03c3)",
+                    "dst_o3: High (1.55\u03c3)",
+                    "src_o4: Low (1.45\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 168.0,
+                "src_o4": 23.0,
+                "src_threat": 15.0,
+                "dst_o3": 240.0,
+                "dst_o4": 218.0,
+                "dst_threat": 2.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 832,
+                "prediction": "Benign",
+                "isolation_score": -0.0018,
+                "threat_score": 72.7,
+                "risk_level": "High",
+                "confidence": 1.5,
+                "reasons": [
+                    "dst_threat: Low (1.64\u03c3)",
+                    "src_threat: Low (1.59\u03c3)",
+                    "src_o3: High (1.43\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "dst_o3: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 231.0,
+                "src_o4": 105.0,
+                "src_threat": 2.0,
+                "dst_o3": 211.0,
+                "dst_o4": 49.0,
+                "dst_threat": 2.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 847,
+                "prediction": "Benign",
+                "isolation_score": -0.0157,
+                "threat_score": 80.7,
+                "risk_level": "Critical",
+                "confidence": 12.7,
+                "reasons": [
+                    "src_threat: High (2.21\u03c3)",
+                    "dst_o4: High (1.59\u03c3)",
+                    "dst_threat: High (1.42\u03c3)",
+                    "dst_o3: High (1.35\u03c3)",
+                    "src_o3: High (1.13\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 209.0,
+                "src_o4": 199.0,
+                "src_threat": 16.0,
+                "dst_o3": 226.0,
+                "dst_o4": 247.0,
+                "dst_threat": 13.0,
+                "action_e": 1.0,
+                "risk_e": 1.0
+            },
+            {
+                "record_id": 849,
+                "prediction": "Benign",
+                "isolation_score": -0.0009,
+                "threat_score": 72.1,
+                "risk_level": "High",
+                "confidence": 0.7,
+                "reasons": [
+                    "src_threat: High (2.21\u03c3)",
+                    "src_o3: Low (1.56\u03c3)",
+                    "dst_o3: High (1.51\u03c3)",
+                    "risk_e: High (1.22\u03c3)",
+                    "action_e: High (1.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "src_o3": 9.0,
+                "src_o4": 111.0,
+                "src_threat": 16.0,
+                "dst_o3": 237.0,
+                "dst_o4": 121.0,
+                "dst_threat": 8.0,
+                "action_e": 1.0,
+                "risk_e": 2.0
+            },
+            {
+                "record_id": 926,
+                "prediction": "False Positive",
+                "isolation_score": -0.0437,
+                "threat_score": 97.1,
+                "risk_level": "Critical",
+                "confidence": 35.6,
+                "reasons": [
+                    "src_threat: High (2.21\u03c3)",
+                    "dst_threat: High (1.98\u03c3)",
+                    "src_o3: High (1.67\u03c3)",
+                    "src_o4: High (1.54\u03c3)",
+                    "risk_e: Low (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 249.0,
+                "src_o4": 239.0,
+                "src_threat": 16.0,
+                "dst_o3": 68.0,
+                "dst_o4": 71.0,
+                "dst_threat": 15.0,
+                "action_e": 1.0,
+                "risk_e": 0.0
+            },
+            {
+                "record_id": 958,
+                "prediction": "Benign",
+                "isolation_score": -0.0274,
+                "threat_score": 87.5,
+                "risk_level": "Critical",
+                "confidence": 22.3,
+                "reasons": [
+                    "src_threat: Low (1.86\u03c3)",
+                    "dst_o4: Low (1.76\u03c3)",
+                    "src_o4: Low (1.75\u03c3)",
+                    "dst_o3: Low (1.54\u03c3)",
+                    "risk_e: High (1.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "src_o3": 90.0,
+                "src_o4": 1.0,
+                "src_threat": 1.0,
+                "dst_o3": 17.0,
+                "dst_o4": 4.0,
+                "dst_threat": 11.0,
+                "action_e": 0.0,
+                "risk_e": 2.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

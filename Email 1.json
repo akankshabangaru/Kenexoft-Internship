@@ -1,0 +1,1009 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.019578218460083008,
+            "Prediction_Time": 0.0038187503814697266,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.00531005859375,
+            "Prediction_Time": 0.0018868446350097656,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7225754261016846,
+            "Prediction_Time": 0.07839369773864746,
+            "Reason": "Excellent separation. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.2770404815673828,
+            "Prediction_Time": 0.01008152961730957,
+            "Reason": "Excellent separation. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7704575061798096,
+            "Prediction_Time": 0.0045049190521240234,
+            "Reason": "Excellent separation. Very fast training. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.2628169059753418,
+            "Prediction_Time": 0.00652623176574707,
+            "Reason": "Excellent separation. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.32904672622680664,
+            "Prediction_Time": 0.05727839469909668,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.5834813117980957,
+            "Prediction_Time": 0.07364177703857422,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.007218837738037,
+            "Prediction_Time": 0.06494021415710449,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.005620479583740234,
+            "Prediction_Time": 0.0016434192657470703,
+            "Reason": "Excellent separation. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8661956787109375,
+            "Prediction_Time": 0.09489750862121582,
+            "Reason": "Excellent separation. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 6.051873445510864,
+            "Prediction_Time": 0.049468040466308594,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.95,
+            "Precision": 0.9519753086419753,
+            "Recall": 0.95,
+            "Weighted_F1": 0.940506329113924,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.13637971878051758,
+            "Prediction_Time": 0.005398273468017578,
+            "Reason": "Good discrimination. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Logistic Regression",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "message_size_kb",
+            "attachments",
+            "url_links",
+            "subject_entropy",
+            "subject_len",
+            "reply_to_mismatch",
+            "subject_suspicious"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 500,
+            "anomalies": 25,
+            "normal": 475,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "phishing",
+        "risk_breakdown": {
+            "Critical": 20,
+            "High": 5,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.03727373121248112,
+            "isolation_score_max": 0.13450581494284253,
+            "isolation_score_mean": 0.05004670817393559,
+            "threat_score_mean": 84.94240000000002,
+            "confidence_mean": 8.482
+        },
+        "top_features": [
+            {
+                "feature": "message_size_kb",
+                "contribution_pct": 15.7
+            },
+            {
+                "feature": "subject_len",
+                "contribution_pct": 15.6
+            },
+            {
+                "feature": "attachments",
+                "contribution_pct": 14.5
+            },
+            {
+                "feature": "url_links",
+                "contribution_pct": 14.3
+            },
+            {
+                "feature": "subject_entropy",
+                "contribution_pct": 14.2
+            },
+            {
+                "feature": "subject_suspicious",
+                "contribution_pct": 13.4
+            },
+            {
+                "feature": "reply_to_mismatch",
+                "contribution_pct": 12.3
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_type": "malware",
+                "anomalies": 1,
+                "total": 32,
+                "pct": 3.12
+            },
+            {
+                "attack_type": "phishing",
+                "anomalies": 23,
+                "total": 384,
+                "pct": 5.99
+            },
+            {
+                "attack_type": "spoofing",
+                "anomalies": 1,
+                "total": 84,
+                "pct": 1.19
+            }
+        ],
+        "records": [
+            {
+                "record_id": 1,
+                "prediction": "phishing",
+                "isolation_score": -0.0,
+                "threat_score": 78.3,
+                "risk_level": "High",
+                "confidence": 0.0,
+                "reasons": [
+                    "message_size_kb: High (1.66\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_len: High (1.26\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "message_size_kb": 4892.0,
+                "attachments": 4.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.8542,
+                "subject_len": 35.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 15,
+                "prediction": "phishing",
+                "isolation_score": -0.0093,
+                "threat_score": 83.7,
+                "risk_level": "Critical",
+                "confidence": 6.9,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "message_size_kb: High (1.32\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4398.0,
+                "attachments": 2.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 17,
+                "prediction": "phishing",
+                "isolation_score": -0.011,
+                "threat_score": 84.7,
+                "risk_level": "Critical",
+                "confidence": 8.2,
+                "reasons": [
+                    "message_size_kb: High (1.71\u03c3)",
+                    "attachments: Low (1.48\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_len: High (1.26\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4965.0,
+                "attachments": 0.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.8542,
+                "subject_len": 35.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 34,
+                "prediction": "spoofing",
+                "isolation_score": -0.0107,
+                "threat_score": 84.5,
+                "risk_level": "Critical",
+                "confidence": 8.0,
+                "reasons": [
+                    "attachments: High (1.6\u03c3)",
+                    "message_size_kb: Low (1.33\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)",
+                    "subject_suspicious: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 509.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.7871,
+                "subject_len": 19.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 0.0
+            },
+            {
+                "record_id": 50,
+                "prediction": "phishing",
+                "isolation_score": -0.0105,
+                "threat_score": 84.4,
+                "risk_level": "Critical",
+                "confidence": 7.8,
+                "reasons": [
+                    "message_size_kb: High (1.69\u03c3)",
+                    "url_links: High (1.36\u03c3)",
+                    "subject_len: High (1.26\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4935.0,
+                "attachments": 3.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.8542,
+                "subject_len": 35.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 80,
+                "prediction": "phishing",
+                "isolation_score": -0.0254,
+                "threat_score": 93.1,
+                "risk_level": "Critical",
+                "confidence": 18.9,
+                "reasons": [
+                    "message_size_kb: High (1.71\u03c3)",
+                    "attachments: Low (1.48\u03c3)",
+                    "url_links: High (1.36\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4959.0,
+                "attachments": 0.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.5,
+                "subject_len": 16.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 118,
+                "prediction": "phishing",
+                "isolation_score": -0.0101,
+                "threat_score": 84.2,
+                "risk_level": "Critical",
+                "confidence": 7.5,
+                "reasons": [
+                    "message_size_kb: High (1.66\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4897.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.5,
+                "subject_len": 16.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 144,
+                "prediction": "phishing",
+                "isolation_score": -0.0373,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 27.7,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "message_size_kb: High (1.7\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: High (1.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4950.0,
+                "attachments": 5.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 216,
+                "prediction": "malware",
+                "isolation_score": -0.0164,
+                "threat_score": 87.8,
+                "risk_level": "Critical",
+                "confidence": 12.2,
+                "reasons": [
+                    "message_size_kb: High (1.7\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)",
+                    "subject_suspicious: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4944.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.7871,
+                "subject_len": 19.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 0.0
+            },
+            {
+                "record_id": 235,
+                "prediction": "phishing",
+                "isolation_score": -0.0101,
+                "threat_score": 84.2,
+                "risk_level": "Critical",
+                "confidence": 7.5,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "message_size_kb: Low (1.3\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 554.0,
+                "attachments": 3.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 245,
+                "prediction": "phishing",
+                "isolation_score": -0.0036,
+                "threat_score": 80.4,
+                "risk_level": "Critical",
+                "confidence": 2.7,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "message_size_kb: High (1.67\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4912.0,
+                "attachments": 2.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 247,
+                "prediction": "phishing",
+                "isolation_score": -0.0024,
+                "threat_score": 79.7,
+                "risk_level": "High",
+                "confidence": 1.8,
+                "reasons": [
+                    "message_size_kb: Low (1.53\u03c3)",
+                    "url_links: High (1.36\u03c3)",
+                    "attachments: High (0.99\u03c3)",
+                    "reply_to_mismatch: Low (0.85\u03c3)",
+                    "subject_suspicious: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "message_size_kb": 214.0,
+                "attachments": 4.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.7871,
+                "subject_len": 19.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 0.0
+            },
+            {
+                "record_id": 273,
+                "prediction": "phishing",
+                "isolation_score": -0.015,
+                "threat_score": 87.0,
+                "risk_level": "Critical",
+                "confidence": 11.1,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "attachments: Low (1.48\u03c3)",
+                    "message_size_kb: Low (1.33\u03c3)",
+                    "url_links: Low (1.3\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 505.0,
+                "attachments": 0.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 295,
+                "prediction": "phishing",
+                "isolation_score": -0.0021,
+                "threat_score": 79.5,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "attachments: High (1.6\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)",
+                    "subject_entropy: Low (0.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "message_size_kb": 1515.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.5,
+                "subject_len": 16.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 305,
+                "prediction": "phishing",
+                "isolation_score": -0.0066,
+                "threat_score": 82.1,
+                "risk_level": "Critical",
+                "confidence": 4.9,
+                "reasons": [
+                    "attachments: Low (1.48\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "message_size_kb: High (1.17\u03c3)",
+                    "reply_to_mismatch: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4171.0,
+                "attachments": 0.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.5,
+                "subject_len": 16.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 357,
+                "prediction": "phishing",
+                "isolation_score": -0.0088,
+                "threat_score": 83.4,
+                "risk_level": "Critical",
+                "confidence": 6.5,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "message_size_kb: Low (1.52\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 236.0,
+                "attachments": 5.0,
+                "url_links": 2.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 373,
+                "prediction": "phishing",
+                "isolation_score": -0.008,
+                "threat_score": 82.9,
+                "risk_level": "Critical",
+                "confidence": 5.9,
+                "reasons": [
+                    "message_size_kb: High (1.69\u03c3)",
+                    "url_links: High (1.36\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)",
+                    "attachments: Low (0.86\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4940.0,
+                "attachments": 1.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.5,
+                "subject_len": 16.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 406,
+                "prediction": "phishing",
+                "isolation_score": -0.0006,
+                "threat_score": 78.7,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "attachments: High (0.99\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "message_size_kb": 3023.0,
+                "attachments": 4.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 443,
+                "prediction": "phishing",
+                "isolation_score": -0.0018,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "attachments: Low (1.48\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: Low (0.85\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "message_size_kb": 1424.0,
+                "attachments": 0.0,
+                "url_links": 1.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 450,
+                "prediction": "phishing",
+                "isolation_score": -0.0079,
+                "threat_score": 82.9,
+                "risk_level": "Critical",
+                "confidence": 5.9,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: High (1.36\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 1848.0,
+                "attachments": 5.0,
+                "url_links": 3.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 460,
+                "prediction": "phishing",
+                "isolation_score": -0.0305,
+                "threat_score": 96.1,
+                "risk_level": "Critical",
+                "confidence": 22.7,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "message_size_kb: High (1.32\u03c3)",
+                    "url_links: Low (1.3\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4392.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 472,
+                "prediction": "phishing",
+                "isolation_score": -0.0094,
+                "threat_score": 83.8,
+                "risk_level": "Critical",
+                "confidence": 7.0,
+                "reasons": [
+                    "message_size_kb: High (1.63\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_len: High (1.26\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)",
+                    "reply_to_mismatch: High (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 4841.0,
+                "attachments": 5.0,
+                "url_links": 2.0,
+                "subject_entropy": 3.8542,
+                "subject_len": 35.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 480,
+                "prediction": "phishing",
+                "isolation_score": -0.0097,
+                "threat_score": 84.0,
+                "risk_level": "Critical",
+                "confidence": 7.2,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "attachments: Low (1.48\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 735.0,
+                "attachments": 0.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 1.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 481,
+                "prediction": "phishing",
+                "isolation_score": -0.0272,
+                "threat_score": 94.2,
+                "risk_level": "Critical",
+                "confidence": 20.2,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "attachments: High (1.6\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 922.0,
+                "attachments": 5.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            },
+            {
+                "record_id": 489,
+                "prediction": "phishing",
+                "isolation_score": -0.0108,
+                "threat_score": 84.6,
+                "risk_level": "Critical",
+                "confidence": 8.0,
+                "reasons": [
+                    "subject_len: High (1.85\u03c3)",
+                    "subject_entropy: High (1.56\u03c3)",
+                    "url_links: Low (1.3\u03c3)",
+                    "message_size_kb: Low (1.26\u03c3)",
+                    "subject_suspicious: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "message_size_kb": 609.0,
+                "attachments": 1.0,
+                "url_links": 0.0,
+                "subject_entropy": 3.9644,
+                "subject_len": 41.0,
+                "reply_to_mismatch": 0.0,
+                "subject_suspicious": 1.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

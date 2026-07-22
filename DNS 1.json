@@ -1,0 +1,1091 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.5256545543670654,
+            "Prediction_Time": 0.0037102699279785156,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.07053160667419434,
+            "Prediction_Time": 0.0053446292877197266,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7318301200866699,
+            "Prediction_Time": 0.08591437339782715,
+            "Reason": "Excellent separation. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5662336349487305,
+            "Prediction_Time": 0.016716480255126953,
+            "Reason": "Excellent separation. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.998476505279541,
+            "Prediction_Time": 0.01449894905090332,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 15.205186605453491,
+            "Prediction_Time": 0.05726337432861328,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3826289176940918,
+            "Prediction_Time": 0.06627607345581055,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.426730155944824,
+            "Prediction_Time": 0.01785588264465332,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.1724536418914795,
+            "Prediction_Time": 0.0781240463256836,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.9893617021276596,
+            "Precision": 0.9797872340425531,
+            "Recall": 0.9893617021276596,
+            "Weighted_F1": 0.9843225083986562,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8374419212341309,
+            "Prediction_Time": 0.044632673263549805,
+            "Reason": "Excellent separation. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.9787234042553191,
+            "Precision": 0.9696324951644102,
+            "Recall": 0.9787234042553191,
+            "Weighted_F1": 0.9730480332449134,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.015747785568237305,
+            "Prediction_Time": 0.004442453384399414,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.9787234042553191,
+            "Precision": 0.9696324951644102,
+            "Recall": 0.9787234042553191,
+            "Weighted_F1": 0.9730480332449134,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.2999050617218018,
+            "Prediction_Time": 0.14006638526916504,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.8936170212765957,
+            "Precision": 0.848083099156965,
+            "Recall": 0.8936170212765957,
+            "Weighted_F1": 0.8683839180571324,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.2780599594116211,
+            "Prediction_Time": 0.008022308349609375,
+            "Reason": "Good discrimination. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Gradient Boosting",
+                "Logistic Regression",
+                "XGBoost"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Gradient Boosting",
+                "Logistic Regression",
+                "Random Forest"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Gradient Boosting",
+    "best_ensemble_model": "Stacking",
+    "final_winner": "Gradient Boosting",
+    "winner_type": "Individual Model",
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Bytes Sent",
+            "Bytes Received",
+            "domain_entropy",
+            "domain_len",
+            "is_tld_suspicious",
+            "high_entropy",
+            "nxdomain",
+            "refused",
+            "denied_action",
+            "byte_ratio",
+            "is_attack"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 468,
+            "anomalies": 24,
+            "normal": 444,
+            "anomaly_rate_pct": 5.13
+        },
+        "top_attack": "dga activity",
+        "risk_breakdown": {
+            "Critical": 24,
+            "High": 0,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.03903281316705254,
+            "isolation_score_max": 0.16884064970642432,
+            "isolation_score_mean": 0.07767847834070536,
+            "threat_score_mean": 88.13833333333332,
+            "confidence_mean": 8.515416666666667
+        },
+        "top_features": [
+            {
+                "feature": "is_tld_suspicious",
+                "contribution_pct": 16.0
+            },
+            {
+                "feature": "domain_entropy",
+                "contribution_pct": 13.7
+            },
+            {
+                "feature": "domain_len",
+                "contribution_pct": 11.4
+            },
+            {
+                "feature": "byte_ratio",
+                "contribution_pct": 10.8
+            },
+            {
+                "feature": "high_entropy",
+                "contribution_pct": 9.7
+            },
+            {
+                "feature": "Bytes Sent",
+                "contribution_pct": 8.8
+            },
+            {
+                "feature": "Bytes Received",
+                "contribution_pct": 8.1
+            },
+            {
+                "feature": "is_attack",
+                "contribution_pct": 7.3
+            },
+            {
+                "feature": "denied_action",
+                "contribution_pct": 7.2
+            },
+            {
+                "feature": "nxdomain",
+                "contribution_pct": 7.0
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_type": "benign",
+                "anomalies": 6,
+                "total": 247,
+                "pct": 2.43
+            },
+            {
+                "attack_type": "dga activity",
+                "anomalies": 7,
+                "total": 45,
+                "pct": 15.56
+            },
+            {
+                "attack_type": "dns poisoning attempt",
+                "anomalies": 4,
+                "total": 105,
+                "pct": 3.81
+            },
+            {
+                "attack_type": "dns tunneling",
+                "anomalies": 3,
+                "total": 5,
+                "pct": 60.0
+            },
+            {
+                "attack_type": "nxdomain flood",
+                "anomalies": 1,
+                "total": 44,
+                "pct": 2.27
+            },
+            {
+                "attack_type": "phishing domain",
+                "anomalies": 3,
+                "total": 22,
+                "pct": 13.64
+            }
+        ],
+        "records": [
+            {
+                "record_id": 2,
+                "prediction": "dns tunneling",
+                "isolation_score": -0.018,
+                "threat_score": 89.9,
+                "risk_level": "Critical",
+                "confidence": 10.7,
+                "reasons": [
+                    "byte_ratio: High (2.53\u03c3)",
+                    "Bytes Sent: Low (1.74\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "high_entropy: High (1.43\u03c3)",
+                    "is_attack: High (1.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 51.0,
+                "Bytes Received": 408.0,
+                "domain_entropy": 3.6144,
+                "domain_len": 18.0,
+                "is_tld_suspicious": 0.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 0.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 25,
+                "prediction": "dga activity",
+                "isolation_score": -0.039,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 23.1,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Sent: Low (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 55.0,
+                "Bytes Received": 493.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 30,
+                "prediction": "dns poisoning attempt",
+                "isolation_score": -0.0356,
+                "threat_score": 98.3,
+                "risk_level": "Critical",
+                "confidence": 21.1,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 58.0,
+                "Bytes Received": 401.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 1.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 34,
+                "prediction": "dns tunneling",
+                "isolation_score": -0.0202,
+                "threat_score": 91.0,
+                "risk_level": "Critical",
+                "confidence": 12.0,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.52\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Sent: Low (1.74\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 51.0,
+                "Bytes Received": 332.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 6.3846
+            },
+            {
+                "record_id": 57,
+                "prediction": "phishing domain",
+                "isolation_score": -0.0248,
+                "threat_score": 93.1,
+                "risk_level": "Critical",
+                "confidence": 14.7,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Sent: Low (1.54\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 60.0,
+                "Bytes Received": 103.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 0.0,
+                "byte_ratio": 1.6885
+            },
+            {
+                "record_id": 60,
+                "prediction": "dns tunneling",
+                "isolation_score": -0.0332,
+                "threat_score": 97.2,
+                "risk_level": "Critical",
+                "confidence": 19.6,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 58.0,
+                "Bytes Received": 385.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 1.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 81,
+                "prediction": "dga activity",
+                "isolation_score": -0.0001,
+                "threat_score": 81.2,
+                "risk_level": "Critical",
+                "confidence": 0.0,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "nxdomain: High (1.56\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 180.0,
+                "Bytes Received": 348.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 1.9227
+            },
+            {
+                "record_id": 91,
+                "prediction": "phishing domain",
+                "isolation_score": -0.009,
+                "threat_score": 85.6,
+                "risk_level": "Critical",
+                "confidence": 5.3,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Sent: High (1.59\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 197.0,
+                "Bytes Received": 174.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 0.0,
+                "byte_ratio": 0.8788
+            },
+            {
+                "record_id": 103,
+                "prediction": "dga activity",
+                "isolation_score": -0.0157,
+                "threat_score": 88.8,
+                "risk_level": "Critical",
+                "confidence": 9.3,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "byte_ratio: High (2.01\u03c3)",
+                    "Bytes Sent: Low (1.7\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 53.0,
+                "Bytes Received": 302.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 5.5926
+            },
+            {
+                "record_id": 112,
+                "prediction": "dga activity",
+                "isolation_score": -0.0123,
+                "threat_score": 87.1,
+                "risk_level": "Critical",
+                "confidence": 7.3,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.44\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "nxdomain: High (1.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 62.0,
+                "Bytes Received": 394.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 0.0,
+                "byte_ratio": 6.254
+            },
+            {
+                "record_id": 278,
+                "prediction": "dga activity",
+                "isolation_score": -0.0075,
+                "threat_score": 84.8,
+                "risk_level": "Critical",
+                "confidence": 4.5,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "nxdomain: High (1.56\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 100.0,
+                "Bytes Received": 108.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 1.0693
+            },
+            {
+                "record_id": 288,
+                "prediction": "dns poisoning attempt",
+                "isolation_score": -0.0017,
+                "threat_score": 82.0,
+                "risk_level": "Critical",
+                "confidence": 1.0,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Received: Low (1.69\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 185.0,
+                "Bytes Received": 59.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 0.3172
+            },
+            {
+                "record_id": 299,
+                "prediction": "dns poisoning attempt",
+                "isolation_score": -0.0015,
+                "threat_score": 81.9,
+                "risk_level": "Critical",
+                "confidence": 0.9,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Received: High (1.62\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 109.0,
+                "Bytes Received": 497.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 4.5182
+            },
+            {
+                "record_id": 303,
+                "prediction": "dga activity",
+                "isolation_score": -0.021,
+                "threat_score": 91.3,
+                "risk_level": "Critical",
+                "confidence": 12.4,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Sent: Low (1.74\u03c3)",
+                    "domain_len: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 51.0,
+                "Bytes Received": 362.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 0.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 311,
+                "prediction": "benign",
+                "isolation_score": -0.0143,
+                "threat_score": 88.1,
+                "risk_level": "Critical",
+                "confidence": 8.4,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Received: Low (1.72\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 88.0,
+                "Bytes Received": 56.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 0.6292
+            },
+            {
+                "record_id": 322,
+                "prediction": "phishing domain",
+                "isolation_score": -0.0108,
+                "threat_score": 86.4,
+                "risk_level": "Critical",
+                "confidence": 6.4,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Received: Low (1.57\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 144.0,
+                "Bytes Received": 75.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 0.0,
+                "byte_ratio": 0.5172
+            },
+            {
+                "record_id": 421,
+                "prediction": "dga activity",
+                "isolation_score": -0.0178,
+                "threat_score": 89.8,
+                "risk_level": "Critical",
+                "confidence": 10.5,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Sent: Low (1.77\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "nxdomain: High (1.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 50.0,
+                "Bytes Received": 116.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 0.0,
+                "byte_ratio": 2.2745
+            },
+            {
+                "record_id": 578,
+                "prediction": "benign",
+                "isolation_score": -0.0033,
+                "threat_score": 82.8,
+                "risk_level": "Critical",
+                "confidence": 1.9,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Received: High (1.48\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 136.0,
+                "Bytes Received": 478.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 3.4891
+            },
+            {
+                "record_id": 663,
+                "prediction": "nxdomain flood",
+                "isolation_score": -0.0025,
+                "threat_score": 82.4,
+                "risk_level": "Critical",
+                "confidence": 1.5,
+                "reasons": [
+                    "Bytes Received: Low (1.66\u03c3)",
+                    "domain_len: Low (1.64\u03c3)",
+                    "domain_entropy: Low (1.63\u03c3)",
+                    "nxdomain: High (1.56\u03c3)",
+                    "byte_ratio: Low (1.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 175.0,
+                "Bytes Received": 64.0,
+                "domain_entropy": 2.75,
+                "domain_len": 8.0,
+                "is_tld_suspicious": 0.0,
+                "high_entropy": 0.0,
+                "nxdomain": 1.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 0.3636
+            },
+            {
+                "record_id": 769,
+                "prediction": "benign",
+                "isolation_score": -0.0136,
+                "threat_score": 87.8,
+                "risk_level": "Critical",
+                "confidence": 8.1,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Received: High (1.59\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 182.0,
+                "Bytes Received": 493.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 2.694
+            },
+            {
+                "record_id": 891,
+                "prediction": "dns poisoning attempt",
+                "isolation_score": -0.0232,
+                "threat_score": 92.4,
+                "risk_level": "Critical",
+                "confidence": 13.8,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "byte_ratio: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Received: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 62.0,
+                "Bytes Received": 481.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 6.3906
+            },
+            {
+                "record_id": 1196,
+                "prediction": "benign",
+                "isolation_score": -0.0095,
+                "threat_score": 85.8,
+                "risk_level": "Critical",
+                "confidence": 5.6,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "Bytes Received: Low (1.71\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 135.0,
+                "Bytes Received": 57.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 0.4191
+            },
+            {
+                "record_id": 1202,
+                "prediction": "benign",
+                "isolation_score": -0.0012,
+                "threat_score": 81.8,
+                "risk_level": "Critical",
+                "confidence": 0.7,
+                "reasons": [
+                    "byte_ratio: High (1.88\u03c3)",
+                    "refused: High (1.65\u03c3)",
+                    "domain_len: Low (1.64\u03c3)",
+                    "domain_entropy: Low (1.63\u03c3)",
+                    "Bytes Sent: Low (1.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 75.0,
+                "Bytes Received": 410.0,
+                "domain_entropy": 2.75,
+                "domain_len": 8.0,
+                "is_tld_suspicious": 0.0,
+                "high_entropy": 0.0,
+                "nxdomain": 0.0,
+                "refused": 1.0,
+                "denied_action": 0.0,
+                "byte_ratio": 5.3947
+            },
+            {
+                "record_id": 1402,
+                "prediction": "benign",
+                "isolation_score": -0.0092,
+                "threat_score": 85.7,
+                "risk_level": "Critical",
+                "confidence": 5.5,
+                "reasons": [
+                    "is_tld_suspicious: High (2.53\u03c3)",
+                    "domain_entropy: High (2.02\u03c3)",
+                    "domain_len: High (1.64\u03c3)",
+                    "Bytes Sent: Low (1.58\u03c3)",
+                    "high_entropy: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Bytes Sent": 58.0,
+                "Bytes Received": 216.0,
+                "domain_entropy": 4.1066,
+                "domain_len": 21.0,
+                "is_tld_suspicious": 1.0,
+                "high_entropy": 1.0,
+                "nxdomain": 0.0,
+                "refused": 0.0,
+                "denied_action": 1.0,
+                "byte_ratio": 3.661
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "RandomOverSampler",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

@@ -1,0 +1,4526 @@
+{
+  "model_results": [
+    {
+      "Type": "Individual",
+      "Model": "XGBoost",
+      "Accuracy": 0.021666666666666667,
+      "Precision": 0.02189006418418183,
+      "Recall": 0.021666666666666667,
+      "Weighted_F1": 0.02130188766229956,
+      "ROC_AUC": null,
+      "Training_Time": 9.27307653427124,
+      "Prediction_Time": 0.12835359573364258,
+      "Reason": "Scope for improvement. Heavier computation. Gradient boosting with strong regularisation."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Decision Tree",
+      "Accuracy": 0.021666666666666667,
+      "Precision": 0.020327200577200576,
+      "Recall": 0.021666666666666667,
+      "Weighted_F1": 0.02014960297986614,
+      "ROC_AUC": null,
+      "Training_Time": 0.08818745613098145,
+      "Prediction_Time": 0.001386404037475586,
+      "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Extra Trees",
+      "Accuracy": 0.018333333333333333,
+      "Precision": 0.020488215488215486,
+      "Recall": 0.018333333333333333,
+      "Weighted_F1": 0.018804371926662948,
+      "ROC_AUC": null,
+      "Training_Time": 1.1354966163635254,
+      "Prediction_Time": 0.0660243034362793,
+      "Reason": "Scope for improvement. Heavier computation. Randomised splits — fast ensemble."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Hard Voting",
+      "Accuracy": 0.02,
+      "Precision": 0.02091555829791124,
+      "Recall": 0.02,
+      "Weighted_F1": 0.018354376451435273,
+      "ROC_AUC": null,
+      "Training_Time": 16.90915608406067,
+      "Prediction_Time": 0.25136327743530273,
+      "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Soft Voting",
+      "Accuracy": 0.016666666666666666,
+      "Precision": 0.021907351907351907,
+      "Recall": 0.016666666666666666,
+      "Weighted_F1": 0.018001894526780107,
+      "ROC_AUC": null,
+      "Training_Time": 16.349190711975098,
+      "Prediction_Time": 0.26776599884033203,
+      "Reason": "Scope for improvement. Heavier computation. Probability-weighted vote across top models."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Random Forest",
+      "Accuracy": 0.016666666666666666,
+      "Precision": 0.016946969696969696,
+      "Recall": 0.016666666666666666,
+      "Weighted_F1": 0.01648558059587471,
+      "ROC_AUC": null,
+      "Training_Time": 1.8448224067687988,
+      "Prediction_Time": 0.08556032180786133,
+      "Reason": "Scope for improvement. Heavier computation. Ensemble bagging — reduced overfitting."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Stacking",
+      "Accuracy": 0.016666666666666666,
+      "Precision": 0.015086675020885548,
+      "Recall": 0.016666666666666666,
+      "Weighted_F1": 0.014762504269750648,
+      "ROC_AUC": null,
+      "Training_Time": 187.28062057495117,
+      "Prediction_Time": 0.21937298774719238,
+      "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.011666666666666667,
+      "Precision": 0.009922558922558923,
+      "Recall": 0.011666666666666667,
+      "Weighted_F1": 0.010519139729666045,
+      "ROC_AUC": null,
+      "Training_Time": 61.94088172912598,
+      "Prediction_Time": 0.11795210838317871,
+      "Reason": "Scope for improvement. Heavier computation. Sequential boosting corrected previous mistakes."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Bagging",
+      "Accuracy": 0.01,
+      "Precision": 0.009652777777777777,
+      "Recall": 0.01,
+      "Weighted_F1": 0.009587425835507677,
+      "ROC_AUC": null,
+      "Training_Time": 7.142611503601074,
+      "Prediction_Time": 0.5873863697052002,
+      "Reason": "Scope for improvement. Heavier computation. Variance reduction via bootstrap aggregation."
+    },
+    {
+      "Type": "Individual",
+      "Model": "HistGradientBoosting",
+      "Accuracy": 0.008333333333333333,
+      "Precision": 0.006865588115588116,
+      "Recall": 0.008333333333333333,
+      "Weighted_F1": 0.007423813156078601,
+      "ROC_AUC": null,
+      "Training_Time": 26.63224148750305,
+      "Prediction_Time": 0.7330729961395264,
+      "Reason": "Scope for improvement. Heavier computation. Histogram optimisation — efficient on large data."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Support Vector Machine",
+      "Accuracy": 0.008333333333333333,
+      "Precision": 0.007348484848484849,
+      "Recall": 0.008333333333333333,
+      "Weighted_F1": 0.007299783549783548,
+      "ROC_AUC": null,
+      "Training_Time": 4.068344831466675,
+      "Prediction_Time": 0.1992509365081787,
+      "Reason": "Scope for improvement. Heavier computation. Max-margin classifier with RBF kernel."
+    },
+    {
+      "Type": "Individual",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.008333333333333333,
+      "Precision": 0.005617588932806324,
+      "Recall": 0.008333333333333333,
+      "Weighted_F1": 0.006595804026194518,
+      "ROC_AUC": null,
+      "Training_Time": 0.16021299362182617,
+      "Prediction_Time": 0.004158496856689453,
+      "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+    },
+    {
+      "Type": "Individual",
+      "Model": "AdaBoost",
+      "Accuracy": 0.0033333333333333335,
+      "Precision": 0.0013888888888888887,
+      "Recall": 0.0033333333333333335,
+      "Weighted_F1": 0.0019444444444444442,
+      "ROC_AUC": null,
+      "Training_Time": 1.2833969593048096,
+      "Prediction_Time": 0.05644559860229492,
+      "Reason": "Scope for improvement. Heavier computation. Iterative boosting of weak learners."
+    }
+  ],
+  "ensemble_combinations": {
+    "Hard Voting": {
+      "Combination": [
+        "XGBoost",
+        "Decision Tree",
+        "Extra Trees"
+      ]
+    },
+    "Soft Voting": {
+      "Combination": [
+        "XGBoost",
+        "Decision Tree",
+        "Extra Trees"
+      ]
+    },
+    "Bagging": {
+      "Combination": [
+        "Decision Tree × 200 bootstrap samples"
+      ]
+    },
+    "AdaBoost": {
+      "Combination": [
+        "Weak Decision Tree (depth=2) × 200"
+      ]
+    },
+    "Stacking": {
+      "Combination": [
+        "Random Forest",
+        "Extra Trees",
+        "Gradient Boosting",
+        "Meta: Logistic Regression"
+      ]
+    }
+  },
+  "best_individual_model": "XGBoost",
+  "best_ensemble_model": "Hard Voting",
+  "final_winner": "XGBoost",
+  "winner_type": "Individual Model",
+  "label_map": {
+    "1": "Malicious",
+    "2": "Class_2",
+    "3": "Class_3",
+    "4": "Class_4",
+    "5": "Class_5",
+    "6": "Class_6",
+    "7": "Class_7",
+    "8": "Class_8",
+    "9": "Class_9",
+    "10": "Class_10",
+    "11": "Class_11",
+    "12": "Class_12",
+    "13": "Class_13",
+    "14": "Class_14",
+    "15": "Class_15",
+    "16": "Class_16",
+    "17": "Class_17",
+    "18": "Class_18",
+    "19": "Class_19",
+    "20": "Class_20",
+    "21": "Class_21",
+    "22": "Class_22",
+    "23": "Class_23",
+    "24": "Class_24",
+    "25": "Class_25",
+    "26": "Class_26",
+    "27": "Class_27",
+    "28": "Class_28",
+    "29": "Class_29",
+    "30": "Class_30",
+    "31": "Class_31",
+    "32": "Class_32",
+    "33": "Class_33",
+    "34": "Class_34",
+    "35": "Class_35",
+    "36": "Class_36",
+    "37": "Class_37",
+    "38": "Class_38",
+    "39": "Class_39",
+    "40": "Class_40",
+    "41": "Class_41",
+    "42": "Class_42",
+    "43": "Class_43",
+    "44": "Class_44",
+    "45": "Class_45",
+    "46": "Class_46",
+    "47": "Class_47",
+    "48": "Class_48",
+    "49": "Class_49",
+    "50": "Class_50",
+    "51": "Class_51",
+    "52": "Class_52",
+    "53": "Class_53",
+    "54": "Class_54",
+    "55": "Class_55",
+    "56": "Class_56",
+    "57": "Class_57",
+    "58": "Class_58",
+    "59": "Class_59",
+    "60": "Class_60",
+    "61": "Class_61",
+    "62": "Class_62",
+    "63": "Class_63",
+    "64": "Class_64",
+    "65": "Class_65",
+    "66": "Class_66",
+    "67": "Class_67",
+    "68": "Class_68",
+    "69": "Class_69",
+    "70": "Class_70",
+    "71": "Class_71",
+    "72": "Class_72"
+  },
+  "label_map_inv": {
+    "Malicious": "1",
+    "Class_2": "2",
+    "Class_3": "3",
+    "Class_4": "4",
+    "Class_5": "5",
+    "Class_6": "6",
+    "Class_7": "7",
+    "Class_8": "8",
+    "Class_9": "9",
+    "Class_10": "10",
+    "Class_11": "11",
+    "Class_12": "12",
+    "Class_13": "13",
+    "Class_14": "14",
+    "Class_15": "15",
+    "Class_16": "16",
+    "Class_17": "17",
+    "Class_18": "18",
+    "Class_19": "19",
+    "Class_20": "20",
+    "Class_21": "21",
+    "Class_22": "22",
+    "Class_23": "23",
+    "Class_24": "24",
+    "Class_25": "25",
+    "Class_26": "26",
+    "Class_27": "27",
+    "Class_28": "28",
+    "Class_29": "29",
+    "Class_30": "30",
+    "Class_31": "31",
+    "Class_32": "32",
+    "Class_33": "33",
+    "Class_34": "34",
+    "Class_35": "35",
+    "Class_36": "36",
+    "Class_37": "37",
+    "Class_38": "38",
+    "Class_39": "39",
+    "Class_40": "40",
+    "Class_41": "41",
+    "Class_42": "42",
+    "Class_43": "43",
+    "Class_44": "44",
+    "Class_45": "45",
+    "Class_46": "46",
+    "Class_47": "47",
+    "Class_48": "48",
+    "Class_49": "49",
+    "Class_50": "50",
+    "Class_51": "51",
+    "Class_52": "52",
+    "Class_53": "53",
+    "Class_54": "54",
+    "Class_55": "55",
+    "Class_56": "56",
+    "Class_57": "57",
+    "Class_58": "58",
+    "Class_59": "59",
+    "Class_60": "60",
+    "Class_61": "61",
+    "Class_62": "62",
+    "Class_63": "63",
+    "Class_64": "64",
+    "Class_65": "65",
+    "Class_66": "66",
+    "Class_67": "67",
+    "Class_68": "68",
+    "Class_69": "69",
+    "Class_70": "70",
+    "Class_71": "71",
+    "Class_72": "72"
+  },
+  "target_column": "Incident Resolution Time (in Hours)",
+  "target_classes": [
+    {
+      "encoded": 0,
+      "raw": "1.0",
+      "display": "Malicious"
+    },
+    {
+      "encoded": 1,
+      "raw": "2.0",
+      "display": "Class_2"
+    },
+    {
+      "encoded": 2,
+      "raw": "3.0",
+      "display": "Class_3"
+    },
+    {
+      "encoded": 3,
+      "raw": "4.0",
+      "display": "Class_4"
+    },
+    {
+      "encoded": 4,
+      "raw": "5.0",
+      "display": "Class_5"
+    },
+    {
+      "encoded": 5,
+      "raw": "6.0",
+      "display": "Class_6"
+    },
+    {
+      "encoded": 6,
+      "raw": "7.0",
+      "display": "Class_7"
+    },
+    {
+      "encoded": 7,
+      "raw": "8.0",
+      "display": "Class_8"
+    },
+    {
+      "encoded": 8,
+      "raw": "9.0",
+      "display": "Class_9"
+    },
+    {
+      "encoded": 9,
+      "raw": "10.0",
+      "display": "Class_10"
+    },
+    {
+      "encoded": 10,
+      "raw": "11.0",
+      "display": "Class_11"
+    },
+    {
+      "encoded": 11,
+      "raw": "12.0",
+      "display": "Class_12"
+    },
+    {
+      "encoded": 12,
+      "raw": "13.0",
+      "display": "Class_13"
+    },
+    {
+      "encoded": 13,
+      "raw": "14.0",
+      "display": "Class_14"
+    },
+    {
+      "encoded": 14,
+      "raw": "15.0",
+      "display": "Class_15"
+    },
+    {
+      "encoded": 15,
+      "raw": "16.0",
+      "display": "Class_16"
+    },
+    {
+      "encoded": 16,
+      "raw": "17.0",
+      "display": "Class_17"
+    },
+    {
+      "encoded": 17,
+      "raw": "18.0",
+      "display": "Class_18"
+    },
+    {
+      "encoded": 18,
+      "raw": "19.0",
+      "display": "Class_19"
+    },
+    {
+      "encoded": 19,
+      "raw": "20.0",
+      "display": "Class_20"
+    },
+    {
+      "encoded": 20,
+      "raw": "21.0",
+      "display": "Class_21"
+    },
+    {
+      "encoded": 21,
+      "raw": "22.0",
+      "display": "Class_22"
+    },
+    {
+      "encoded": 22,
+      "raw": "23.0",
+      "display": "Class_23"
+    },
+    {
+      "encoded": 23,
+      "raw": "24.0",
+      "display": "Class_24"
+    },
+    {
+      "encoded": 24,
+      "raw": "25.0",
+      "display": "Class_25"
+    },
+    {
+      "encoded": 25,
+      "raw": "26.0",
+      "display": "Class_26"
+    },
+    {
+      "encoded": 26,
+      "raw": "27.0",
+      "display": "Class_27"
+    },
+    {
+      "encoded": 27,
+      "raw": "28.0",
+      "display": "Class_28"
+    },
+    {
+      "encoded": 28,
+      "raw": "29.0",
+      "display": "Class_29"
+    },
+    {
+      "encoded": 29,
+      "raw": "30.0",
+      "display": "Class_30"
+    },
+    {
+      "encoded": 30,
+      "raw": "31.0",
+      "display": "Class_31"
+    },
+    {
+      "encoded": 31,
+      "raw": "32.0",
+      "display": "Class_32"
+    },
+    {
+      "encoded": 32,
+      "raw": "33.0",
+      "display": "Class_33"
+    },
+    {
+      "encoded": 33,
+      "raw": "34.0",
+      "display": "Class_34"
+    },
+    {
+      "encoded": 34,
+      "raw": "35.0",
+      "display": "Class_35"
+    },
+    {
+      "encoded": 35,
+      "raw": "36.0",
+      "display": "Class_36"
+    },
+    {
+      "encoded": 36,
+      "raw": "37.0",
+      "display": "Class_37"
+    },
+    {
+      "encoded": 37,
+      "raw": "38.0",
+      "display": "Class_38"
+    },
+    {
+      "encoded": 38,
+      "raw": "39.0",
+      "display": "Class_39"
+    },
+    {
+      "encoded": 39,
+      "raw": "40.0",
+      "display": "Class_40"
+    },
+    {
+      "encoded": 40,
+      "raw": "41.0",
+      "display": "Class_41"
+    },
+    {
+      "encoded": 41,
+      "raw": "42.0",
+      "display": "Class_42"
+    },
+    {
+      "encoded": 42,
+      "raw": "43.0",
+      "display": "Class_43"
+    },
+    {
+      "encoded": 43,
+      "raw": "44.0",
+      "display": "Class_44"
+    },
+    {
+      "encoded": 44,
+      "raw": "45.0",
+      "display": "Class_45"
+    },
+    {
+      "encoded": 45,
+      "raw": "46.0",
+      "display": "Class_46"
+    },
+    {
+      "encoded": 46,
+      "raw": "47.0",
+      "display": "Class_47"
+    },
+    {
+      "encoded": 47,
+      "raw": "48.0",
+      "display": "Class_48"
+    },
+    {
+      "encoded": 48,
+      "raw": "49.0",
+      "display": "Class_49"
+    },
+    {
+      "encoded": 49,
+      "raw": "50.0",
+      "display": "Class_50"
+    },
+    {
+      "encoded": 50,
+      "raw": "51.0",
+      "display": "Class_51"
+    },
+    {
+      "encoded": 51,
+      "raw": "52.0",
+      "display": "Class_52"
+    },
+    {
+      "encoded": 52,
+      "raw": "53.0",
+      "display": "Class_53"
+    },
+    {
+      "encoded": 53,
+      "raw": "54.0",
+      "display": "Class_54"
+    },
+    {
+      "encoded": 54,
+      "raw": "55.0",
+      "display": "Class_55"
+    },
+    {
+      "encoded": 55,
+      "raw": "56.0",
+      "display": "Class_56"
+    },
+    {
+      "encoded": 56,
+      "raw": "57.0",
+      "display": "Class_57"
+    },
+    {
+      "encoded": 57,
+      "raw": "58.0",
+      "display": "Class_58"
+    },
+    {
+      "encoded": 58,
+      "raw": "59.0",
+      "display": "Class_59"
+    },
+    {
+      "encoded": 59,
+      "raw": "60.0",
+      "display": "Class_60"
+    },
+    {
+      "encoded": 60,
+      "raw": "61.0",
+      "display": "Class_61"
+    },
+    {
+      "encoded": 61,
+      "raw": "62.0",
+      "display": "Class_62"
+    },
+    {
+      "encoded": 62,
+      "raw": "63.0",
+      "display": "Class_63"
+    },
+    {
+      "encoded": 63,
+      "raw": "64.0",
+      "display": "Class_64"
+    },
+    {
+      "encoded": 64,
+      "raw": "65.0",
+      "display": "Class_65"
+    },
+    {
+      "encoded": 65,
+      "raw": "66.0",
+      "display": "Class_66"
+    },
+    {
+      "encoded": 66,
+      "raw": "67.0",
+      "display": "Class_67"
+    },
+    {
+      "encoded": 67,
+      "raw": "68.0",
+      "display": "Class_68"
+    },
+    {
+      "encoded": 68,
+      "raw": "69.0",
+      "display": "Class_69"
+    },
+    {
+      "encoded": 69,
+      "raw": "70.0",
+      "display": "Class_70"
+    },
+    {
+      "encoded": 70,
+      "raw": "71.0",
+      "display": "Class_71"
+    },
+    {
+      "encoded": 71,
+      "raw": "72.0",
+      "display": "Class_72"
+    }
+  ],
+  "anomaly_detection": {
+    "method": "IsolationForest",
+    "status": "completed",
+    "numeric_columns_used": [
+      "Year",
+      "Financial Loss (in Million $)",
+      "Number of Affected Users"
+    ],
+    "contamination": 0.05,
+    "summary": {
+      "total_records": 3000,
+      "anomalies": 150,
+      "normal": 2850,
+      "anomaly_rate_pct": 5
+    },
+    "top_attack": "Class_14",
+    "risk_breakdown": {
+      "Critical": 32,
+      "High": 118,
+      "Medium": 0,
+      "Low": 0
+    },
+    "score_stats": {
+      "isolation_score_min": -0.06123816993488551,
+      "isolation_score_max": 0.12360253783203717,
+      "isolation_score_mean": 0.059769489895863545,
+      "threat_score_mean": 75.056,
+      "confidence_mean": 12.241666666666667
+    },
+    "top_features": [
+      {
+        "feature": "Number of Affected Users",
+        "contribution_pct": 34
+      },
+      {
+        "feature": "Financial Loss (in Million $)",
+        "contribution_pct": 33.5
+      },
+      {
+        "feature": "Year",
+        "contribution_pct": 32.5
+      }
+    ],
+    "anomalies_by_target_class": [
+      {
+        "attack_type": "Class_10",
+        "anomalies": 6,
+        "total": 48,
+        "pct": 12.5
+      },
+      {
+        "attack_type": "Class_11",
+        "anomalies": 2,
+        "total": 50,
+        "pct": 4
+      },
+      {
+        "attack_type": "Class_12",
+        "anomalies": 2,
+        "total": 33,
+        "pct": 6.06
+      },
+      {
+        "attack_type": "Class_13",
+        "anomalies": 3,
+        "total": 41,
+        "pct": 7.32
+      },
+      {
+        "attack_type": "Class_14",
+        "anomalies": 7,
+        "total": 41,
+        "pct": 17.07
+      },
+      {
+        "attack_type": "Class_15",
+        "anomalies": 2,
+        "total": 52,
+        "pct": 3.85
+      },
+      {
+        "attack_type": "Class_16",
+        "anomalies": 2,
+        "total": 40,
+        "pct": 5
+      },
+      {
+        "attack_type": "Class_17",
+        "anomalies": 2,
+        "total": 44,
+        "pct": 4.55
+      },
+      {
+        "attack_type": "Class_18",
+        "anomalies": 0,
+        "total": 41,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_19",
+        "anomalies": 2,
+        "total": 46,
+        "pct": 4.35
+      },
+      {
+        "attack_type": "Class_2",
+        "anomalies": 1,
+        "total": 46,
+        "pct": 2.17
+      },
+      {
+        "attack_type": "Class_20",
+        "anomalies": 2,
+        "total": 54,
+        "pct": 3.7
+      },
+      {
+        "attack_type": "Class_21",
+        "anomalies": 3,
+        "total": 47,
+        "pct": 6.38
+      },
+      {
+        "attack_type": "Class_22",
+        "anomalies": 2,
+        "total": 36,
+        "pct": 5.56
+      },
+      {
+        "attack_type": "Class_23",
+        "anomalies": 3,
+        "total": 38,
+        "pct": 7.89
+      },
+      {
+        "attack_type": "Class_24",
+        "anomalies": 3,
+        "total": 33,
+        "pct": 9.09
+      },
+      {
+        "attack_type": "Class_25",
+        "anomalies": 2,
+        "total": 35,
+        "pct": 5.71
+      },
+      {
+        "attack_type": "Class_26",
+        "anomalies": 2,
+        "total": 50,
+        "pct": 4
+      },
+      {
+        "attack_type": "Class_27",
+        "anomalies": 0,
+        "total": 45,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_28",
+        "anomalies": 3,
+        "total": 38,
+        "pct": 7.89
+      },
+      {
+        "attack_type": "Class_29",
+        "anomalies": 1,
+        "total": 54,
+        "pct": 1.85
+      },
+      {
+        "attack_type": "Class_3",
+        "anomalies": 2,
+        "total": 36,
+        "pct": 5.56
+      },
+      {
+        "attack_type": "Class_30",
+        "anomalies": 2,
+        "total": 49,
+        "pct": 4.08
+      },
+      {
+        "attack_type": "Class_31",
+        "anomalies": 2,
+        "total": 47,
+        "pct": 4.26
+      },
+      {
+        "attack_type": "Class_32",
+        "anomalies": 3,
+        "total": 49,
+        "pct": 6.12
+      },
+      {
+        "attack_type": "Class_33",
+        "anomalies": 2,
+        "total": 34,
+        "pct": 5.88
+      },
+      {
+        "attack_type": "Class_34",
+        "anomalies": 0,
+        "total": 33,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_35",
+        "anomalies": 3,
+        "total": 42,
+        "pct": 7.14
+      },
+      {
+        "attack_type": "Class_36",
+        "anomalies": 2,
+        "total": 32,
+        "pct": 6.25
+      },
+      {
+        "attack_type": "Class_37",
+        "anomalies": 2,
+        "total": 52,
+        "pct": 3.85
+      },
+      {
+        "attack_type": "Class_38",
+        "anomalies": 2,
+        "total": 36,
+        "pct": 5.56
+      },
+      {
+        "attack_type": "Class_39",
+        "anomalies": 2,
+        "total": 41,
+        "pct": 4.88
+      },
+      {
+        "attack_type": "Class_4",
+        "anomalies": 3,
+        "total": 48,
+        "pct": 6.25
+      },
+      {
+        "attack_type": "Class_40",
+        "anomalies": 2,
+        "total": 34,
+        "pct": 5.88
+      },
+      {
+        "attack_type": "Class_41",
+        "anomalies": 2,
+        "total": 44,
+        "pct": 4.55
+      },
+      {
+        "attack_type": "Class_42",
+        "anomalies": 1,
+        "total": 47,
+        "pct": 2.13
+      },
+      {
+        "attack_type": "Class_43",
+        "anomalies": 4,
+        "total": 56,
+        "pct": 7.14
+      },
+      {
+        "attack_type": "Class_44",
+        "anomalies": 2,
+        "total": 51,
+        "pct": 3.92
+      },
+      {
+        "attack_type": "Class_45",
+        "anomalies": 4,
+        "total": 39,
+        "pct": 10.26
+      },
+      {
+        "attack_type": "Class_46",
+        "anomalies": 1,
+        "total": 33,
+        "pct": 3.03
+      },
+      {
+        "attack_type": "Class_47",
+        "anomalies": 0,
+        "total": 45,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_48",
+        "anomalies": 5,
+        "total": 40,
+        "pct": 12.5
+      },
+      {
+        "attack_type": "Class_49",
+        "anomalies": 4,
+        "total": 36,
+        "pct": 11.11
+      },
+      {
+        "attack_type": "Class_5",
+        "anomalies": 0,
+        "total": 40,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_50",
+        "anomalies": 0,
+        "total": 29,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_51",
+        "anomalies": 4,
+        "total": 41,
+        "pct": 9.76
+      },
+      {
+        "attack_type": "Class_52",
+        "anomalies": 1,
+        "total": 31,
+        "pct": 3.23
+      },
+      {
+        "attack_type": "Class_53",
+        "anomalies": 1,
+        "total": 41,
+        "pct": 2.44
+      },
+      {
+        "attack_type": "Class_54",
+        "anomalies": 0,
+        "total": 54,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_55",
+        "anomalies": 4,
+        "total": 47,
+        "pct": 8.51
+      },
+      {
+        "attack_type": "Class_56",
+        "anomalies": 4,
+        "total": 46,
+        "pct": 8.7
+      },
+      {
+        "attack_type": "Class_57",
+        "anomalies": 2,
+        "total": 50,
+        "pct": 4
+      },
+      {
+        "attack_type": "Class_58",
+        "anomalies": 1,
+        "total": 46,
+        "pct": 2.17
+      },
+      {
+        "attack_type": "Class_59",
+        "anomalies": 5,
+        "total": 44,
+        "pct": 11.36
+      },
+      {
+        "attack_type": "Class_6",
+        "anomalies": 3,
+        "total": 36,
+        "pct": 8.33
+      },
+      {
+        "attack_type": "Class_60",
+        "anomalies": 0,
+        "total": 31,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_61",
+        "anomalies": 4,
+        "total": 40,
+        "pct": 10
+      },
+      {
+        "attack_type": "Class_62",
+        "anomalies": 1,
+        "total": 38,
+        "pct": 2.63
+      },
+      {
+        "attack_type": "Class_63",
+        "anomalies": 1,
+        "total": 47,
+        "pct": 2.13
+      },
+      {
+        "attack_type": "Class_64",
+        "anomalies": 2,
+        "total": 43,
+        "pct": 4.65
+      },
+      {
+        "attack_type": "Class_65",
+        "anomalies": 2,
+        "total": 38,
+        "pct": 5.26
+      },
+      {
+        "attack_type": "Class_66",
+        "anomalies": 3,
+        "total": 46,
+        "pct": 6.52
+      },
+      {
+        "attack_type": "Class_67",
+        "anomalies": 0,
+        "total": 44,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_68",
+        "anomalies": 0,
+        "total": 35,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_69",
+        "anomalies": 3,
+        "total": 39,
+        "pct": 7.69
+      },
+      {
+        "attack_type": "Class_7",
+        "anomalies": 3,
+        "total": 36,
+        "pct": 8.33
+      },
+      {
+        "attack_type": "Class_70",
+        "anomalies": 1,
+        "total": 33,
+        "pct": 3.03
+      },
+      {
+        "attack_type": "Class_71",
+        "anomalies": 2,
+        "total": 42,
+        "pct": 4.76
+      },
+      {
+        "attack_type": "Class_72",
+        "anomalies": 0,
+        "total": 42,
+        "pct": 0
+      },
+      {
+        "attack_type": "Class_8",
+        "anomalies": 2,
+        "total": 44,
+        "pct": 4.55
+      },
+      {
+        "attack_type": "Class_9",
+        "anomalies": 1,
+        "total": 32,
+        "pct": 3.12
+      },
+      {
+        "attack_type": "Malicious",
+        "anomalies": 0,
+        "total": 29,
+        "pct": 0
+      }
+    ],
+    "records": [
+      {
+        "record_id": 33,
+        "prediction": "Class_21",
+        "isolation_score": -0.0181,
+        "threat_score": 76.6,
+        "risk_level": "High",
+        "confidence": 14.6,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.67σ)",
+          "Number of Affected Users: High (1.61σ)",
+          "Year: High (0.85σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2022,
+        "Financial Loss (in Million $)": 98.47,
+        "Number of Affected Users": 972469
+      },
+      {
+        "record_id": 52,
+        "prediction": "Class_30",
+        "isolation_score": -0.0177,
+        "threat_score": 76.4,
+        "risk_level": "High",
+        "confidence": 14.3,
+        "reasons": [
+          "Number of Affected Users: Low (1.68σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.22σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 85.58,
+        "Number of Affected Users": 17229
+      },
+      {
+        "record_id": 59,
+        "prediction": "Class_14",
+        "isolation_score": -0.0098,
+        "threat_score": 72.2,
+        "risk_level": "High",
+        "confidence": 7.9,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.49σ)",
+          "Number of Affected Users: Low (1.42σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 93.32,
+        "Number of Affected Users": 93185
+      },
+      {
+        "record_id": 80,
+        "prediction": "Class_66",
+        "isolation_score": -0.0024,
+        "threat_score": 68.2,
+        "risk_level": "High",
+        "confidence": 2,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.55σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.01σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 5.8,
+        "Number of Affected Users": 508649
+      },
+      {
+        "record_id": 94,
+        "prediction": "Class_55",
+        "isolation_score": -0.0344,
+        "threat_score": 85.5,
+        "risk_level": "Critical",
+        "confidence": 27.8,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.7σ)",
+          "Number of Affected Users: High (1.55σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 1.51,
+        "Number of Affected Users": 954902
+      },
+      {
+        "record_id": 116,
+        "prediction": "Class_25",
+        "isolation_score": -0.0127,
+        "threat_score": 73.8,
+        "risk_level": "High",
+        "confidence": 10.3,
+        "reasons": [
+          "Number of Affected Users: High (1.69σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.07σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 81.26,
+        "Number of Affected Users": 993903
+      },
+      {
+        "record_id": 134,
+        "prediction": "Class_58",
+        "isolation_score": -0.038,
+        "threat_score": 87.4,
+        "risk_level": "Critical",
+        "confidence": 30.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.74σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (1.21σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 15.76,
+        "Number of Affected Users": 424
+      },
+      {
+        "record_id": 141,
+        "prediction": "Class_55",
+        "isolation_score": -0.0083,
+        "threat_score": 71.3,
+        "risk_level": "High",
+        "confidence": 6.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.71σ)",
+          "Financial Loss (in Million $): High (1.42σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 91.24,
+        "Number of Affected Users": 8787
+      },
+      {
+        "record_id": 155,
+        "prediction": "Class_69",
+        "isolation_score": -0.0216,
+        "threat_score": 78.6,
+        "risk_level": "High",
+        "confidence": 17.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.62σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.18σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 3.93,
+        "Number of Affected Users": 845785
+      },
+      {
+        "record_id": 156,
+        "prediction": "Class_12",
+        "isolation_score": -0.0276,
+        "threat_score": 81.8,
+        "risk_level": "Critical",
+        "confidence": 22.3,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.7σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (1.33σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 99.41,
+        "Number of Affected Users": 120048
+      },
+      {
+        "record_id": 163,
+        "prediction": "Class_20",
+        "isolation_score": -0.0068,
+        "threat_score": 70.6,
+        "risk_level": "High",
+        "confidence": 5.5,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.69σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.54σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 99.03,
+        "Number of Affected Users": 349008
+      },
+      {
+        "record_id": 184,
+        "prediction": "Class_16",
+        "isolation_score": -0.0038,
+        "threat_score": 68.9,
+        "risk_level": "High",
+        "confidence": 3,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.73σ)",
+          "Number of Affected Users: High (1.26σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 0.54,
+        "Number of Affected Users": 869574
+      },
+      {
+        "record_id": 227,
+        "prediction": "Class_14",
+        "isolation_score": -0.0175,
+        "threat_score": 76.3,
+        "risk_level": "High",
+        "confidence": 14.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (0.85σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 26.12,
+        "Number of Affected Users": 21580
+      },
+      {
+        "record_id": 245,
+        "prediction": "Class_22",
+        "isolation_score": -0.0254,
+        "threat_score": 80.6,
+        "risk_level": "Critical",
+        "confidence": 20.6,
+        "reasons": [
+          "Number of Affected Users: Low (1.64σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (1.26σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 14.09,
+        "Number of Affected Users": 28398
+      },
+      {
+        "record_id": 255,
+        "prediction": "Class_69",
+        "isolation_score": -0.0339,
+        "threat_score": 85.2,
+        "risk_level": "Critical",
+        "confidence": 27.4,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.3σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 87.78,
+        "Number of Affected Users": 6456
+      },
+      {
+        "record_id": 265,
+        "prediction": "Class_49",
+        "isolation_score": -0.0217,
+        "threat_score": 78.6,
+        "risk_level": "High",
+        "confidence": 17.6,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.61σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.16σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 4.01,
+        "Number of Affected Users": 841054
+      },
+      {
+        "record_id": 283,
+        "prediction": "Class_48",
+        "isolation_score": -0.0038,
+        "threat_score": 68.9,
+        "risk_level": "High",
+        "confidence": 3,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.08σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 52.8,
+        "Number of Affected Users": 21810
+      },
+      {
+        "record_id": 284,
+        "prediction": "Class_7",
+        "isolation_score": -0.0206,
+        "threat_score": 78,
+        "risk_level": "High",
+        "confidence": 16.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Financial Loss (in Million $): High (1.53σ)",
+          "Year: Low (0.55σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2018,
+        "Financial Loss (in Million $)": 94.6,
+        "Number of Affected Users": 7347
+      },
+      {
+        "record_id": 376,
+        "prediction": "Class_61",
+        "isolation_score": -0.0114,
+        "threat_score": 73,
+        "risk_level": "High",
+        "confidence": 9.2,
+        "reasons": [
+          "Number of Affected Users: Low (1.64σ)",
+          "Financial Loss (in Million $): Low (1.46σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 8.42,
+        "Number of Affected Users": 29671
+      },
+      {
+        "record_id": 384,
+        "prediction": "Class_45",
+        "isolation_score": -0.0034,
+        "threat_score": 68.7,
+        "risk_level": "High",
+        "confidence": 2.8,
+        "reasons": [
+          "Number of Affected Users: Low (1.62σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.11σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 82.54,
+        "Number of Affected Users": 34240
+      },
+      {
+        "record_id": 406,
+        "prediction": "Class_35",
+        "isolation_score": -0.0068,
+        "threat_score": 70.6,
+        "risk_level": "High",
+        "confidence": 5.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.69σ)",
+          "Number of Affected Users: Low (1.42σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 1.73,
+        "Number of Affected Users": 91560
+      },
+      {
+        "record_id": 419,
+        "prediction": "Class_29",
+        "isolation_score": -0.0174,
+        "threat_score": 76.3,
+        "risk_level": "High",
+        "confidence": 14,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.72σ)",
+          "Number of Affected Users: High (1.54σ)",
+          "Year: Low (0.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2019,
+        "Financial Loss (in Million $)": 99.97,
+        "Number of Affected Users": 950451
+      },
+      {
+        "record_id": 431,
+        "prediction": "Class_51",
+        "isolation_score": -0.0223,
+        "threat_score": 78.9,
+        "risk_level": "High",
+        "confidence": 18.1,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.65σ)",
+          "Number of Affected Users: Low (1.63σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 2.85,
+        "Number of Affected Users": 30883
+      },
+      {
+        "record_id": 439,
+        "prediction": "Class_8",
+        "isolation_score": -0.0082,
+        "threat_score": 71.3,
+        "risk_level": "High",
+        "confidence": 6.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.66σ)",
+          "Financial Loss (in Million $): Low (1.57σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 5.21,
+        "Number of Affected Users": 22635
+      },
+      {
+        "record_id": 479,
+        "prediction": "Class_10",
+        "isolation_score": -0.0052,
+        "threat_score": 69.7,
+        "risk_level": "High",
+        "confidence": 4.2,
+        "reasons": [
+          "Number of Affected Users: Low (1.7σ)",
+          "Year: Low (1.25σ)",
+          "Financial Loss (in Million $): Low (0.97σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 22.48,
+        "Number of Affected Users": 10438
+      },
+      {
+        "record_id": 503,
+        "prediction": "Class_23",
+        "isolation_score": -0.0019,
+        "threat_score": 67.9,
+        "risk_level": "High",
+        "confidence": 1.5,
+        "reasons": [
+          "Number of Affected Users: Low (1.74σ)",
+          "Financial Loss (in Million $): High (1.25σ)",
+          "Year: Low (0.55σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2018,
+        "Financial Loss (in Million $)": 86.38,
+        "Number of Affected Users": 1174
+      },
+      {
+        "record_id": 504,
+        "prediction": "Class_65",
+        "isolation_score": -0.0046,
+        "threat_score": 69.4,
+        "risk_level": "High",
+        "confidence": 3.8,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.55σ)",
+          "Financial Loss (in Million $): Low (0.86σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 25.7,
+        "Number of Affected Users": 953987
+      },
+      {
+        "record_id": 516,
+        "prediction": "Class_51",
+        "isolation_score": -0.0212,
+        "threat_score": 78.3,
+        "risk_level": "High",
+        "confidence": 17.1,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 98.78,
+        "Number of Affected Users": 140958
+      },
+      {
+        "record_id": 518,
+        "prediction": "Class_36",
+        "isolation_score": -0.0005,
+        "threat_score": 67.2,
+        "risk_level": "High",
+        "confidence": 0.4,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (0.65σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 69.34,
+        "Number of Affected Users": 20269
+      },
+      {
+        "record_id": 540,
+        "prediction": "Class_44",
+        "isolation_score": -0.0011,
+        "threat_score": 67.5,
+        "risk_level": "High",
+        "confidence": 0.9,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.41σ)",
+          "Financial Loss (in Million $): Low (1.18σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 16.61,
+        "Number of Affected Users": 912183
+      },
+      {
+        "record_id": 545,
+        "prediction": "Class_32",
+        "isolation_score": -0.0022,
+        "threat_score": 68.1,
+        "risk_level": "High",
+        "confidence": 1.8,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Financial Loss (in Million $): Low (1.39σ)",
+          "Year: High (0.85σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2022,
+        "Financial Loss (in Million $)": 10.44,
+        "Number of Affected Users": 19404
+      },
+      {
+        "record_id": 577,
+        "prediction": "Class_3",
+        "isolation_score": -0.0363,
+        "threat_score": 86.5,
+        "risk_level": "Critical",
+        "confidence": 29.3,
+        "reasons": [
+          "Number of Affected Users: Low (1.74σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.22σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 15.34,
+        "Number of Affected Users": 1068
+      },
+      {
+        "record_id": 625,
+        "prediction": "Class_15",
+        "isolation_score": -0.031,
+        "threat_score": 83.6,
+        "risk_level": "Critical",
+        "confidence": 25,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.7σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.41σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 1.52,
+        "Number of Affected Users": 913114
+      },
+      {
+        "record_id": 653,
+        "prediction": "Class_59",
+        "isolation_score": -0.0024,
+        "threat_score": 68.2,
+        "risk_level": "High",
+        "confidence": 2,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.69σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.29σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 99.28,
+        "Number of Affected Users": 589898
+      },
+      {
+        "record_id": 668,
+        "prediction": "Class_6",
+        "isolation_score": -0.0017,
+        "threat_score": 67.8,
+        "risk_level": "High",
+        "confidence": 1.4,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (1.48σ)",
+          "Financial Loss (in Million $): Low (1.15σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 17.38,
+        "Number of Affected Users": 75314
+      },
+      {
+        "record_id": 675,
+        "prediction": "Class_57",
+        "isolation_score": -0.0102,
+        "threat_score": 72.4,
+        "risk_level": "High",
+        "confidence": 8.3,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.54σ)",
+          "Number of Affected Users: Low (1.39σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 94.74,
+        "Number of Affected Users": 103079
+      },
+      {
+        "record_id": 720,
+        "prediction": "Class_51",
+        "isolation_score": -0.0343,
+        "threat_score": 85.4,
+        "risk_level": "Critical",
+        "confidence": 27.8,
+        "reasons": [
+          "Number of Affected Users: High (1.61σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.5σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 7.31,
+        "Number of Affected Users": 972407
+      },
+      {
+        "record_id": 766,
+        "prediction": "Class_7",
+        "isolation_score": -0.0099,
+        "threat_score": 72.2,
+        "risk_level": "High",
+        "confidence": 8,
+        "reasons": [
+          "Number of Affected Users: High (1.69σ)",
+          "Year: High (1.2σ)",
+          "Financial Loss (in Million $): Low (1.09σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 19.18,
+        "Number of Affected Users": 993826
+      },
+      {
+        "record_id": 769,
+        "prediction": "Class_10",
+        "isolation_score": -0.0062,
+        "threat_score": 70.2,
+        "risk_level": "High",
+        "confidence": 5,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.48σ)",
+          "Number of Affected Users: High (1.04σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 7.99,
+        "Number of Affected Users": 805548
+      },
+      {
+        "record_id": 784,
+        "prediction": "Class_61",
+        "isolation_score": -0.0045,
+        "threat_score": 69.3,
+        "risk_level": "High",
+        "confidence": 3.6,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.62σ)",
+          "Number of Affected Users: Low (1.56σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 3.86,
+        "Number of Affected Users": 51176
+      },
+      {
+        "record_id": 801,
+        "prediction": "Class_56",
+        "isolation_score": -0.0022,
+        "threat_score": 68.1,
+        "risk_level": "High",
+        "confidence": 1.8,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.71σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (0.46σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 1.35,
+        "Number of Affected Users": 371048
+      },
+      {
+        "record_id": 969,
+        "prediction": "Class_6",
+        "isolation_score": -0.0095,
+        "threat_score": 72,
+        "risk_level": "High",
+        "confidence": 7.7,
+        "reasons": [
+          "Number of Affected Users: High (1.65σ)",
+          "Financial Loss (in Million $): Low (1.64σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 3.2,
+        "Number of Affected Users": 982243
+      },
+      {
+        "record_id": 996,
+        "prediction": "Class_69",
+        "isolation_score": -0.0122,
+        "threat_score": 73.5,
+        "risk_level": "High",
+        "confidence": 9.8,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.49σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 64.67,
+        "Number of Affected Users": 996651
+      },
+      {
+        "record_id": 1027,
+        "prediction": "Class_24",
+        "isolation_score": -0.0068,
+        "threat_score": 70.5,
+        "risk_level": "High",
+        "confidence": 5.5,
+        "reasons": [
+          "Number of Affected Users: Low (1.57σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.08σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 19.52,
+        "Number of Affected Users": 50054
+      },
+      {
+        "record_id": 1058,
+        "prediction": "Class_9",
+        "isolation_score": -0.0351,
+        "threat_score": 85.9,
+        "risk_level": "Critical",
+        "confidence": 28.4,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.72σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.12σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 1.01,
+        "Number of Affected Users": 470074
+      },
+      {
+        "record_id": 1098,
+        "prediction": "Class_32",
+        "isolation_score": -0.0083,
+        "threat_score": 71.3,
+        "risk_level": "High",
+        "confidence": 6.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (0.3σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 41.79,
+        "Number of Affected Users": 7290
+      },
+      {
+        "record_id": 1107,
+        "prediction": "Class_43",
+        "isolation_score": -0.0171,
+        "threat_score": 76.1,
+        "risk_level": "High",
+        "confidence": 13.8,
+        "reasons": [
+          "Number of Affected Users: Low (1.68σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.02σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 21.11,
+        "Number of Affected Users": 18766
+      },
+      {
+        "record_id": 1122,
+        "prediction": "Class_19",
+        "isolation_score": -0.0231,
+        "threat_score": 79.4,
+        "risk_level": "High",
+        "confidence": 18.7,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.66σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.29σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 98.25,
+        "Number of Affected Users": 877571
+      },
+      {
+        "record_id": 1132,
+        "prediction": "Class_35",
+        "isolation_score": -0.0019,
+        "threat_score": 67.9,
+        "risk_level": "High",
+        "confidence": 1.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.7σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (0.58σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 1.62,
+        "Number of Affected Users": 336650
+      },
+      {
+        "record_id": 1139,
+        "prediction": "Class_22",
+        "isolation_score": -0.0278,
+        "threat_score": 81.9,
+        "risk_level": "Critical",
+        "confidence": 22.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.69σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.39σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 1.75,
+        "Number of Affected Users": 617939
+      },
+      {
+        "record_id": 1161,
+        "prediction": "Class_37",
+        "isolation_score": -0.0295,
+        "threat_score": 82.8,
+        "risk_level": "Critical",
+        "confidence": 23.9,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (1.59σ)",
+          "Financial Loss (in Million $): High (1.57σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 95.81,
+        "Number of Affected Users": 42883
+      },
+      {
+        "record_id": 1165,
+        "prediction": "Class_23",
+        "isolation_score": -0.0235,
+        "threat_score": 79.6,
+        "risk_level": "High",
+        "confidence": 19,
+        "reasons": [
+          "Number of Affected Users: Low (1.58σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.43σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 91.71,
+        "Number of Affected Users": 47841
+      },
+      {
+        "record_id": 1177,
+        "prediction": "Class_43",
+        "isolation_score": -0.0036,
+        "threat_score": 68.8,
+        "risk_level": "High",
+        "confidence": 2.9,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.67σ)",
+          "Number of Affected Users: Low (1.41σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 2.46,
+        "Number of Affected Users": 95779
+      },
+      {
+        "record_id": 1186,
+        "prediction": "Class_45",
+        "isolation_score": -0.0124,
+        "threat_score": 73.6,
+        "risk_level": "High",
+        "confidence": 10,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.6σ)",
+          "Number of Affected Users: High (1.56σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 96.61,
+        "Number of Affected Users": 956064
+      },
+      {
+        "record_id": 1193,
+        "prediction": "Class_59",
+        "isolation_score": -0.0122,
+        "threat_score": 73.5,
+        "risk_level": "High",
+        "confidence": 9.9,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.63σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.09σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 3.69,
+        "Number of Affected Users": 529410
+      },
+      {
+        "record_id": 1205,
+        "prediction": "Class_36",
+        "isolation_score": -0.0004,
+        "threat_score": 67.1,
+        "risk_level": "High",
+        "confidence": 0.3,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (1.45σ)",
+          "Financial Loss (in Million $): Low (1.18σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 16.44,
+        "Number of Affected Users": 82841
+      },
+      {
+        "record_id": 1212,
+        "prediction": "Class_30",
+        "isolation_score": -0.0166,
+        "threat_score": 75.8,
+        "risk_level": "High",
+        "confidence": 13.4,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.7σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.08σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 1.48,
+        "Number of Affected Users": 818172
+      },
+      {
+        "record_id": 1227,
+        "prediction": "Class_2",
+        "isolation_score": -0.0457,
+        "threat_score": 91.6,
+        "risk_level": "Critical",
+        "confidence": 37,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.73σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.52σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 0.72,
+        "Number of Affected Users": 944106
+      },
+      {
+        "record_id": 1237,
+        "prediction": "Class_57",
+        "isolation_score": -0.0278,
+        "threat_score": 81.9,
+        "risk_level": "Critical",
+        "confidence": 22.5,
+        "reasons": [
+          "Number of Affected Users: High (1.65σ)",
+          "Financial Loss (in Million $): High (1.64σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 97.79,
+        "Number of Affected Users": 984519
+      },
+      {
+        "record_id": 1274,
+        "prediction": "Class_63",
+        "isolation_score": -0.0063,
+        "threat_score": 70.3,
+        "risk_level": "High",
+        "confidence": 5.1,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.7σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.49σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 99.31,
+        "Number of Affected Users": 362492
+      },
+      {
+        "record_id": 1306,
+        "prediction": "Class_42",
+        "isolation_score": -0.0049,
+        "threat_score": 69.5,
+        "risk_level": "High",
+        "confidence": 4,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.64σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.31σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 3.37,
+        "Number of Affected Users": 414907
+      },
+      {
+        "record_id": 1323,
+        "prediction": "Class_71",
+        "isolation_score": -0.0001,
+        "threat_score": 66.9,
+        "risk_level": "High",
+        "confidence": 0.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.7σ)",
+          "Financial Loss (in Million $): Low (1.28σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 13.76,
+        "Number of Affected Users": 11310
+      },
+      {
+        "record_id": 1372,
+        "prediction": "Class_71",
+        "isolation_score": -0.0125,
+        "threat_score": 73.6,
+        "risk_level": "High",
+        "confidence": 10.1,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.54σ)",
+          "Number of Affected Users: High (1.33σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 94.83,
+        "Number of Affected Users": 891369
+      },
+      {
+        "record_id": 1379,
+        "prediction": "Class_64",
+        "isolation_score": -0.0007,
+        "threat_score": 67.2,
+        "risk_level": "High",
+        "confidence": 0.5,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.52σ)",
+          "Number of Affected Users: High (0.17σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 6.67,
+        "Number of Affected Users": 553944
+      },
+      {
+        "record_id": 1381,
+        "prediction": "Class_28",
+        "isolation_score": -0.0171,
+        "threat_score": 76.1,
+        "risk_level": "High",
+        "confidence": 13.8,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.53σ)",
+          "Number of Affected Users: Low (1.46σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 94.6,
+        "Number of Affected Users": 82500
+      },
+      {
+        "record_id": 1390,
+        "prediction": "Class_10",
+        "isolation_score": -0.0449,
+        "threat_score": 91.2,
+        "risk_level": "Critical",
+        "confidence": 36.3,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.65σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.54σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 2.85,
+        "Number of Affected Users": 951767
+      },
+      {
+        "record_id": 1453,
+        "prediction": "Class_55",
+        "isolation_score": -0.0425,
+        "threat_score": 89.9,
+        "risk_level": "Critical",
+        "confidence": 34.4,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.73σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.9σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 0.6,
+        "Number of Affected Users": 766733
+      },
+      {
+        "record_id": 1481,
+        "prediction": "Class_49",
+        "isolation_score": -0.0074,
+        "threat_score": 70.9,
+        "risk_level": "High",
+        "confidence": 6,
+        "reasons": [
+          "Number of Affected Users: Low (1.68σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (0.11σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 47.2,
+        "Number of Affected Users": 16957
+      },
+      {
+        "record_id": 1513,
+        "prediction": "Class_38",
+        "isolation_score": -0.0046,
+        "threat_score": 69.3,
+        "risk_level": "High",
+        "confidence": 3.7,
+        "reasons": [
+          "Number of Affected Users: High (1.62σ)",
+          "Financial Loss (in Million $): High (1.6σ)",
+          "Year: Low (0.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2019,
+        "Financial Loss (in Million $)": 96.6,
+        "Number of Affected Users": 975019
+      },
+      {
+        "record_id": 1515,
+        "prediction": "Class_21",
+        "isolation_score": -0.0133,
+        "threat_score": 74,
+        "risk_level": "High",
+        "confidence": 10.7,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.0σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 79.3,
+        "Number of Affected Users": 998833
+      },
+      {
+        "record_id": 1546,
+        "prediction": "Class_40",
+        "isolation_score": -0.0012,
+        "threat_score": 67.5,
+        "risk_level": "High",
+        "confidence": 0.9,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (1.55σ)",
+          "Number of Affected Users: High (1.09σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 5.79,
+        "Number of Affected Users": 821803
+      },
+      {
+        "record_id": 1561,
+        "prediction": "Class_7",
+        "isolation_score": -0.0023,
+        "threat_score": 68.1,
+        "risk_level": "High",
+        "confidence": 1.8,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Financial Loss (in Million $): High (1.37σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 89.85,
+        "Number of Affected Users": 998085
+      },
+      {
+        "record_id": 1584,
+        "prediction": "Class_26",
+        "isolation_score": -0.0072,
+        "threat_score": 70.8,
+        "risk_level": "High",
+        "confidence": 5.8,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.46σ)",
+          "Financial Loss (in Million $): Low (1.28σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 13.77,
+        "Number of Affected Users": 928751
+      },
+      {
+        "record_id": 1586,
+        "prediction": "Class_48",
+        "isolation_score": -0.0018,
+        "threat_score": 67.9,
+        "risk_level": "High",
+        "confidence": 1.5,
+        "reasons": [
+          "Number of Affected Users: High (1.57σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (0.56σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 34.42,
+        "Number of Affected Users": 960625
+      },
+      {
+        "record_id": 1597,
+        "prediction": "Class_45",
+        "isolation_score": -0.0209,
+        "threat_score": 78.2,
+        "risk_level": "High",
+        "confidence": 16.9,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.67σ)",
+          "Number of Affected Users: Low (1.63σ)",
+          "Year: Low (0.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2019,
+        "Financial Loss (in Million $)": 98.45,
+        "Number of Affected Users": 32423
+      },
+      {
+        "record_id": 1672,
+        "prediction": "Class_4",
+        "isolation_score": -0.0236,
+        "threat_score": 79.6,
+        "risk_level": "High",
+        "confidence": 19.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.71σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.92σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 77.04,
+        "Number of Affected Users": 8517
+      },
+      {
+        "record_id": 1678,
+        "prediction": "Class_4",
+        "isolation_score": -0.0059,
+        "threat_score": 70,
+        "risk_level": "High",
+        "confidence": 4.8,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.71σ)",
+          "Number of Affected Users: High (1.53σ)",
+          "Year: High (0.15σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2020,
+        "Financial Loss (in Million $)": 99.81,
+        "Number of Affected Users": 948174
+      },
+      {
+        "record_id": 1734,
+        "prediction": "Class_10",
+        "isolation_score": -0.0339,
+        "threat_score": 85.2,
+        "risk_level": "Critical",
+        "confidence": 27.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.65σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.37σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 3.07,
+        "Number of Affected Users": 901137
+      },
+      {
+        "record_id": 1760,
+        "prediction": "Class_48",
+        "isolation_score": -0.0046,
+        "threat_score": 69.3,
+        "risk_level": "High",
+        "confidence": 3.7,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.66σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.65σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 98.31,
+        "Number of Affected Users": 694333
+      },
+      {
+        "record_id": 1762,
+        "prediction": "Class_65",
+        "isolation_score": -0.0132,
+        "threat_score": 74,
+        "risk_level": "High",
+        "confidence": 10.7,
+        "reasons": [
+          "Number of Affected Users: High (1.63σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (1.1σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 18.87,
+        "Number of Affected Users": 976838
+      },
+      {
+        "record_id": 1850,
+        "prediction": "Class_31",
+        "isolation_score": -0.0144,
+        "threat_score": 74.7,
+        "risk_level": "High",
+        "confidence": 11.6,
+        "reasons": [
+          "Number of Affected Users: High (1.67σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (0.22σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 44.08,
+        "Number of Affected Users": 988889
+      },
+      {
+        "record_id": 1866,
+        "prediction": "Class_8",
+        "isolation_score": -0.0032,
+        "threat_score": 68.6,
+        "risk_level": "High",
+        "confidence": 2.6,
+        "reasons": [
+          "Number of Affected Users: Low (1.63σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (0.65σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 31.68,
+        "Number of Affected Users": 33098
+      },
+      {
+        "record_id": 1879,
+        "prediction": "Class_61",
+        "isolation_score": -0.0124,
+        "threat_score": 73.6,
+        "risk_level": "High",
+        "confidence": 10,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.62σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (1.17σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 97.25,
+        "Number of Affected Users": 165316
+      },
+      {
+        "record_id": 1880,
+        "prediction": "Class_59",
+        "isolation_score": -0.0231,
+        "threat_score": 79.4,
+        "risk_level": "High",
+        "confidence": 18.7,
+        "reasons": [
+          "Number of Affected Users: High (1.68σ)",
+          "Financial Loss (in Million $): Low (1.65σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 2.96,
+        "Number of Affected Users": 990886
+      },
+      {
+        "record_id": 1894,
+        "prediction": "Class_45",
+        "isolation_score": -0.0187,
+        "threat_score": 77,
+        "risk_level": "High",
+        "confidence": 15.1,
+        "reasons": [
+          "Number of Affected Users: High (1.66σ)",
+          "Financial Loss (in Million $): High (1.56σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 95.3,
+        "Number of Affected Users": 986882
+      },
+      {
+        "record_id": 1896,
+        "prediction": "Class_25",
+        "isolation_score": -0.0247,
+        "threat_score": 80.2,
+        "risk_level": "Critical",
+        "confidence": 19.9,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.01σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 21.33,
+        "Number of Affected Users": 997411
+      },
+      {
+        "record_id": 1924,
+        "prediction": "Class_21",
+        "isolation_score": -0.0174,
+        "threat_score": 76.3,
+        "risk_level": "High",
+        "confidence": 14.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Financial Loss (in Million $): High (1.52σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 94.12,
+        "Number of Affected Users": 21382
+      },
+      {
+        "record_id": 1928,
+        "prediction": "Class_4",
+        "isolation_score": -0.0175,
+        "threat_score": 76.3,
+        "risk_level": "High",
+        "confidence": 14.2,
+        "reasons": [
+          "Number of Affected Users: High (1.66σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (1.05σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 20.27,
+        "Number of Affected Users": 987350
+      },
+      {
+        "record_id": 1932,
+        "prediction": "Class_3",
+        "isolation_score": -0.0176,
+        "threat_score": 76.4,
+        "risk_level": "High",
+        "confidence": 14.3,
+        "reasons": [
+          "Number of Affected Users: High (1.67σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.32σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 88.36,
+        "Number of Affected Users": 989106
+      },
+      {
+        "record_id": 1994,
+        "prediction": "Class_43",
+        "isolation_score": -0.0138,
+        "threat_score": 74.3,
+        "risk_level": "High",
+        "confidence": 11.2,
+        "reasons": [
+          "Number of Affected Users: Low (1.73σ)",
+          "Financial Loss (in Million $): High (1.31σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 88.18,
+        "Number of Affected Users": 3200
+      },
+      {
+        "record_id": 2004,
+        "prediction": "Class_23",
+        "isolation_score": -0.0432,
+        "threat_score": 90.3,
+        "risk_level": "Critical",
+        "confidence": 35,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.72σ)",
+          "Number of Affected Users: High (1.71σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 99.88,
+        "Number of Affected Users": 999508
+      },
+      {
+        "record_id": 2027,
+        "prediction": "Class_13",
+        "isolation_score": -0.0286,
+        "threat_score": 82.3,
+        "risk_level": "Critical",
+        "confidence": 23.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.71σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.14σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 17.64,
+        "Number of Affected Users": 8334
+      },
+      {
+        "record_id": 2030,
+        "prediction": "Class_20",
+        "isolation_score": -0.017,
+        "threat_score": 76.1,
+        "risk_level": "High",
+        "confidence": 13.8,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.72σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.86σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 99.99,
+        "Number of Affected Users": 755185
+      },
+      {
+        "record_id": 2045,
+        "prediction": "Class_24",
+        "isolation_score": -0.0138,
+        "threat_score": 74.3,
+        "risk_level": "High",
+        "confidence": 11.1,
+        "reasons": [
+          "Number of Affected Users: High (1.71σ)",
+          "Financial Loss (in Million $): High (1.49σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 93.34,
+        "Number of Affected Users": 999635
+      },
+      {
+        "record_id": 2050,
+        "prediction": "Class_14",
+        "isolation_score": -0.0054,
+        "threat_score": 69.8,
+        "risk_level": "High",
+        "confidence": 4.3,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.52σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 98.95,
+        "Number of Affected Users": 354954
+      },
+      {
+        "record_id": 2053,
+        "prediction": "Class_49",
+        "isolation_score": -0.0115,
+        "threat_score": 73.1,
+        "risk_level": "High",
+        "confidence": 9.3,
+        "reasons": [
+          "Number of Affected Users: High (1.64σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.28σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 87.42,
+        "Number of Affected Users": 979700
+      },
+      {
+        "record_id": 2092,
+        "prediction": "Class_59",
+        "isolation_score": -0.0069,
+        "threat_score": 70.6,
+        "risk_level": "High",
+        "confidence": 5.6,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.71σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (0.29σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 99.83,
+        "Number of Affected Users": 419344
+      },
+      {
+        "record_id": 2134,
+        "prediction": "Class_28",
+        "isolation_score": -0.0036,
+        "threat_score": 68.8,
+        "risk_level": "High",
+        "confidence": 2.9,
+        "reasons": [
+          "Number of Affected Users: Low (1.71σ)",
+          "Financial Loss (in Million $): Low (1.31σ)",
+          "Year: High (0.15σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2020,
+        "Financial Loss (in Million $)": 12.64,
+        "Number of Affected Users": 10206
+      },
+      {
+        "record_id": 2145,
+        "prediction": "Class_17",
+        "isolation_score": -0.0044,
+        "threat_score": 69.2,
+        "risk_level": "High",
+        "confidence": 3.6,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.42σ)",
+          "Number of Affected Users: Low (1.33σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 9.74,
+        "Number of Affected Users": 118118
+      },
+      {
+        "record_id": 2217,
+        "prediction": "Class_55",
+        "isolation_score": -0.0365,
+        "threat_score": 86.6,
+        "risk_level": "Critical",
+        "confidence": 29.5,
+        "reasons": [
+          "Number of Affected Users: Low (1.74σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.29σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 87.71,
+        "Number of Affected Users": 1579
+      },
+      {
+        "record_id": 2228,
+        "prediction": "Class_66",
+        "isolation_score": -0.0411,
+        "threat_score": 89.1,
+        "risk_level": "Critical",
+        "confidence": 33.3,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.71σ)",
+          "Number of Affected Users: Low (1.7σ)",
+          "Year: High (0.15σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2020,
+        "Financial Loss (in Million $)": 99.83,
+        "Number of Affected Users": 10859
+      },
+      {
+        "record_id": 2254,
+        "prediction": "Class_48",
+        "isolation_score": -0.0006,
+        "threat_score": 67.2,
+        "risk_level": "High",
+        "confidence": 0.5,
+        "reasons": [
+          "Number of Affected Users: High (1.66σ)",
+          "Financial Loss (in Million $): High (1.4σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 90.85,
+        "Number of Affected Users": 985267
+      },
+      {
+        "record_id": 2261,
+        "prediction": "Class_59",
+        "isolation_score": -0.0082,
+        "threat_score": 71.3,
+        "risk_level": "High",
+        "confidence": 6.6,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.69σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 70.44,
+        "Number of Affected Users": 998028
+      },
+      {
+        "record_id": 2282,
+        "prediction": "Class_40",
+        "isolation_score": -0.0169,
+        "threat_score": 76,
+        "risk_level": "High",
+        "confidence": 13.7,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.67σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.08σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 98.58,
+        "Number of Affected Users": 816455
+      },
+      {
+        "record_id": 2303,
+        "prediction": "Class_37",
+        "isolation_score": -0.0024,
+        "threat_score": 68.2,
+        "risk_level": "High",
+        "confidence": 1.9,
+        "reasons": [
+          "Number of Affected Users: Low (1.68σ)",
+          "Year: High (1.2σ)",
+          "Financial Loss (in Million $): High (1.09σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 81.81,
+        "Number of Affected Users": 16360
+      },
+      {
+        "record_id": 2319,
+        "prediction": "Class_10",
+        "isolation_score": -0.0093,
+        "threat_score": 71.9,
+        "risk_level": "High",
+        "confidence": 7.5,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.53σ)",
+          "Financial Loss (in Million $): Low (1.11σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 18.45,
+        "Number of Affected Users": 947933
+      },
+      {
+        "record_id": 2326,
+        "prediction": "Class_33",
+        "isolation_score": -0.0194,
+        "threat_score": 77.4,
+        "risk_level": "High",
+        "confidence": 15.7,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (1.54σ)",
+          "Financial Loss (in Million $): High (1.48σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 93.13,
+        "Number of Affected Users": 952299
+      },
+      {
+        "record_id": 2342,
+        "prediction": "Class_70",
+        "isolation_score": -0.0092,
+        "threat_score": 71.8,
+        "risk_level": "High",
+        "confidence": 7.4,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.58σ)",
+          "Number of Affected Users: High (1.36σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 96.03,
+        "Number of Affected Users": 898251
+      },
+      {
+        "record_id": 2347,
+        "prediction": "Class_12",
+        "isolation_score": -0.0011,
+        "threat_score": 67.5,
+        "risk_level": "High",
+        "confidence": 0.9,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.58σ)",
+          "Number of Affected Users: Low (1.53σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 95.95,
+        "Number of Affected Users": 62194
+      },
+      {
+        "record_id": 2389,
+        "prediction": "Class_15",
+        "isolation_score": -0.0334,
+        "threat_score": 85,
+        "risk_level": "Critical",
+        "confidence": 27.1,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.72σ)",
+          "Number of Affected Users: High (1.63σ)",
+          "Year: High (0.85σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2022,
+        "Financial Loss (in Million $)": 0.83,
+        "Number of Affected Users": 977791
+      },
+      {
+        "record_id": 2395,
+        "prediction": "Class_52",
+        "isolation_score": -0.0031,
+        "threat_score": 68.6,
+        "risk_level": "High",
+        "confidence": 2.5,
+        "reasons": [
+          "Number of Affected Users: High (1.69σ)",
+          "Year: Low (1.25σ)",
+          "Financial Loss (in Million $): Low (1.22σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 15.28,
+        "Number of Affected Users": 995025
+      },
+      {
+        "record_id": 2407,
+        "prediction": "Class_35",
+        "isolation_score": -0.0062,
+        "threat_score": 70.2,
+        "risk_level": "High",
+        "confidence": 5,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.61σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.11σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 96.79,
+        "Number of Affected Users": 825881
+      },
+      {
+        "record_id": 2421,
+        "prediction": "Class_17",
+        "isolation_score": -0.015,
+        "threat_score": 75,
+        "risk_level": "High",
+        "confidence": 12.1,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.66σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.19σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 98.29,
+        "Number of Affected Users": 850600
+      },
+      {
+        "record_id": 2438,
+        "prediction": "Class_61",
+        "isolation_score": -0.0162,
+        "threat_score": 75.6,
+        "risk_level": "High",
+        "confidence": 13.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.11σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 53.59,
+        "Number of Affected Users": 4913
+      },
+      {
+        "record_id": 2464,
+        "prediction": "Class_11",
+        "isolation_score": -0.009,
+        "threat_score": 71.7,
+        "risk_level": "High",
+        "confidence": 7.3,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.61σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.06σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 4.08,
+        "Number of Affected Users": 488599
+      },
+      {
+        "record_id": 2467,
+        "prediction": "Class_32",
+        "isolation_score": -0.017,
+        "threat_score": 76.1,
+        "risk_level": "High",
+        "confidence": 13.8,
+        "reasons": [
+          "Number of Affected Users: Low (1.7σ)",
+          "Financial Loss (in Million $): Low (1.39σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 10.55,
+        "Number of Affected Users": 12970
+      },
+      {
+        "record_id": 2478,
+        "prediction": "Class_14",
+        "isolation_score": -0.0008,
+        "threat_score": 67.3,
+        "risk_level": "High",
+        "confidence": 0.6,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.49σ)",
+          "Number of Affected Users: High (1.14σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 93.4,
+        "Number of Affected Users": 833819
+      },
+      {
+        "record_id": 2502,
+        "prediction": "Class_11",
+        "isolation_score": -0.03,
+        "threat_score": 83.1,
+        "risk_level": "Critical",
+        "confidence": 24.2,
+        "reasons": [
+          "Number of Affected Users: Low (1.74σ)",
+          "Financial Loss (in Million $): High (1.46σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 92.48,
+        "Number of Affected Users": 1326
+      },
+      {
+        "record_id": 2528,
+        "prediction": "Class_19",
+        "isolation_score": -0.0335,
+        "threat_score": 85,
+        "risk_level": "Critical",
+        "confidence": 27.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.63σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (1.46σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 92.48,
+        "Number of Affected Users": 32067
+      },
+      {
+        "record_id": 2536,
+        "prediction": "Class_56",
+        "isolation_score": -0.016,
+        "threat_score": 75.5,
+        "risk_level": "High",
+        "confidence": 12.9,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.7σ)",
+          "Number of Affected Users: Low (1.63σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 1.54,
+        "Number of Affected Users": 31262
+      },
+      {
+        "record_id": 2571,
+        "prediction": "Class_56",
+        "isolation_score": -0.0329,
+        "threat_score": 84.7,
+        "risk_level": "Critical",
+        "confidence": 26.6,
+        "reasons": [
+          "Number of Affected Users: Low (1.73σ)",
+          "Financial Loss (in Million $): Low (1.69σ)",
+          "Year: High (0.85σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2022,
+        "Financial Loss (in Million $)": 1.92,
+        "Number of Affected Users": 2653
+      },
+      {
+        "record_id": 2590,
+        "prediction": "Class_31",
+        "isolation_score": -0.0335,
+        "threat_score": 85,
+        "risk_level": "Critical",
+        "confidence": 27.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.68σ)",
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 98.73,
+        "Number of Affected Users": 17805
+      },
+      {
+        "record_id": 2604,
+        "prediction": "Class_43",
+        "isolation_score": -0.0081,
+        "threat_score": 71.3,
+        "risk_level": "High",
+        "confidence": 6.6,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.72σ)",
+          "Year: High (1.2σ)",
+          "Number of Affected Users: High (0.41σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 0.98,
+        "Number of Affected Users": 623106
+      },
+      {
+        "record_id": 2608,
+        "prediction": "Class_53",
+        "isolation_score": -0.0035,
+        "threat_score": 68.8,
+        "risk_level": "High",
+        "confidence": 2.9,
+        "reasons": [
+          "Number of Affected Users: High (1.67σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): High (0.72σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 71.2,
+        "Number of Affected Users": 989625
+      },
+      {
+        "record_id": 2614,
+        "prediction": "Class_44",
+        "isolation_score": -0.0232,
+        "threat_score": 79.4,
+        "risk_level": "High",
+        "confidence": 18.8,
+        "reasons": [
+          "Number of Affected Users: High (1.67σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.35σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 89.39,
+        "Number of Affected Users": 988268
+      },
+      {
+        "record_id": 2678,
+        "prediction": "Class_6",
+        "isolation_score": -0.0145,
+        "threat_score": 74.7,
+        "risk_level": "High",
+        "confidence": 11.7,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.71σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: Low (0.77σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 1.17,
+        "Number of Affected Users": 281616
+      },
+      {
+        "record_id": 2689,
+        "prediction": "Class_39",
+        "isolation_score": -0.0075,
+        "threat_score": 71,
+        "risk_level": "High",
+        "confidence": 6.1,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.63σ)",
+          "Year: High (1.55σ)",
+          "Number of Affected Users: High (0.88σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 97.53,
+        "Number of Affected Users": 759522
+      },
+      {
+        "record_id": 2693,
+        "prediction": "Class_48",
+        "isolation_score": -0.014,
+        "threat_score": 74.4,
+        "risk_level": "High",
+        "confidence": 11.3,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Number of Affected Users: Low (1.57σ)",
+          "Year: Low (0.2σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2019,
+        "Financial Loss (in Million $)": 98.86,
+        "Number of Affected Users": 48647
+      },
+      {
+        "record_id": 2700,
+        "prediction": "Class_66",
+        "isolation_score": -0.0612,
+        "threat_score": 100,
+        "risk_level": "Critical",
+        "confidence": 49.5,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.73σ)",
+          "Number of Affected Users: Low (1.64σ)",
+          "Year: High (1.55σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 0.71,
+        "Number of Affected Users": 28436
+      },
+      {
+        "record_id": 2720,
+        "prediction": "Class_13",
+        "isolation_score": -0.021,
+        "threat_score": 78.2,
+        "risk_level": "High",
+        "confidence": 17,
+        "reasons": [
+          "Number of Affected Users: High (1.61σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.32σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 12.62,
+        "Number of Affected Users": 970866
+      },
+      {
+        "record_id": 2723,
+        "prediction": "Class_24",
+        "isolation_score": -0.0458,
+        "threat_score": 91.7,
+        "risk_level": "Critical",
+        "confidence": 37.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Year: Low (1.25σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2016,
+        "Financial Loss (in Million $)": 98.72,
+        "Number of Affected Users": 6670
+      },
+      {
+        "record_id": 2736,
+        "prediction": "Class_33",
+        "isolation_score": -0.0393,
+        "threat_score": 88.2,
+        "risk_level": "Critical",
+        "confidence": 31.8,
+        "reasons": [
+          "Number of Affected Users: High (1.69σ)",
+          "Financial Loss (in Million $): High (1.68σ)",
+          "Year: High (1.2σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 98.91,
+        "Number of Affected Users": 995462
+      },
+      {
+        "record_id": 2762,
+        "prediction": "Class_16",
+        "isolation_score": -0.001,
+        "threat_score": 67.4,
+        "risk_level": "High",
+        "confidence": 0.8,
+        "reasons": [
+          "Number of Affected Users: High (1.61σ)",
+          "Financial Loss (in Million $): Low (1.6σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 4.52,
+        "Number of Affected Users": 971908
+      },
+      {
+        "record_id": 2775,
+        "prediction": "Class_46",
+        "isolation_score": -0.0054,
+        "threat_score": 69.8,
+        "risk_level": "High",
+        "confidence": 4.4,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: High (1.2σ)",
+          "Financial Loss (in Million $): Low (0.91σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 24.28,
+        "Number of Affected Users": 998547
+      },
+      {
+        "record_id": 2779,
+        "prediction": "Class_13",
+        "isolation_score": -0.0001,
+        "threat_score": 66.9,
+        "risk_level": "High",
+        "confidence": 0.1,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.73σ)",
+          "Year: High (1.2σ)",
+          "Number of Affected Users: Low (1.05σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 0.61,
+        "Number of Affected Users": 200862
+      },
+      {
+        "record_id": 2780,
+        "prediction": "Class_41",
+        "isolation_score": -0.011,
+        "threat_score": 72.8,
+        "risk_level": "High",
+        "confidence": 8.9,
+        "reasons": [
+          "Number of Affected Users: Low (1.72σ)",
+          "Financial Loss (in Million $): High (1.35σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 89.49,
+        "Number of Affected Users": 4966
+      },
+      {
+        "record_id": 2784,
+        "prediction": "Class_10",
+        "isolation_score": -0.0075,
+        "threat_score": 70.9,
+        "risk_level": "High",
+        "confidence": 6.1,
+        "reasons": [
+          "Number of Affected Users: Low (1.67σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (0.12σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 47.1,
+        "Number of Affected Users": 21292
+      },
+      {
+        "record_id": 2785,
+        "prediction": "Class_56",
+        "isolation_score": -0.0005,
+        "threat_score": 67.2,
+        "risk_level": "High",
+        "confidence": 0.4,
+        "reasons": [
+          "Number of Affected Users: High (1.68σ)",
+          "Year: High (1.2σ)",
+          "Financial Loss (in Million $): Low (0.86σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2023,
+        "Financial Loss (in Million $)": 25.7,
+        "Number of Affected Users": 993215
+      },
+      {
+        "record_id": 2800,
+        "prediction": "Class_62",
+        "isolation_score": -0.0076,
+        "threat_score": 71,
+        "risk_level": "High",
+        "confidence": 6.2,
+        "reasons": [
+          "Number of Affected Users: High (1.63σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 24.47,
+        "Number of Affected Users": 977607
+      },
+      {
+        "record_id": 2842,
+        "prediction": "Class_39",
+        "isolation_score": -0.0079,
+        "threat_score": 71.2,
+        "risk_level": "High",
+        "confidence": 6.4,
+        "reasons": [
+          "Financial Loss (in Million $): Low (1.67σ)",
+          "Number of Affected Users: High (1.51σ)",
+          "Year: High (0.5σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2021,
+        "Financial Loss (in Million $)": 2.3,
+        "Number of Affected Users": 942089
+      },
+      {
+        "record_id": 2861,
+        "prediction": "Class_38",
+        "isolation_score": -0.0462,
+        "threat_score": 91.8,
+        "risk_level": "Critical",
+        "confidence": 37.4,
+        "reasons": [
+          "Number of Affected Users: Low (1.66σ)",
+          "Financial Loss (in Million $): High (1.63σ)",
+          "Year: Low (1.6σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 97.4,
+        "Number of Affected Users": 23096
+      },
+      {
+        "record_id": 2865,
+        "prediction": "Class_41",
+        "isolation_score": -0.0062,
+        "threat_score": 70.2,
+        "risk_level": "High",
+        "confidence": 5,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.66σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: Low (0.68σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 98.39,
+        "Number of Affected Users": 306320
+      },
+      {
+        "record_id": 2889,
+        "prediction": "Class_51",
+        "isolation_score": -0.0019,
+        "threat_score": 67.9,
+        "risk_level": "High",
+        "confidence": 1.5,
+        "reasons": [
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (1.45σ)",
+          "Number of Affected Users: High (0.84σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 8.85,
+        "Number of Affected Users": 746862
+      },
+      {
+        "record_id": 2909,
+        "prediction": "Class_26",
+        "isolation_score": -0.0283,
+        "threat_score": 82.2,
+        "risk_level": "Critical",
+        "confidence": 22.9,
+        "reasons": [
+          "Number of Affected Users: High (1.68σ)",
+          "Financial Loss (in Million $): High (1.67σ)",
+          "Year: Low (0.9σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2017,
+        "Financial Loss (in Million $)": 98.61,
+        "Number of Affected Users": 992029
+      },
+      {
+        "record_id": 2921,
+        "prediction": "Class_28",
+        "isolation_score": -0.0111,
+        "threat_score": 72.9,
+        "risk_level": "High",
+        "confidence": 9,
+        "reasons": [
+          "Financial Loss (in Million $): High (1.69σ)",
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (0.56σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 99.2,
+        "Number of Affected Users": 666877
+      },
+      {
+        "record_id": 2928,
+        "prediction": "Class_14",
+        "isolation_score": -0.0017,
+        "threat_score": 67.8,
+        "risk_level": "High",
+        "confidence": 1.4,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.52σ)",
+          "Number of Affected Users: Low (1.24σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 94.19,
+        "Number of Affected Users": 145401
+      },
+      {
+        "record_id": 2975,
+        "prediction": "Class_64",
+        "isolation_score": -0.0416,
+        "threat_score": 89.4,
+        "risk_level": "Critical",
+        "confidence": 33.7,
+        "reasons": [
+          "Number of Affected Users: Low (1.66σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (1.57σ)"
+        ],
+        "recommendation": [
+          "Block source IP immediately",
+          "Inspect DNS / network traffic logs",
+          "Review and tighten firewall rules",
+          "Escalate to Tier-2 SOC analyst",
+          "Enable rate limiting on affected endpoint"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 95.8,
+        "Number of Affected Users": 23469
+      },
+      {
+        "record_id": 2981,
+        "prediction": "Class_49",
+        "isolation_score": -0.0045,
+        "threat_score": 69.3,
+        "risk_level": "High",
+        "confidence": 3.7,
+        "reasons": [
+          "Year: Low (1.6σ)",
+          "Number of Affected Users: High (1.54σ)",
+          "Financial Loss (in Million $): Low (0.92σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 24.07,
+        "Number of Affected Users": 950991
+      },
+      {
+        "record_id": 2983,
+        "prediction": "Class_14",
+        "isolation_score": -0.0036,
+        "threat_score": 68.8,
+        "risk_level": "High",
+        "confidence": 3,
+        "reasons": [
+          "Number of Affected Users: Low (1.62σ)",
+          "Year: High (1.55σ)",
+          "Financial Loss (in Million $): Low (0.49σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2024,
+        "Financial Loss (in Million $)": 36.49,
+        "Number of Affected Users": 35041
+      },
+      {
+        "record_id": 2990,
+        "prediction": "Class_14",
+        "isolation_score": -0.0054,
+        "threat_score": 69.8,
+        "risk_level": "High",
+        "confidence": 4.4,
+        "reasons": [
+          "Number of Affected Users: High (1.7σ)",
+          "Year: Low (1.6σ)",
+          "Financial Loss (in Million $): High (0.51σ)"
+        ],
+        "recommendation": [
+          "Investigate user / device activity",
+          "Monitor traffic for 24 hours",
+          "Review authentication logs",
+          "Alert network security team"
+        ],
+        "Year": 2015,
+        "Financial Loss (in Million $)": 65.16,
+        "Number of Affected Users": 998011
+      }
+    ],
+    "anomalies_report_file": "anomalies_report.csv"
+  },
+  "class_balancing": {
+    "method_used": "SMOTE",
+    "applied_to": "training fold only (test fold left untouched)"
+  }
+}

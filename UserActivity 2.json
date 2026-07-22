@@ -1,0 +1,1821 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.9651923179626465,
+            "Prediction_Time": 0.08797526359558105,
+            "Reason": "Excellent separation. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3975098133087158,
+            "Prediction_Time": 0.007458925247192383,
+            "Reason": "Excellent separation. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.41205358505249,
+            "Prediction_Time": 0.10277557373046875,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.7576878070831299,
+            "Prediction_Time": 0.003030061721801758,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.008556365966796875,
+            "Prediction_Time": 0.0017294883728027344,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 13.132774114608765,
+            "Prediction_Time": 0.06047487258911133,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.775848388671875,
+            "Prediction_Time": 0.014817953109741211,
+            "Reason": "Excellent separation. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8767092227935791,
+            "Prediction_Time": 0.09160995483398438,
+            "Reason": "Excellent separation. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.9946808510638298,
+            "Precision": 0.9947916666666665,
+            "Recall": 0.9946808510638298,
+            "Weighted_F1": 0.9946802490096209,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.3639743328094482,
+            "Prediction_Time": 0.09638094902038574,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.9680851063829787,
+            "Precision": 0.9687364307425098,
+            "Recall": 0.9680851063829787,
+            "Weighted_F1": 0.9681911039161272,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3987467288970947,
+            "Prediction_Time": 0.06873536109924316,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.9627659574468085,
+            "Precision": 0.9636196145124717,
+            "Recall": 0.9627659574468085,
+            "Weighted_F1": 0.9629225258974927,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.03871798515319824,
+            "Prediction_Time": 0.002819538116455078,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.925531914893617,
+            "Precision": 0.9272010869565217,
+            "Recall": 0.925531914893617,
+            "Weighted_F1": 0.9258345782596217,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.07978463172912598,
+            "Prediction_Time": 0.008526086807250977,
+            "Reason": "Good discrimination. Very fast training. Max-margin classifier with RBF kernel."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.75,
+            "Precision": 0.625,
+            "Recall": 0.75,
+            "Weighted_F1": 0.6666666666666666,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.015490531921386719,
+            "Prediction_Time": 0.002212047576904297,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "XGBoost",
+                "Random Forest",
+                "Decision Tree"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Random Forest",
+                "XGBoost",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Random Forest",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "StepTotal",
+    "target_column_was_auto_binned": true,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "high",
+            "display": "high"
+        },
+        {
+            "encoded": 1,
+            "raw": "low",
+            "display": "low"
+        },
+        {
+            "encoded": 2,
+            "raw": "medium",
+            "display": "medium"
+        },
+        {
+            "encoded": 3,
+            "raw": "very high",
+            "display": "very high"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Id",
+            "TotalSteps",
+            "TotalDistance",
+            "TrackerDistance",
+            "LoggedActivitiesDistance",
+            "VeryActiveDistance",
+            "ModeratelyActiveDistance",
+            "LightActiveDistance",
+            "SedentaryActiveDistance",
+            "VeryActiveMinutes",
+            "FairlyActiveMinutes",
+            "LightlyActiveMinutes",
+            "SedentaryMinutes",
+            "Calories",
+            "Id_1",
+            "Calories_1",
+            "Id_2",
+            "SedentaryMinutes_1",
+            "LightlyActiveMinutes_1",
+            "FairlyActiveMinutes_1",
+            "VeryActiveMinutes_1",
+            "SedentaryActiveDistance_1",
+            "LightActiveDistance_1",
+            "ModeratelyActiveDistance_1",
+            "VeryActiveDistance_1",
+            "Id_1_1"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 940,
+            "anomalies": 47,
+            "normal": 893,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "Very High",
+        "risk_breakdown": {
+            "Critical": 12,
+            "High": 35,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.10273533528223477,
+            "isolation_score_max": 0.1646201883539648,
+            "isolation_score_mean": 0.08381981444762186,
+            "threat_score_mean": 73.81702127659575,
+            "confidence_mean": 19.884893617021277
+        },
+        "top_features": [
+            {
+                "feature": "TotalDistance",
+                "contribution_pct": 10.8
+            },
+            {
+                "feature": "TrackerDistance",
+                "contribution_pct": 10.7
+            },
+            {
+                "feature": "TotalSteps",
+                "contribution_pct": 10.6
+            },
+            {
+                "feature": "Calories",
+                "contribution_pct": 10.5
+            },
+            {
+                "feature": "Calories_1",
+                "contribution_pct": 10.5
+            },
+            {
+                "feature": "VeryActiveMinutes",
+                "contribution_pct": 9.5
+            },
+            {
+                "feature": "VeryActiveMinutes_1",
+                "contribution_pct": 9.5
+            },
+            {
+                "feature": "VeryActiveDistance_1",
+                "contribution_pct": 9.4
+            },
+            {
+                "feature": "VeryActiveDistance",
+                "contribution_pct": 9.4
+            },
+            {
+                "feature": "SedentaryActiveDistance",
+                "contribution_pct": 8.9
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "High",
+                "anomalies": 1,
+                "total": 235,
+                "pct": 0.43
+            },
+            {
+                "attack_class": "Low",
+                "anomalies": 3,
+                "total": 235,
+                "pct": 1.28
+            },
+            {
+                "attack_class": "Medium",
+                "anomalies": 0,
+                "total": 235,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "Very High",
+                "anomalies": 43,
+                "total": 235,
+                "pct": 18.3
+            }
+        ],
+        "records": [
+            {
+                "record_id": 0,
+                "prediction": "Very High",
+                "isolation_score": -0.1027,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 62.4,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "SedentaryActiveDistance: High (2.5\u03c3)",
+                    "SedentaryActiveDistance_1: High (2.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 1624580081.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 1.91,
+                "SedentaryActiveDistance": 0.02,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 4,
+                "prediction": "Very High",
+                "isolation_score": -0.0826,
+                "threat_score": 92.5,
+                "risk_level": "Critical",
+                "confidence": 50.2,
+                "reasons": [
+                    "LightActiveDistance: High (2.82\u03c3)",
+                    "LightActiveDistance_1: High (2.82\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 1644430081.0,
+                "TotalSteps": 18213.0,
+                "TotalDistance": 13.24,
+                "TrackerDistance": 13.24,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.63,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 9.0388,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 9.0
+            },
+            {
+                "record_id": 9,
+                "prediction": "Very High",
+                "isolation_score": -0.0668,
+                "threat_score": 86.6,
+                "risk_level": "Critical",
+                "confidence": 40.6,
+                "reasons": [
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TrackerDistance: High (2.69\u03c3)",
+                    "TotalDistance: High (2.67\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 2347167796.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.08,
+                "TrackerDistance": 15.08,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 5.53,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 66.0
+            },
+            {
+                "record_id": 30,
+                "prediction": "Very High",
+                "isolation_score": -0.0723,
+                "threat_score": 88.6,
+                "risk_level": "Critical",
+                "confidence": 43.9,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "Calories: High (2.44\u03c3)",
+                    "Calories_1: High (2.44\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 4388161847.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 5.33,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 32,
+                "prediction": "Very High",
+                "isolation_score": -0.0491,
+                "threat_score": 80.0,
+                "risk_level": "High",
+                "confidence": 29.9,
+                "reasons": [
+                    "LightActiveDistance: High (2.44\u03c3)",
+                    "LightActiveDistance_1: High (2.44\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 4702921684.0,
+                "TotalSteps": 15126.0,
+                "TotalDistance": 12.27,
+                "TrackerDistance": 12.27,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.76,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 8.27,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 9.0
+            },
+            {
+                "record_id": 36,
+                "prediction": "Very High",
+                "isolation_score": -0.0263,
+                "threat_score": 71.4,
+                "risk_level": "High",
+                "confidence": 16.0,
+                "reasons": [
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)",
+                    "FairlyActiveMinutes_1: High (2.39\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 5577150313.0,
+                "TotalSteps": 14269.0,
+                "TotalDistance": 10.66,
+                "TrackerDistance": 10.66,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 1.28,
+                "LightActiveDistance": 2.73,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 37,
+                "prediction": "Very High",
+                "isolation_score": -0.0029,
+                "threat_score": 62.6,
+                "risk_level": "High",
+                "confidence": 1.7,
+                "reasons": [
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 5577150313.0,
+                "TotalSteps": 12231.0,
+                "TotalDistance": 9.14,
+                "TrackerDistance": 9.14,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.83,
+                "LightActiveDistance": 2.32,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 39,
+                "prediction": "Very High",
+                "isolation_score": -0.0594,
+                "threat_score": 83.8,
+                "risk_level": "Critical",
+                "confidence": 36.1,
+                "reasons": [
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 5577150313.0,
+                "TotalSteps": 15764.0,
+                "TotalDistance": 11.78,
+                "TrackerDistance": 11.78,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 1.98,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 40,
+                "prediction": "Very High",
+                "isolation_score": -0.0008,
+                "threat_score": 61.9,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 5577150313.0,
+                "TotalSteps": 12363.0,
+                "TotalDistance": 9.24,
+                "TrackerDistance": 9.24,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.79,
+                "LightActiveDistance": 2.61,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 41,
+                "prediction": "Very High",
+                "isolation_score": -0.018,
+                "threat_score": 68.3,
+                "risk_level": "High",
+                "confidence": 10.9,
+                "reasons": [
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)",
+                    "FairlyActiveMinutes_1: High (2.39\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 5577150313.0,
+                "TotalSteps": 13368.0,
+                "TotalDistance": 9.99,
+                "TrackerDistance": 9.99,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 1.44,
+                "LightActiveDistance": 3.24,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 55,
+                "prediction": "Very High",
+                "isolation_score": -0.0182,
+                "threat_score": 68.4,
+                "risk_level": "High",
+                "confidence": 11.1,
+                "reasons": [
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)",
+                    "FairlyActiveMinutes_1: High (2.39\u03c3)",
+                    "TrackerDistance: High (1.79\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8583815059.0,
+                "TotalSteps": 15168.0,
+                "TotalDistance": 11.83,
+                "TrackerDistance": 11.83,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 3.9,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 4.92,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 46.0
+            },
+            {
+                "record_id": 168,
+                "prediction": "Low",
+                "isolation_score": -0.0007,
+                "threat_score": 61.8,
+                "risk_level": "High",
+                "confidence": 0.4,
+                "reasons": [
+                    "SedentaryMinutes: Low (3.28\u03c3)",
+                    "SedentaryMinutes_1: Low (3.28\u03c3)",
+                    "Calories: Low (2.7\u03c3)",
+                    "Calories_1: Low (2.7\u03c3)",
+                    "LightlyActiveMinutes: Low (1.74\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 2347167796.0,
+                "TotalSteps": 42.0,
+                "TotalDistance": 0.03,
+                "TrackerDistance": 0.03,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.0,
+                "ModeratelyActiveDistance": 0.0,
+                "LightActiveDistance": 0.03,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 0.0
+            },
+            {
+                "record_id": 188,
+                "prediction": "Low",
+                "isolation_score": -0.0038,
+                "threat_score": 63.0,
+                "risk_level": "High",
+                "confidence": 2.3,
+                "reasons": [
+                    "SedentaryMinutes: Low (3.25\u03c3)",
+                    "SedentaryMinutes_1: Low (3.25\u03c3)",
+                    "Calories: Low (2.73\u03c3)",
+                    "Calories_1: Low (2.73\u03c3)",
+                    "LightlyActiveMinutes: Low (1.69\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 3977333714.0,
+                "TotalSteps": 746.0,
+                "TotalDistance": 0.5,
+                "TrackerDistance": 0.5,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.37,
+                "ModeratelyActiveDistance": 0.0,
+                "LightActiveDistance": 0.13,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 4.0
+            },
+            {
+                "record_id": 348,
+                "prediction": "Very High",
+                "isolation_score": -0.024,
+                "threat_score": 70.6,
+                "risk_level": "High",
+                "confidence": 14.6,
+                "reasons": [
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "Calories: High (2.32\u03c3)",
+                    "Calories_1: High (2.32\u03c3)",
+                    "LightActiveDistance: High (1.82\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 13422.0,
+                "TotalDistance": 7.17,
+                "TrackerDistance": 7.17,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.05,
+                "ModeratelyActiveDistance": 0.05,
+                "LightActiveDistance": 7.01,
+                "SedentaryActiveDistance": 0.01,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 349,
+                "prediction": "Very High",
+                "isolation_score": -0.0021,
+                "threat_score": 62.4,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)",
+                    "VeryActiveDistance_1: High (2.33\u03c3)",
+                    "TotalSteps: High (1.84\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 16674.0,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.01,
+                "LightActiveDistance": 4.69,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 64.0
+            },
+            {
+                "record_id": 358,
+                "prediction": "Very High",
+                "isolation_score": -0.0697,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 42.4,
+                "reasons": [
+                    "SedentaryActiveDistance: High (6.59\u03c3)",
+                    "SedentaryActiveDistance_1: High (6.59\u03c3)",
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 18258.0,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.03,
+                "LightActiveDistance": 5.97,
+                "SedentaryActiveDistance": 0.05,
+                "VeryActiveMinutes": 61.0
+            },
+            {
+                "record_id": 378,
+                "prediction": "Very High",
+                "isolation_score": -0.0258,
+                "threat_score": 71.2,
+                "risk_level": "High",
+                "confidence": 15.7,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.08,
+                "LightActiveDistance": 4.93,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 423,
+                "prediction": "Very High",
+                "isolation_score": -0.0295,
+                "threat_score": 72.6,
+                "risk_level": "High",
+                "confidence": 17.9,
+                "reasons": [
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "Calories: High (2.26\u03c3)",
+                    "Calories_1: High (2.26\u03c3)",
+                    "LightActiveDistance: High (2.01\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 11200.0,
+                "TotalDistance": 7.43,
+                "TrackerDistance": 7.43,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.0,
+                "ModeratelyActiveDistance": 0.0,
+                "LightActiveDistance": 7.4,
+                "SedentaryActiveDistance": 0.01,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 441,
+                "prediction": "Very High",
+                "isolation_score": -0.0366,
+                "threat_score": 75.2,
+                "risk_level": "High",
+                "confidence": 22.2,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.34,
+                "LightActiveDistance": 7.82,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 472,
+                "prediction": "Very High",
+                "isolation_score": -0.0042,
+                "threat_score": 63.1,
+                "risk_level": "High",
+                "confidence": 2.5,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.44,
+                "LightActiveDistance": 7.1,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 513,
+                "prediction": "Very High",
+                "isolation_score": -0.0173,
+                "threat_score": 68.0,
+                "risk_level": "High",
+                "confidence": 10.5,
+                "reasons": [
+                    "VeryActiveDistance: High (2.33\u03c3)",
+                    "VeryActiveDistance_1: High (2.33\u03c3)",
+                    "VeryActiveMinutes: High (2.28\u03c3)",
+                    "VeryActiveMinutes_1: High (2.28\u03c3)",
+                    "TotalSteps: High (2.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 1503960366.0,
+                "TotalSteps": 18134.0,
+                "TotalDistance": 12.21,
+                "TrackerDistance": 12.21,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.41,
+                "LightActiveDistance": 5.41,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 78.0
+            },
+            {
+                "record_id": 559,
+                "prediction": "Very High",
+                "isolation_score": -0.0725,
+                "threat_score": 88.7,
+                "risk_level": "Critical",
+                "confidence": 44.0,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "SedentaryActiveDistance: High (2.5\u03c3)",
+                    "SedentaryActiveDistance_1: High (2.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21129.0,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.59,
+                "LightActiveDistance": 7.75,
+                "SedentaryActiveDistance": 0.02,
+                "VeryActiveMinutes": 68.0
+            },
+            {
+                "record_id": 588,
+                "prediction": "Very High",
+                "isolation_score": -0.008,
+                "threat_score": 64.5,
+                "risk_level": "High",
+                "confidence": 4.8,
+                "reasons": [
+                    "LightActiveDistance: High (2.82\u03c3)",
+                    "LightActiveDistance_1: High (2.82\u03c3)",
+                    "LightlyActiveMinutes: High (2.55\u03c3)",
+                    "LightlyActiveMinutes_1: High (2.55\u03c3)",
+                    "SedentaryMinutes: Low (1.62\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 6117666160.0,
+                "TotalSteps": 14450.0,
+                "TotalDistance": 10.91,
+                "TrackerDistance": 10.91,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.58,
+                "ModeratelyActiveDistance": 0.85,
+                "LightActiveDistance": 9.0388,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 7.0
+            },
+            {
+                "record_id": 593,
+                "prediction": "Very High",
+                "isolation_score": -0.0107,
+                "threat_score": 65.6,
+                "risk_level": "High",
+                "confidence": 6.5,
+                "reasons": [
+                    "LightActiveDistance: High (2.7\u03c3)",
+                    "LightActiveDistance_1: High (2.7\u03c3)",
+                    "Calories: High (1.76\u03c3)",
+                    "Calories_1: High (1.76\u03c3)",
+                    "Id: High (1.66\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 15118.0,
+                "TotalDistance": 8.87,
+                "TrackerDistance": 8.87,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.0,
+                "ModeratelyActiveDistance": 0.07,
+                "LightActiveDistance": 8.79,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 58.0
+            },
+            {
+                "record_id": 615,
+                "prediction": "Very High",
+                "isolation_score": -0.0066,
+                "threat_score": 64.0,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "LoggedActivitiesDistance: High (3.46\u03c3)",
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8378563200.0,
+                "TotalSteps": 15148.0,
+                "TotalDistance": 12.01,
+                "TrackerDistance": 12.01,
+                "LoggedActivitiesDistance": 2.2531,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.82,
+                "LightActiveDistance": 4.29,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 621,
+                "prediction": "Very High",
+                "isolation_score": -0.0069,
+                "threat_score": 64.2,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "Calories: High (2.43\u03c3)",
+                    "Calories_1: High (2.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.29,
+                "LightActiveDistance": 6.16,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 648,
+                "prediction": "Very High",
+                "isolation_score": -0.0033,
+                "threat_score": 62.8,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "TotalSteps: High (2.51\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)",
+                    "VeryActiveDistance_1: High (2.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 19948.0,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.69,
+                "LightActiveDistance": 6.34,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 73.0
+            },
+            {
+                "record_id": 649,
+                "prediction": "Very High",
+                "isolation_score": -0.0728,
+                "threat_score": 88.8,
+                "risk_level": "Critical",
+                "confidence": 44.2,
+                "reasons": [
+                    "SedentaryActiveDistance: High (6.59\u03c3)",
+                    "SedentaryActiveDistance_1: High (6.59\u03c3)",
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "TotalSteps: High (2.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 20226.0,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 0.8,
+                "LightActiveDistance": 6.24,
+                "SedentaryActiveDistance": 0.05,
+                "VeryActiveMinutes": 73.0
+            },
+            {
+                "record_id": 685,
+                "prediction": "Very High",
+                "isolation_score": -0.0348,
+                "threat_score": 74.6,
+                "risk_level": "High",
+                "confidence": 21.1,
+                "reasons": [
+                    "LightActiveDistance: High (2.82\u03c3)",
+                    "LightActiveDistance_1: High (2.82\u03c3)",
+                    "TotalSteps: High (2.19\u03c3)",
+                    "TrackerDistance: High (2.08\u03c3)",
+                    "TotalDistance: High (2.07\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 2022484408.0,
+                "TotalSteps": 18387.0,
+                "TotalDistance": 12.91,
+                "TrackerDistance": 12.91,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.94,
+                "ModeratelyActiveDistance": 1.4,
+                "LightActiveDistance": 9.0388,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 13.0
+            },
+            {
+                "record_id": 702,
+                "prediction": "Very High",
+                "isolation_score": -0.0355,
+                "threat_score": 74.9,
+                "risk_level": "High",
+                "confidence": 21.6,
+                "reasons": [
+                    "LoggedActivitiesDistance: High (7.67\u03c3)",
+                    "TotalDistance: High (2.19\u03c3)",
+                    "TotalSteps: High (2.16\u03c3)",
+                    "LightActiveDistance: High (2.14\u03c3)",
+                    "LightActiveDistance_1: High (2.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 7007744171.0,
+                "TotalSteps": 18229.0,
+                "TotalDistance": 13.34,
+                "TrackerDistance": 12.2,
+                "LoggedActivitiesDistance": 4.8618,
+                "VeryActiveDistance": 4.31,
+                "ModeratelyActiveDistance": 1.37,
+                "LightActiveDistance": 7.67,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 51.0
+            },
+            {
+                "record_id": 717,
+                "prediction": "Very High",
+                "isolation_score": -0.0804,
+                "threat_score": 91.7,
+                "risk_level": "Critical",
+                "confidence": 48.9,
+                "reasons": [
+                    "SedentaryActiveDistance: High (14.76\u03c3)",
+                    "SedentaryActiveDistance_1: High (14.76\u03c3)",
+                    "LoggedActivitiesDistance: High (6.41\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 6962181067.0,
+                "TotalSteps": 11835.0,
+                "TotalDistance": 9.71,
+                "TrackerDistance": 7.88,
+                "LoggedActivitiesDistance": 4.0817,
+                "VeryActiveDistance": 3.99,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 3.51,
+                "SedentaryActiveDistance": 0.11,
+                "VeryActiveMinutes": 53.0
+            },
+            {
+                "record_id": 727,
+                "prediction": "Very High",
+                "isolation_score": -0.0139,
+                "threat_score": 66.8,
+                "risk_level": "High",
+                "confidence": 8.5,
+                "reasons": [
+                    "Calories: High (2.61\u03c3)",
+                    "Calories_1: High (2.61\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "LightActiveDistance: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 12332.0,
+                "TotalDistance": 8.13,
+                "TrackerDistance": 8.13,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.08,
+                "ModeratelyActiveDistance": 0.96,
+                "LightActiveDistance": 6.99,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 733,
+                "prediction": "Very High",
+                "isolation_score": -0.0941,
+                "threat_score": 96.8,
+                "risk_level": "Critical",
+                "confidence": 57.2,
+                "reasons": [
+                    "LightActiveDistance: High (2.82\u03c3)",
+                    "LightActiveDistance_1: High (2.82\u03c3)",
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "Calories: High (2.75\u03c3)",
+                    "Calories_1: High (2.75\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 1.21,
+                "LightActiveDistance": 9.0388,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 745,
+                "prediction": "Very High",
+                "isolation_score": -0.0643,
+                "threat_score": 85.6,
+                "risk_level": "Critical",
+                "confidence": 39.0,
+                "reasons": [
+                    "SedentaryActiveDistance: High (13.39\u03c3)",
+                    "SedentaryActiveDistance_1: High (13.39\u03c3)",
+                    "LoggedActivitiesDistance: High (4.32\u03c3)",
+                    "ModeratelyActiveDistance: High (1.89\u03c3)",
+                    "ModeratelyActiveDistance_1: High (1.89\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 6962181067.0,
+                "TotalSteps": 13239.0,
+                "TotalDistance": 9.27,
+                "TrackerDistance": 9.08,
+                "LoggedActivitiesDistance": 2.7852,
+                "VeryActiveDistance": 3.02,
+                "ModeratelyActiveDistance": 1.68,
+                "LightActiveDistance": 4.46,
+                "SedentaryActiveDistance": 0.1,
+                "VeryActiveMinutes": 35.0
+            },
+            {
+                "record_id": 746,
+                "prediction": "Very High",
+                "isolation_score": -0.0359,
+                "threat_score": 75.0,
+                "risk_level": "High",
+                "confidence": 21.8,
+                "reasons": [
+                    "LoggedActivitiesDistance: High (7.78\u03c3)",
+                    "SedentaryActiveDistance: High (2.5\u03c3)",
+                    "SedentaryActiveDistance_1: High (2.5\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 7007744171.0,
+                "TotalSteps": 14816.0,
+                "TotalDistance": 10.98,
+                "TrackerDistance": 9.91,
+                "LoggedActivitiesDistance": 4.9306,
+                "VeryActiveDistance": 3.79,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 5.05,
+                "SedentaryActiveDistance": 0.02,
+                "VeryActiveMinutes": 48.0
+            },
+            {
+                "record_id": 755,
+                "prediction": "Very High",
+                "isolation_score": -0.002,
+                "threat_score": 62.3,
+                "risk_level": "High",
+                "confidence": 1.2,
+                "reasons": [
+                    "LoggedActivitiesDistance: High (7.77\u03c3)",
+                    "VeryActiveDistance: High (2.13\u03c3)",
+                    "VeryActiveDistance_1: High (2.13\u03c3)",
+                    "TotalDistance: High (1.63\u03c3)",
+                    "TotalSteps: High (1.62\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 7007744171.0,
+                "TotalSteps": 15566.0,
+                "TotalDistance": 11.31,
+                "TrackerDistance": 10.41,
+                "LoggedActivitiesDistance": 4.9248,
+                "VeryActiveDistance": 4.79,
+                "ModeratelyActiveDistance": 0.67,
+                "LightActiveDistance": 5.86,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 60.0
+            },
+            {
+                "record_id": 757,
+                "prediction": "Very High",
+                "isolation_score": -0.0118,
+                "threat_score": 66.0,
+                "risk_level": "High",
+                "confidence": 7.2,
+                "reasons": [
+                    "TrackerDistance: High (2.76\u03c3)",
+                    "TotalSteps: High (2.75\u03c3)",
+                    "TotalDistance: High (2.74\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8053475328.0,
+                "TotalSteps": 21132.875,
+                "TotalDistance": 15.3513,
+                "TrackerDistance": 15.345,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 1.55,
+                "LightActiveDistance": 3.26,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 765,
+                "prediction": "Very High",
+                "isolation_score": -0.0222,
+                "threat_score": 69.9,
+                "risk_level": "High",
+                "confidence": 13.5,
+                "reasons": [
+                    "TotalSteps: High (1.89\u03c3)",
+                    "LightActiveDistance: High (1.89\u03c3)",
+                    "LightActiveDistance_1: High (1.89\u03c3)",
+                    "TrackerDistance: High (1.66\u03c3)",
+                    "TotalDistance: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 2347167796.0,
+                "TotalSteps": 16901.0,
+                "TotalDistance": 11.37,
+                "TrackerDistance": 11.37,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 2.78,
+                "ModeratelyActiveDistance": 1.45,
+                "LightActiveDistance": 7.15,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 32.0
+            },
+            {
+                "record_id": 774,
+                "prediction": "Very High",
+                "isolation_score": -0.0159,
+                "threat_score": 67.5,
+                "risk_level": "High",
+                "confidence": 9.7,
+                "reasons": [
+                    "TrackerDistance: High (2.49\u03c3)",
+                    "TotalDistance: High (2.47\u03c3)",
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "VeryActiveDistance: High (2.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 4388161847.0,
+                "TotalSteps": 17298.0,
+                "TotalDistance": 14.38,
+                "TrackerDistance": 14.38,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 5.1312,
+                "ModeratelyActiveDistance": 1.26,
+                "LightActiveDistance": 3.23,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 80.0
+            },
+            {
+                "record_id": 788,
+                "prediction": "Very High",
+                "isolation_score": -0.0441,
+                "threat_score": 78.1,
+                "risk_level": "High",
+                "confidence": 26.8,
+                "reasons": [
+                    "TotalSteps: High (2.52\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "TrackerDistance: High (2.18\u03c3)",
+                    "TotalDistance: High (2.16\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 6962181067.0,
+                "TotalSteps": 20031.0,
+                "TotalDistance": 13.24,
+                "TrackerDistance": 13.24,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 4.2,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 7.04,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 58.0
+            },
+            {
+                "record_id": 789,
+                "prediction": "Very High",
+                "isolation_score": -0.0243,
+                "threat_score": 70.7,
+                "risk_level": "High",
+                "confidence": 14.8,
+                "reasons": [
+                    "ModeratelyActiveDistance: High (2.21\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.21\u03c3)",
+                    "FairlyActiveMinutes: High (2.02\u03c3)",
+                    "FairlyActiveMinutes_1: High (2.02\u03c3)",
+                    "VeryActiveDistance: High (1.72\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 1644430081.0,
+                "TotalSteps": 15300.0,
+                "TotalDistance": 11.12,
+                "TrackerDistance": 11.12,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 4.1,
+                "ModeratelyActiveDistance": 1.88,
+                "LightActiveDistance": 5.09,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 51.0
+            },
+            {
+                "record_id": 791,
+                "prediction": "Very High",
+                "isolation_score": -0.0357,
+                "threat_score": 74.9,
+                "risk_level": "High",
+                "confidence": 21.7,
+                "reasons": [
+                    "SedentaryActiveDistance: High (9.31\u03c3)",
+                    "SedentaryActiveDistance_1: High (9.31\u03c3)",
+                    "FairlyActiveMinutes: High (2.02\u03c3)",
+                    "FairlyActiveMinutes_1: High (2.02\u03c3)",
+                    "ModeratelyActiveDistance: High (1.89\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 4020332650.0,
+                "TotalSteps": 11728.0,
+                "TotalDistance": 8.43,
+                "TrackerDistance": 8.43,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 2.62,
+                "ModeratelyActiveDistance": 1.68,
+                "LightActiveDistance": 4.04,
+                "SedentaryActiveDistance": 0.07,
+                "VeryActiveMinutes": 38.0
+            },
+            {
+                "record_id": 795,
+                "prediction": "Very High",
+                "isolation_score": -0.0645,
+                "threat_score": 85.7,
+                "risk_level": "Critical",
+                "confidence": 39.2,
+                "reasons": [
+                    "LoggedActivitiesDistance: High (7.75\u03c3)",
+                    "TotalSteps: High (2.53\u03c3)",
+                    "TotalDistance: High (2.45\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Id": 7007744171.0,
+                "TotalSteps": 20067.0,
+                "TotalDistance": 14.3,
+                "TrackerDistance": 13.42,
+                "LoggedActivitiesDistance": 4.9111,
+                "VeryActiveDistance": 4.31,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 7.95,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 55.0
+            },
+            {
+                "record_id": 799,
+                "prediction": "Very High",
+                "isolation_score": -0.0422,
+                "threat_score": 77.4,
+                "risk_level": "High",
+                "confidence": 25.6,
+                "reasons": [
+                    "LightActiveDistance: High (2.79\u03c3)",
+                    "LightActiveDistance_1: High (2.79\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.29\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 4702921684.0,
+                "TotalSteps": 14370.0,
+                "TotalDistance": 11.65,
+                "TrackerDistance": 11.65,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.37,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 8.97,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 5.0
+            },
+            {
+                "record_id": 807,
+                "prediction": "High",
+                "isolation_score": -0.0049,
+                "threat_score": 63.4,
+                "risk_level": "High",
+                "confidence": 3.0,
+                "reasons": [
+                    "SedentaryActiveDistance: High (2.5\u03c3)",
+                    "SedentaryActiveDistance_1: High (2.5\u03c3)",
+                    "ModeratelyActiveDistance: High (2.4\u03c3)",
+                    "ModeratelyActiveDistance_1: High (2.4\u03c3)",
+                    "FairlyActiveMinutes: High (2.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 6290855005.0,
+                "TotalSteps": 9837.0,
+                "TotalDistance": 7.44,
+                "TrackerDistance": 7.44,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.66,
+                "ModeratelyActiveDistance": 2.0,
+                "LightActiveDistance": 4.0,
+                "SedentaryActiveDistance": 0.02,
+                "VeryActiveMinutes": 8.0
+            },
+            {
+                "record_id": 885,
+                "prediction": "Low",
+                "isolation_score": -0.0113,
+                "threat_score": 65.8,
+                "risk_level": "High",
+                "confidence": 6.8,
+                "reasons": [
+                    "SedentaryMinutes: Low (3.13\u03c3)",
+                    "SedentaryMinutes_1: Low (3.13\u03c3)",
+                    "Calories: Low (2.73\u03c3)",
+                    "Calories_1: Low (2.73\u03c3)",
+                    "LightlyActiveMinutes: Low (1.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8792009665.0,
+                "TotalSteps": 0.0,
+                "TotalDistance": 0.0,
+                "TrackerDistance": 0.0,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 0.0,
+                "ModeratelyActiveDistance": 0.0,
+                "LightActiveDistance": 0.0,
+                "SedentaryActiveDistance": 0.0,
+                "VeryActiveMinutes": 0.0
+            },
+            {
+                "record_id": 929,
+                "prediction": "Very High",
+                "isolation_score": -0.0068,
+                "threat_score": 64.1,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "VeryActiveMinutes: High (2.36\u03c3)",
+                    "VeryActiveMinutes_1: High (2.36\u03c3)",
+                    "Calories: High (2.13\u03c3)",
+                    "Calories_1: High (2.13\u03c3)",
+                    "Id: High (1.66\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Id": 8877689391.0,
+                "TotalSteps": 12986.0,
+                "TotalDistance": 8.74,
+                "TrackerDistance": 8.74,
+                "LoggedActivitiesDistance": 0.0,
+                "VeryActiveDistance": 2.37,
+                "ModeratelyActiveDistance": 0.07,
+                "LightActiveDistance": 6.27,
+                "SedentaryActiveDistance": 0.01,
+                "VeryActiveMinutes": 80.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "None (already balanced)",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

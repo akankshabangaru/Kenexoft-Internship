@@ -1,0 +1,1519 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.8592592592592593,
+            "Precision": 0.8189318783068783,
+            "Recall": 0.8592592592592593,
+            "Weighted_F1": 0.8342871299393039,
+            "ROC_AUC": 0.6853991596638656,
+            "Training_Time": 0.9541034698486328,
+            "Prediction_Time": 0.043813228607177734,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.8518518518518519,
+            "Precision": 0.8139399241761447,
+            "Recall": 0.8518518518518519,
+            "Weighted_F1": 0.8295694068051792,
+            "ROC_AUC": 0.6034663865546218,
+            "Training_Time": 0.47614479064941406,
+            "Prediction_Time": 0.014910459518432617,
+            "Reason": "Scope for improvement. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.8518518518518519,
+            "Precision": 0.8139399241761447,
+            "Recall": 0.8518518518518519,
+            "Weighted_F1": 0.8295694068051792,
+            "ROC_AUC": 0.664390756302521,
+            "Training_Time": 0.6999609470367432,
+            "Prediction_Time": 0.0027108192443847656,
+            "Reason": "Scope for improvement. Very fast training. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.837037037037037,
+            "Precision": 0.8064592592592592,
+            "Recall": 0.837037037037037,
+            "Weighted_F1": 0.8202372612208678,
+            "ROC_AUC": 0.5225840336134454,
+            "Training_Time": 7.923884630203247,
+            "Prediction_Time": 0.13637852668762207,
+            "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.8296296296296296,
+            "Precision": 0.8035082002823938,
+            "Recall": 0.8296296296296296,
+            "Weighted_F1": 0.8156073769242492,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.92949366569519,
+            "Prediction_Time": 0.09985637664794922,
+            "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.8222222222222222,
+            "Precision": 0.8009033423667571,
+            "Recall": 0.8222222222222222,
+            "Weighted_F1": 0.8109930473566838,
+            "ROC_AUC": 0.5625,
+            "Training_Time": 2.6307077407836914,
+            "Prediction_Time": 0.11020493507385254,
+            "Reason": "Scope for improvement. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.8222222222222222,
+            "Precision": 0.8009033423667571,
+            "Recall": 0.8222222222222222,
+            "Weighted_F1": 0.8109930473566838,
+            "ROC_AUC": 0.37211134453781514,
+            "Training_Time": 0.518773078918457,
+            "Prediction_Time": 0.0675957202911377,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.8296296296296296,
+            "Precision": 0.7897119341563785,
+            "Recall": 0.8296296296296296,
+            "Weighted_F1": 0.8082116402116402,
+            "ROC_AUC": 0.5212710084033614,
+            "Training_Time": 0.8792312145233154,
+            "Prediction_Time": 0.0882875919342041,
+            "Reason": "Scope for improvement. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.8222222222222222,
+            "Precision": 0.7875555555555555,
+            "Recall": 0.8222222222222222,
+            "Weighted_F1": 0.8038951940591285,
+            "ROC_AUC": 0.5934873949579832,
+            "Training_Time": 1.3071043491363525,
+            "Prediction_Time": 0.0066149234771728516,
+            "Reason": "Scope for improvement. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.7925925925925926,
+            "Precision": 0.7925925925925926,
+            "Recall": 0.7925925925925926,
+            "Weighted_F1": 0.7925925925925926,
+            "ROC_AUC": 0.5401785714285714,
+            "Training_Time": 1.3967304229736328,
+            "Prediction_Time": 0.12294411659240723,
+            "Reason": "Scope for improvement. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.7185185185185186,
+            "Precision": 0.8243920688365133,
+            "Recall": 0.7185185185185186,
+            "Weighted_F1": 0.7597375780862019,
+            "ROC_AUC": 0.6213235294117647,
+            "Training_Time": 0.04045367240905762,
+            "Prediction_Time": 0.011105775833129883,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.7407407407407407,
+            "Precision": 0.759897828863346,
+            "Recall": 0.7407407407407407,
+            "Weighted_F1": 0.7501970055161544,
+            "ROC_AUC": 0.44852941176470584,
+            "Training_Time": 0.017079830169677734,
+            "Prediction_Time": 0.003070354461669922,
+            "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.6592592592592592,
+            "Precision": 0.8327799063431247,
+            "Recall": 0.6592592592592592,
+            "Weighted_F1": 0.7179791441927363,
+            "ROC_AUC": 0.6502100840336135,
+            "Training_Time": 0.4248695373535156,
+            "Prediction_Time": 0.026209592819213867,
+            "Reason": "Scope for improvement. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "XGBoost",
+                "Gradient Boosting",
+                "Extra Trees"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Gradient Boosting",
+                "XGBoost",
+                "Extra Trees"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "XGBoost",
+    "best_ensemble_model": "AdaBoost",
+    "final_winner": "AdaBoost",
+    "winner_type": "Ensemble Model",
+    "label_map": {
+        "0": "Normal",
+        "1": "Malicious"
+    },
+    "label_map_inv": {
+        "Normal": "0",
+        "Malicious": "1"
+    },
+    "target_column": "NUMBER\nOF\nANTIVIRUS",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "0.0",
+            "display": "Normal"
+        },
+        {
+            "encoded": 1,
+            "raw": "1.0",
+            "display": "Malicious"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "READ\nPHONE\nSTATE",
+            "WRITE\nEXTERNAL\nSTRORAGE",
+            "SYSTEM\nALERT\nWINDOW",
+            "CHANGE\nWIFI\nSTATE",
+            "GET\nTASKS",
+            "ACCESS\nFINE\nLOCATION",
+            "ACCESS\nCOARSE\nLOCATION",
+            "READ\nHISTORY\nBOOKMARKS",
+            "WRITE\nHISTORY\nBOOKMARKS",
+            "READ\nCALENDAR",
+            "WRITE\nCALENDAR",
+            "READ\nCONTACTS",
+            "WRITE\nCONTACTS",
+            "READ\nPROFILE",
+            "CAMERA",
+            "CALL\nPHONE",
+            "BLUETOOTH",
+            "BLUETOOTH\nADMIN",
+            "AUTHENTICATE\nACCOUNTS",
+            "MANAGE\nACCOUNTS",
+            "RECEIVE\nSMS",
+            "BATTERY\nSTATS",
+            "USE\nCREDENTIALS",
+            "RECORD\nAUDIO",
+            "DISABLE\nKEYGUARD",
+            "NFC",
+            "CLEAR\nAPP\nCACHE",
+            "CHANGE\nWIFI\nMULTICAST\nSTATE",
+            "ACCESS\nMOCK\nLOCATION",
+            "C2d\nMessage",
+            "MOUNT\nUNMOUNT\nFILESYSTEMS",
+            "PACKAGE\nUSAGE\nSTATS",
+            "INTERACT\nACROSS\nUSERS\nFULL",
+            "BIND\nACCESSIBILTY\nSERVICE",
+            "WRITE\nGSERVICES",
+            "BIND\nVPN\nSERVICE",
+            "MANAGE\nUSB",
+            "UPDATE\nDEVICE\nSTATS",
+            "ACCESS\nNETWORK\nSTATE",
+            "ACCESS\nWIFI\nSTATE",
+            "CHANGE\nNETWORK\nSTATE",
+            "FOREGROUND\nSERVICE",
+            "GET\nACCOUNTS",
+            "READ\nEXTERNAL\nSTORAGE",
+            "RECEIVE\nBOOT\nCOMPLETED",
+            "VIBRATE",
+            "WAKE\nLOCK",
+            "BILLING",
+            "RECEIVE",
+            "BIND GET\nINSTALL\nREFERRER\nSERVICE",
+            "READ\nSETTINGS",
+            "WRITE\nSETTINGS",
+            "WRITE\nSYNC\nSETTINGS",
+            "WRITE\nINTERNAL\nSTORAGE",
+            "INSTALL\nSHORTCUT",
+            "UNINSTALL\nSHORTCUT",
+            "GET\nPACKAGE\nSIZE",
+            "KILL\nBACKGROUND\nPROCESS",
+            "READ\nGSERVICES",
+            "ACTIVITY\nRECOGNITION",
+            "MAPS\nRECEIVE",
+            "USE\nFIBGERPRINT",
+            "USE\nBIOMETRIC",
+            "CHECK\nLICENSE",
+            "DOWNLOAD\nWITHOUT\nNOTIFICATION",
+            "SYSTEM\nOVERLAY\nWINDOW",
+            "MODIFY\nAUDIO\nSETTINGS",
+            "FLASHLIGHT",
+            "EXPAND\nSTATUS\nBAR",
+            "SET\nALARM",
+            "REAL\nGET\nTASKS",
+            "RECORDER\nTASKS",
+            "REQUEST\nINSTALL\nPACKAGES",
+            "REQUEST\nDELETE\nPACKAGES",
+            "RESTART\nPACKAGES",
+            "REQUEST\nIGNORE\nBATTERY\nOPTIMIZATIONS",
+            "BROADCAST\nSTICKY",
+            "BROADCAST\nPACKAGE\nADDED",
+            "BROADCAST\nPACKAGE\nCHANGED",
+            "BROADCAST\nPACKAGE\nINSTALL",
+            "BROADCAST\nPACKAGE\nREPLACED",
+            "ACCESS\nCOARSE\nUPDATES",
+            "ACCESS\nBACKGROUND\nLOCATION",
+            "ACCESS\nBACKGROUND\nSERVICE",
+            "ACCESS\nLOCATION\nEXTRA\nCOMMANDS",
+            "ACCESS\nDOWNLOAD\nMANAGER",
+            "ACCESS\nNOTIFICATION\nPOLICY",
+            "ACCESS\nSUPERUSER",
+            "ACCESS\nAF\nSERVICE",
+            "ACCESS\nPROVIDER",
+            "SEND",
+            "READ\nAPP\nBADGE",
+            "UPDATE\nCOUNT",
+            "UPDATE\nSHORTCUT",
+            "CHANGE\nBADGE",
+            "UPDATE\nBADGE",
+            "READ",
+            "WRITE",
+            "BROADCAST\nBADGE",
+            "PROVIDER\nINSERT\nBADGE",
+            "BADGE\nCOUNT\nREAD",
+            "BADGE\nCONT\nWRITE",
+            "QUICKBOOT\nPOWERON",
+            "IDS\nPERMISSION",
+            "PAYMENT\nBROADCAST\nPERMISSION",
+            "PERMISSION",
+            "DATAMAP\nPERMISSION",
+            "NOTIFICATION\nFILTER\nPERSMISSION",
+            "SERVICE",
+            "WRITE\nUSE APP\nFEATURE\nSURVEY",
+            "C2D\nMESSAGEEfq",
+            "C2D\nMESSAGEkzvq",
+            "C2D\nMESSAGEhm",
+            "C2D\nMESSAGExpth",
+            "C2D\nMESSAGEmbws",
+            "C2D\nMESSAGEmi",
+            "C2D\nMESSAGEvirech",
+            "C2D\nMESSAGEzefjeu",
+            "C2D\nMESSAGEamhzyp",
+            "C2D\nMESSAGEamhzypyf",
+            "C2D\nMESSAGEampx",
+            "C2D\nMESSAGEmknkdg",
+            "C2D\nMESSAGExlsfmivjkfhzsyqffgvkwoixcsdu",
+            "C2D\nMESSAGExlsfmivjkfhzsyqffgxvuixzlroswrfsggfr",
+            "C2D\nMESSAGExlsfmivjkfhzsyqffgxvuixzlr",
+            "C2D\nMESSAGEmknkxvsdlveuqx",
+            "C2D\nMESSAGEmknkxvsdlveuhnzwxg",
+            "C2D\nMESSAGEamhzypyfzl",
+            "INTERNAL\nBRADCAST",
+            "JPUSH\nMESSAGE",
+            "MIPUSH\nRECEIVE",
+            "RECEIVE\nUSER\nPRESENT",
+            "RECEIVE\nADM\nMESSAGE",
+            "RECEIVE\nVPN\nSTATUS",
+            "READ\nWL",
+            "GET\nCOMMON\nDATA",
+            "PHONE\nSTATE\nSTATE",
+            "START\nACTIVITIES\nFROM\nBACKGROUND",
+            "RUN\nINSTRUMENTATION",
+            "UPDATE\nAPP OPS\nSTATS",
+            "CONNECTIVITY\nCHANGE",
+            "USE FULL\nSCREEN\nINTENT",
+            "MANAGE\nACCOUNTS.1",
+            "MANAGE\nDOCUMENTS",
+            "QUERY\nALL\nPACKAGES",
+            "INSTANT\nAPP\nFOREGROUND\nSERVICE",
+            "CROSS\nPROCESS\nBROADCAST\nMANAGER",
+            "DEFAULT",
+            "GOOGLE\nPHOTOS",
+            "READ\nAPN\nSETTINGS",
+            "READ\nHOTWORD\nSTATE",
+            "WRITE\nHOTWORD\nSTATE",
+            "READ\nMEDIA\nIMAGES",
+            "READ\nMEDIA\nVIDEO",
+            "READ\nMEDIA\nAUDIO",
+            "READ\nGMAIL",
+            "WRITE\nGMAIL",
+            "READ\nATTACHMENT",
+            "READ\nATTACHMENT\nPREVIEW",
+            "READ\nCONTENT\nPROVIDER",
+            "READ\nOWNER\nDATA",
+            "WRITE\nOWNER\nDATA",
+            "READ\nLOGS",
+            "OVERRIDE\nWIFI\nCONFIG",
+            "TETHER\nPRIVILEDGED",
+            "GET\nINTENT\nSENDER\nINTENT",
+            "USE\nFULL\nSCREEN\nINTENT",
+            "SPEEDIFYUIRECEIVERS",
+            "CTA\nENABLE\nWIFI",
+            "BLUETOOTH\nPRIVILEDGED",
+            "USE\nCOMPONENT",
+            "OPPO\nCOMPONENT\nSAFE",
+            "VPN",
+            "NET\nRAW",
+            "SSENSORS\nHRM\nRAW\nPPG",
+            "BODY\nSENSORS",
+            "BROADCAST\nPACKAGE\nCHANGED ",
+            "BROADCAST\nPACKAGE\nREPLACED.1",
+            "BROADCAST\nPACKAGE\nINSTALL.1",
+            "BROADCAST\nPACKAGE\nADDED.1",
+            "UPDATE\nAPP\nOPS\nSTATS",
+            "PLUGIN"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 674,
+            "anomalies": 34,
+            "normal": 640,
+            "anomaly_rate_pct": 5.04
+        },
+        "top_attack": "Normal",
+        "risk_breakdown": {
+            "Critical": 1,
+            "High": 5,
+            "Medium": 28,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.1803778080419155,
+            "isolation_score_max": 0.1460842747062951,
+            "isolation_score_mean": 0.10017400989136807,
+            "threat_score_mean": 55.228529411764704,
+            "confidence_mean": 18.967647058823527
+        },
+        "top_features": [
+            {
+                "feature": "READ\nSETTINGS",
+                "contribution_pct": 10.5
+            },
+            {
+                "feature": "BROADCAST\nBADGE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "WRITE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "READ",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "UPDATE\nBADGE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "CHANGE\nBADGE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "UPDATE\nCOUNT",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "READ\nAPP\nBADGE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "PROVIDER\nINSERT\nBADGE",
+                "contribution_pct": 10.0
+            },
+            {
+                "feature": "UPDATE\nSHORTCUT",
+                "contribution_pct": 9.6
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Malicious",
+                "anomalies": 5,
+                "total": 81,
+                "pct": 6.17
+            },
+            {
+                "attack_class": "Normal",
+                "anomalies": 29,
+                "total": 593,
+                "pct": 4.89
+            }
+        ],
+        "records": [
+            {
+                "record_id": 1,
+                "prediction": "Malicious",
+                "isolation_score": -0.0344,
+                "threat_score": 55.3,
+                "risk_level": "Medium",
+                "confidence": 19.0,
+                "reasons": [
+                    "MODIFY\nAUDIO\nSETTINGS: High (10.54\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 8,
+                "prediction": "Normal",
+                "isolation_score": -0.0445,
+                "threat_score": 58.4,
+                "risk_level": "Medium",
+                "confidence": 24.6,
+                "reasons": [
+                    "BROADCAST\nPACKAGE\nADDED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nCHANGED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nINSTALL: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nREPLACED: High (12.93\u03c3)",
+                    "RECORD\nAUDIO: High (10.54\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 29,
+                "prediction": "Normal",
+                "isolation_score": -0.0098,
+                "threat_score": 47.8,
+                "risk_level": "Medium",
+                "confidence": 5.4,
+                "reasons": [
+                    "REQUEST\nIGNORE\nBATTERY\nOPTIMIZATIONS: High (4.34\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 30,
+                "prediction": "Normal",
+                "isolation_score": -0.0201,
+                "threat_score": 50.9,
+                "risk_level": "Medium",
+                "confidence": 11.2,
+                "reasons": [
+                    "MAPS\nRECEIVE: High (9.75\u03c3)",
+                    "BROADCAST\nSTICKY: High (9.75\u03c3)",
+                    "UNINSTALL\nSHORTCUT: High (7.42\u03c3)",
+                    "INSTALL\nSHORTCUT: High (4.8\u03c3)",
+                    "ACTIVITY\nRECOGNITION: High (4.63\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 40,
+                "prediction": "Normal",
+                "isolation_score": -0.033,
+                "threat_score": 54.8,
+                "risk_level": "Medium",
+                "confidence": 18.3,
+                "reasons": [
+                    "CALL\nPHONE: High (18.32\u03c3)",
+                    "JPUSH\nMESSAGE: High (9.12\u03c3)",
+                    "RECEIVE\nUSER\nPRESENT: High (7.42\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)",
+                    "MOUNT\nUNMOUNT\nFILESYSTEMS: High (4.63\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 131,
+                "prediction": "Normal",
+                "isolation_score": -0.0824,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 45.7,
+                "reasons": [
+                    "DOWNLOAD\nWITHOUT\nNOTIFICATION: High (14.94\u03c3)",
+                    "BROADCAST\nPACKAGE\nADDED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nCHANGED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nINSTALL: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nREPLACED: High (12.93\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 162,
+                "prediction": "Normal",
+                "isolation_score": -0.0331,
+                "threat_score": 54.9,
+                "risk_level": "Medium",
+                "confidence": 18.4,
+                "reasons": [
+                    "WRITE\nSYNC\nSETTINGS: High (6.62\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 200,
+                "prediction": "Normal",
+                "isolation_score": -0.0272,
+                "threat_score": 53.1,
+                "risk_level": "Medium",
+                "confidence": 15.1,
+                "reasons": [
+                    "RECEIVE\nADM\nMESSAGE: High (18.32\u03c3)",
+                    "CHECK\nLICENSE: High (7.13\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 238,
+                "prediction": "Normal",
+                "isolation_score": -0.0,
+                "threat_score": 44.8,
+                "risk_level": "Medium",
+                "confidence": 0.0,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 246,
+                "prediction": "Normal",
+                "isolation_score": -0.0081,
+                "threat_score": 47.2,
+                "risk_level": "Medium",
+                "confidence": 4.5,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 259,
+                "prediction": "Normal",
+                "isolation_score": -0.0056,
+                "threat_score": 46.5,
+                "risk_level": "Medium",
+                "confidence": 3.1,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 263,
+                "prediction": "Normal",
+                "isolation_score": -0.0588,
+                "threat_score": 62.8,
+                "risk_level": "High",
+                "confidence": 32.6,
+                "reasons": [
+                    "READ\nCALENDAR: High (18.32\u03c3)",
+                    "WRITE\nCALENDAR: High (18.32\u03c3)",
+                    "MAPS\nRECEIVE: High (9.75\u03c3)",
+                    "BROADCAST\nSTICKY: High (9.75\u03c3)",
+                    "UNINSTALL\nSHORTCUT: High (7.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 1.0
+            },
+            {
+                "record_id": 293,
+                "prediction": "Normal",
+                "isolation_score": -0.003,
+                "threat_score": 45.7,
+                "risk_level": "Medium",
+                "confidence": 1.7,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 343,
+                "prediction": "Normal",
+                "isolation_score": -0.0464,
+                "threat_score": 59.0,
+                "risk_level": "Medium",
+                "confidence": 25.7,
+                "reasons": [
+                    "WRITE\nSYNC\nSETTINGS: High (6.62\u03c3)",
+                    "ACCESS\nNOTIFICATION\nPOLICY: High (6.41\u03c3)",
+                    "SET\nALARM: High (6.21\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 456,
+                "prediction": "Normal",
+                "isolation_score": -0.0637,
+                "threat_score": 64.2,
+                "risk_level": "High",
+                "confidence": 35.3,
+                "reasons": [
+                    "WRITE\nSYNC\nSETTINGS: High (6.62\u03c3)",
+                    "ACCESS\nNOTIFICATION\nPOLICY: High (6.41\u03c3)",
+                    "SET\nALARM: High (6.21\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 553,
+                "prediction": "Normal",
+                "isolation_score": -0.0139,
+                "threat_score": 49.0,
+                "risk_level": "Medium",
+                "confidence": 7.7,
+                "reasons": [
+                    "GET\nINTENT\nSENDER\nINTENT: High (25.92\u03c3)",
+                    "CTA\nENABLE\nWIFI: High (25.92\u03c3)",
+                    "EXPAND\nSTATUS\nBAR: High (7.76\u03c3)",
+                    "UNINSTALL\nSHORTCUT: High (7.42\u03c3)",
+                    "INSTALL\nSHORTCUT: High (4.8\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 557,
+                "prediction": "Normal",
+                "isolation_score": -0.0003,
+                "threat_score": 44.9,
+                "risk_level": "Medium",
+                "confidence": 0.2,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 804,
+                "prediction": "Normal",
+                "isolation_score": -0.0323,
+                "threat_score": 54.6,
+                "risk_level": "Medium",
+                "confidence": 17.9,
+                "reasons": [
+                    "USE\nCOMPONENT: High (14.94\u03c3)",
+                    "OPPO\nCOMPONENT\nSAFE: High (14.94\u03c3)",
+                    "REQUEST\nIGNORE\nBATTERY\nOPTIMIZATIONS: High (4.34\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 806,
+                "prediction": "Normal",
+                "isolation_score": -0.0211,
+                "threat_score": 51.2,
+                "risk_level": "Medium",
+                "confidence": 11.7,
+                "reasons": [
+                    "USE\nCOMPONENT: High (14.94\u03c3)",
+                    "OPPO\nCOMPONENT\nSAFE: High (14.94\u03c3)",
+                    "REQUEST\nIGNORE\nBATTERY\nOPTIMIZATIONS: High (4.34\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 891,
+                "prediction": "Normal",
+                "isolation_score": -0.035,
+                "threat_score": 55.5,
+                "risk_level": "Medium",
+                "confidence": 19.4,
+                "reasons": [
+                    "NFC: High (6.86\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 896,
+                "prediction": "Normal",
+                "isolation_score": -0.0471,
+                "threat_score": 59.2,
+                "risk_level": "Medium",
+                "confidence": 26.1,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 933,
+                "prediction": "Normal",
+                "isolation_score": -0.0269,
+                "threat_score": 53.0,
+                "risk_level": "Medium",
+                "confidence": 14.9,
+                "reasons": [
+                    "USE\nCOMPONENT: High (14.94\u03c3)",
+                    "OPPO\nCOMPONENT\nSAFE: High (14.94\u03c3)",
+                    "REQUEST\nIGNORE\nBATTERY\nOPTIMIZATIONS: High (4.34\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 941,
+                "prediction": "Normal",
+                "isolation_score": -0.1804,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 100.0,
+                "reasons": [
+                    "SSENSORS\nHRM\nRAW\nPPG: High (25.92\u03c3)",
+                    "BODY\nSENSORS: High (25.92\u03c3)",
+                    "WRITE\nHISTORY\nBOOKMARKS: High (11.56\u03c3)",
+                    "READ\nHISTORY\nBOOKMARKS: High (8.59\u03c3)",
+                    "WRITE\nUSE APP\nFEATURE\nSURVEY: High (7.76\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 1.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 1.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 953,
+                "prediction": "Normal",
+                "isolation_score": -0.0003,
+                "threat_score": 44.8,
+                "risk_level": "Medium",
+                "confidence": 0.2,
+                "reasons": [
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)",
+                    "UPDATE\nCOUNT: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 0.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 969,
+                "prediction": "Normal",
+                "isolation_score": -0.029,
+                "threat_score": 53.6,
+                "risk_level": "Medium",
+                "confidence": 16.1,
+                "reasons": [
+                    "ACCESS\nCOARSE\nUPDATES: High (25.92\u03c3)",
+                    "CALL\nPHONE: High (18.32\u03c3)",
+                    "READ\nHISTORY\nBOOKMARKS: High (8.59\u03c3)",
+                    "EXPAND\nSTATUS\nBAR: High (7.76\u03c3)",
+                    "MANAGE\nACCOUNTS: High (7.13\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 1.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 971,
+                "prediction": "Malicious",
+                "isolation_score": -0.0572,
+                "threat_score": 62.3,
+                "risk_level": "High",
+                "confidence": 31.7,
+                "reasons": [
+                    "BROADCAST\nPACKAGE\nCHANGED : High (25.92\u03c3)",
+                    "BROADCAST\nPACKAGE\nREPLACED.1: High (25.92\u03c3)",
+                    "BROADCAST\nPACKAGE\nINSTALL.1: High (25.92\u03c3)",
+                    "BROADCAST\nPACKAGE\nADDED.1: High (25.92\u03c3)",
+                    "RECORD\nAUDIO: High (10.54\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 987,
+                "prediction": "Malicious",
+                "isolation_score": -0.0243,
+                "threat_score": 52.2,
+                "risk_level": "Medium",
+                "confidence": 13.5,
+                "reasons": [
+                    "JPUSH\nMESSAGE: High (9.12\u03c3)",
+                    "RECEIVE\nUSER\nPRESENT: High (7.42\u03c3)",
+                    "NFC: High (6.86\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)",
+                    "MOUNT\nUNMOUNT\nFILESYSTEMS: High (4.63\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1010,
+                "prediction": "Normal",
+                "isolation_score": -0.0024,
+                "threat_score": 45.5,
+                "risk_level": "Medium",
+                "confidence": 1.3,
+                "reasons": [
+                    "BROADCAST\nPACKAGE\nADDED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nCHANGED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nINSTALL: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nREPLACED: High (12.93\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1021,
+                "prediction": "Normal",
+                "isolation_score": -0.0309,
+                "threat_score": 54.2,
+                "risk_level": "Medium",
+                "confidence": 17.1,
+                "reasons": [
+                    "UPDATE\nAPP\nOPS\nSTATS: High (14.94\u03c3)",
+                    "UPDATE\nSHORTCUT: High (4.03\u03c3)",
+                    "BADGE\nCOUNT\nREAD: High (4.03\u03c3)",
+                    "BADGE\nCONT\nWRITE: High (4.03\u03c3)",
+                    "READ\nAPP\nBADGE: High (3.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1083,
+                "prediction": "Normal",
+                "isolation_score": -0.0274,
+                "threat_score": 53.1,
+                "risk_level": "Medium",
+                "confidence": 15.2,
+                "reasons": [
+                    "JPUSH\nMESSAGE: High (9.12\u03c3)",
+                    "RECEIVE\nUSER\nPRESENT: High (7.42\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)",
+                    "MOUNT\nUNMOUNT\nFILESYSTEMS: High (4.63\u03c3)",
+                    "REQUEST\nINSTALL\nPACKAGES: High (3.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1102,
+                "prediction": "Malicious",
+                "isolation_score": -0.0456,
+                "threat_score": 58.7,
+                "risk_level": "Medium",
+                "confidence": 25.3,
+                "reasons": [
+                    "GOOGLE\nPHOTOS: High (25.92\u03c3)",
+                    "RECORD\nAUDIO: High (10.54\u03c3)",
+                    "JPUSH\nMESSAGE: High (9.12\u03c3)",
+                    "RECEIVE\nUSER\nPRESENT: High (7.42\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1120,
+                "prediction": "Normal",
+                "isolation_score": -0.0433,
+                "threat_score": 58.0,
+                "risk_level": "Medium",
+                "confidence": 24.0,
+                "reasons": [
+                    "WRITE\nHISTORY\nBOOKMARKS: High (11.56\u03c3)",
+                    "SYSTEM\nOVERLAY\nWINDOW: High (10.54\u03c3)",
+                    "READ\nHISTORY\nBOOKMARKS: High (8.59\u03c3)",
+                    "FLASHLIGHT: High (8.14\u03c3)",
+                    "WRITE\nUSE APP\nFEATURE\nSURVEY: High (7.76\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 0.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 0.0,
+                "ACCESS\nCOARSE\nLOCATION": 0.0,
+                "READ\nHISTORY\nBOOKMARKS": 1.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 1.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1135,
+                "prediction": "Normal",
+                "isolation_score": -0.0057,
+                "threat_score": 46.5,
+                "risk_level": "Medium",
+                "confidence": 3.2,
+                "reasons": [
+                    "BROADCAST\nPACKAGE\nADDED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nCHANGED: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nINSTALL: High (12.93\u03c3)",
+                    "BROADCAST\nPACKAGE\nREPLACED: High (12.93\u03c3)",
+                    "ACCESS\nLOCATION\nEXTRA\nCOMMANDS: High (6.62\u03c3)"
+                ],
+                "recommendation": [
+                    "Flag for manual review",
+                    "Correlate with other anomaly events",
+                    "Monitor source IP for repeated behaviour"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 0.0,
+                "CHANGE\nWIFI\nSTATE": 1.0,
+                "GET\nTASKS": 1.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 0.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            },
+            {
+                "record_id": 1162,
+                "prediction": "Malicious",
+                "isolation_score": -0.0702,
+                "threat_score": 66.2,
+                "risk_level": "High",
+                "confidence": 38.9,
+                "reasons": [
+                    "PLUGIN: High (25.92\u03c3)",
+                    "READ\nHISTORY\nBOOKMARKS: High (8.59\u03c3)",
+                    "BLUETOOTH\nADMIN: High (6.41\u03c3)",
+                    "ACTIVITY\nRECOGNITION: High (4.63\u03c3)",
+                    "BLUETOOTH: High (4.21\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "READ\nPHONE\nSTATE": 1.0,
+                "WRITE\nEXTERNAL\nSTRORAGE": 1.0,
+                "SYSTEM\nALERT\nWINDOW": 1.0,
+                "CHANGE\nWIFI\nSTATE": 0.0,
+                "GET\nTASKS": 0.0,
+                "ACCESS\nFINE\nLOCATION": 1.0,
+                "ACCESS\nCOARSE\nLOCATION": 1.0,
+                "READ\nHISTORY\nBOOKMARKS": 1.0,
+                "WRITE\nHISTORY\nBOOKMARKS": 0.0,
+                "READ\nCALENDAR": 0.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

@@ -1,0 +1,930 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.0626227855682373,
+            "Prediction_Time": 0.01986098289489746,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.437673568725586,
+            "Prediction_Time": 0.011936187744140625,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.8918604850769043,
+            "Prediction_Time": 0.1922159194946289,
+            "Reason": "Excellent separation. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.817111015319824,
+            "Prediction_Time": 0.1870107650756836,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 16.475216150283813,
+            "Prediction_Time": 0.018955469131469727,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.906562089920044,
+            "Prediction_Time": 0.09377408027648926,
+            "Reason": "Excellent separation. Heavier computation. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 27.927194118499756,
+            "Prediction_Time": 0.10838532447814941,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.378798007965088,
+            "Prediction_Time": 0.2629873752593994,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 8.198072910308838,
+            "Prediction_Time": 0.17069387435913086,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.9,
+            "Precision": 0.9183251231527093,
+            "Recall": 0.9,
+            "Weighted_F1": 0.8920803443328551,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.314474105834961,
+            "Prediction_Time": 0.10750317573547363,
+            "Reason": "Good discrimination. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.8,
+            "Precision": 0.8403138148667602,
+            "Recall": 0.8,
+            "Weighted_F1": 0.7469999225666573,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7176535129547119,
+            "Prediction_Time": 0.08081316947937012,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.74,
+            "Precision": 0.6290122100122101,
+            "Recall": 0.74,
+            "Weighted_F1": 0.6727472937663308,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3535892963409424,
+            "Prediction_Time": 0.14249825477600098,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.4,
+            "Precision": 0.23219298245614034,
+            "Recall": 0.4,
+            "Weighted_F1": 0.272666965486329,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.0792808532714844,
+            "Prediction_Time": 0.10129261016845703,
+            "Reason": "Scope for improvement. Heavier computation. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Decision Tree",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "Attack Type",
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "data exfiltration/dga activity",
+            "display": "data exfiltration/dga activity"
+        },
+        {
+            "encoded": 1,
+            "raw": "ddos attack",
+            "display": "ddos attack"
+        },
+        {
+            "encoded": 2,
+            "raw": "dns poisoning",
+            "display": "dns poisoning"
+        },
+        {
+            "encoded": 3,
+            "raw": "normal",
+            "display": "normal"
+        },
+        {
+            "encoded": 4,
+            "raw": "nxdomain attack",
+            "display": "nxdomain attack"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Response Time (ms)",
+            "TTL",
+            "Source Port",
+            "Query Length"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 500,
+            "anomalies": 25,
+            "normal": 475,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "Data Exfiltration/DGA Activity",
+        "risk_breakdown": {
+            "Critical": 15,
+            "High": 10,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.04139231180920189,
+            "isolation_score_max": 0.13204863039046383,
+            "isolation_score_mean": 0.06830915597516479,
+            "threat_score_mean": 84.31360000000001,
+            "confidence_mean": 10.742800000000003
+        },
+        "top_features": [
+            {
+                "feature": "Query Length",
+                "contribution_pct": 32.3
+            },
+            {
+                "feature": "Source Port",
+                "contribution_pct": 23.7
+            },
+            {
+                "feature": "TTL",
+                "contribution_pct": 22.6
+            },
+            {
+                "feature": "Response Time (ms)",
+                "contribution_pct": 21.4
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "DDoS Attack",
+                "anomalies": 0,
+                "total": 107,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "DNS Poisoning",
+                "anomalies": 6,
+                "total": 80,
+                "pct": 7.5
+            },
+            {
+                "attack_class": "Data Exfiltration/DGA Activity",
+                "anomalies": 14,
+                "total": 107,
+                "pct": 13.08
+            },
+            {
+                "attack_class": "NXDOMAIN Attack",
+                "anomalies": 2,
+                "total": 108,
+                "pct": 1.85
+            },
+            {
+                "attack_class": "Normal",
+                "anomalies": 3,
+                "total": 98,
+                "pct": 3.06
+            }
+        ],
+        "records": [
+            {
+                "record_id": 10,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0303,
+                "threat_score": 93.6,
+                "risk_level": "Critical",
+                "confidence": 22.9,
+                "reasons": [
+                    "Query Length: High (2.17\u03c3)",
+                    "Response Time (ms): High (1.58\u03c3)",
+                    "Source Port: Low (0.27\u03c3)",
+                    "TTL: Low (0.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 466.0,
+                "TTL": 31113.0,
+                "Source Port": 20532.0,
+                "Query Length": 250.0
+            },
+            {
+                "record_id": 36,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0078,
+                "threat_score": 80.6,
+                "risk_level": "Critical",
+                "confidence": 5.9,
+                "reasons": [
+                    "Source Port: High (1.66\u03c3)",
+                    "TTL: High (1.65\u03c3)",
+                    "Response Time (ms): Low (1.0\u03c3)",
+                    "Query Length: High (0.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 43.0,
+                "TTL": 86074.0,
+                "Source Port": 61858.0,
+                "Query Length": 138.0
+            },
+            {
+                "record_id": 70,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0061,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 4.6,
+                "reasons": [
+                    "Query Length: High (1.79\u03c3)",
+                    "Source Port: High (1.76\u03c3)",
+                    "TTL: High (0.86\u03c3)",
+                    "Response Time (ms): Low (0.82\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 73.0,
+                "TTL": 61216.0,
+                "Source Port": 63919.0,
+                "Query Length": 228.0
+            },
+            {
+                "record_id": 121,
+                "prediction": "NXDOMAIN Attack",
+                "isolation_score": -0.0146,
+                "threat_score": 84.6,
+                "risk_level": "Critical",
+                "confidence": 11.1,
+                "reasons": [
+                    "Response Time (ms): High (1.74\u03c3)",
+                    "Query Length: Low (1.65\u03c3)",
+                    "TTL: Low (1.09\u03c3)",
+                    "Source Port: Low (0.94\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 492.0,
+                "TTL": 3.0,
+                "Source Port": 6106.0,
+                "Query Length": 27.0
+            },
+            {
+                "record_id": 147,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0029,
+                "threat_score": 77.8,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "Query Length: Low (1.72\u03c3)",
+                    "TTL: High (1.66\u03c3)",
+                    "Response Time (ms): High (1.45\u03c3)",
+                    "Source Port: Low (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 445.0,
+                "TTL": 86400.0,
+                "Source Port": 25212.0,
+                "Query Length": 23.0
+            },
+            {
+                "record_id": 171,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0267,
+                "threat_score": 91.5,
+                "risk_level": "Critical",
+                "confidence": 20.2,
+                "reasons": [
+                    "Query Length: High (1.88\u03c3)",
+                    "Response Time (ms): High (1.69\u03c3)",
+                    "TTL: High (1.46\u03c3)",
+                    "Source Port: High (1.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 484.0,
+                "TTL": 80036.0,
+                "Source Port": 53273.0,
+                "Query Length": 233.0
+            },
+            {
+                "record_id": 175,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0173,
+                "threat_score": 86.1,
+                "risk_level": "Critical",
+                "confidence": 13.1,
+                "reasons": [
+                    "TTL: High (1.66\u03c3)",
+                    "Response Time (ms): High (1.64\u03c3)",
+                    "Query Length: Low (1.31\u03c3)",
+                    "Source Port: Low (1.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 476.0,
+                "TTL": 86400.0,
+                "Source Port": 2712.0,
+                "Query Length": 47.0
+            },
+            {
+                "record_id": 182,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0308,
+                "threat_score": 93.9,
+                "risk_level": "Critical",
+                "confidence": 23.3,
+                "reasons": [
+                    "Source Port: High (1.83\u03c3)",
+                    "Query Length: High (1.82\u03c3)",
+                    "Response Time (ms): High (1.37\u03c3)",
+                    "TTL: High (0.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 431.0,
+                "TTL": 57100.0,
+                "Source Port": 65432.0,
+                "Query Length": 230.0
+            },
+            {
+                "record_id": 219,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0131,
+                "threat_score": 83.7,
+                "risk_level": "Critical",
+                "confidence": 9.9,
+                "reasons": [
+                    "Query Length: High (1.98\u03c3)",
+                    "Response Time (ms): High (1.66\u03c3)",
+                    "TTL: High (1.06\u03c3)",
+                    "Source Port: High (0.21\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 480.0,
+                "TTL": 67371.0,
+                "Source Port": 30730.0,
+                "Query Length": 239.0
+            },
+            {
+                "record_id": 224,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0275,
+                "threat_score": 92.0,
+                "risk_level": "Critical",
+                "confidence": 20.8,
+                "reasons": [
+                    "Source Port: High (1.79\u03c3)",
+                    "TTL: High (1.66\u03c3)",
+                    "Query Length: Low (1.32\u03c3)",
+                    "Response Time (ms): Low (0.91\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 59.0,
+                "TTL": 86400.0,
+                "Source Port": 64673.0,
+                "Query Length": 46.0
+            },
+            {
+                "record_id": 240,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0058,
+                "threat_score": 79.5,
+                "risk_level": "High",
+                "confidence": 4.4,
+                "reasons": [
+                    "Response Time (ms): High (1.77\u03c3)",
+                    "Query Length: High (1.45\u03c3)",
+                    "TTL: High (0.67\u03c3)",
+                    "Source Port: Low (0.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 498.0,
+                "TTL": 55173.0,
+                "Source Port": 14215.0,
+                "Query Length": 208.0
+            },
+            {
+                "record_id": 241,
+                "prediction": "Normal",
+                "isolation_score": -0.0033,
+                "threat_score": 78.0,
+                "risk_level": "High",
+                "confidence": 2.5,
+                "reasons": [
+                    "Query Length: Low (1.77\u03c3)",
+                    "Source Port: High (1.3\u03c3)",
+                    "TTL: High (0.69\u03c3)",
+                    "Response Time (ms): Low (0.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 185.0,
+                "TTL": 56003.0,
+                "Source Port": 54075.0,
+                "Query Length": 20.0
+            },
+            {
+                "record_id": 273,
+                "prediction": "NXDOMAIN Attack",
+                "isolation_score": -0.0014,
+                "threat_score": 77.0,
+                "risk_level": "High",
+                "confidence": 1.1,
+                "reasons": [
+                    "Response Time (ms): High (1.73\u03c3)",
+                    "Source Port: High (1.65\u03c3)",
+                    "Query Length: Low (1.31\u03c3)",
+                    "TTL: Low (1.09\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 490.0,
+                "TTL": 19.0,
+                "Source Port": 61517.0,
+                "Query Length": 47.0
+            },
+            {
+                "record_id": 283,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0151,
+                "threat_score": 84.8,
+                "risk_level": "Critical",
+                "confidence": 11.4,
+                "reasons": [
+                    "Source Port: High (1.73\u03c3)",
+                    "TTL: High (1.66\u03c3)",
+                    "Query Length: Low (1.19\u03c3)",
+                    "Response Time (ms): High (0.63\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 310.0,
+                "TTL": 86400.0,
+                "Source Port": 63395.0,
+                "Query Length": 54.0
+            },
+            {
+                "record_id": 296,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0221,
+                "threat_score": 88.9,
+                "risk_level": "Critical",
+                "confidence": 16.8,
+                "reasons": [
+                    "Response Time (ms): High (1.76\u03c3)",
+                    "TTL: High (1.66\u03c3)",
+                    "Source Port: High (1.64\u03c3)",
+                    "Query Length: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 496.0,
+                "TTL": 86400.0,
+                "Source Port": 61353.0,
+                "Query Length": 172.0
+            },
+            {
+                "record_id": 315,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0414,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 31.4,
+                "reasons": [
+                    "Query Length: High (2.15\u03c3)",
+                    "Response Time (ms): High (1.63\u03c3)",
+                    "Source Port: High (1.15\u03c3)",
+                    "TTL: Low (0.87\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 474.0,
+                "TTL": 6861.0,
+                "Source Port": 50859.0,
+                "Query Length": 249.0
+            },
+            {
+                "record_id": 323,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0218,
+                "threat_score": 88.7,
+                "risk_level": "Critical",
+                "confidence": 16.5,
+                "reasons": [
+                    "Query Length: High (2.15\u03c3)",
+                    "TTL: High (1.51\u03c3)",
+                    "Source Port: High (0.92\u03c3)",
+                    "Response Time (ms): Low (0.54\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 119.0,
+                "TTL": 81682.0,
+                "Source Port": 46012.0,
+                "Query Length": 249.0
+            },
+            {
+                "record_id": 354,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0076,
+                "threat_score": 80.5,
+                "risk_level": "Critical",
+                "confidence": 5.7,
+                "reasons": [
+                    "Query Length: High (2.06\u03c3)",
+                    "TTL: High (1.39\u03c3)",
+                    "Source Port: Low (1.09\u03c3)",
+                    "Response Time (ms): Low (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 72.0,
+                "TTL": 77947.0,
+                "Source Port": 2850.0,
+                "Query Length": 244.0
+            },
+            {
+                "record_id": 373,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.002,
+                "threat_score": 77.3,
+                "risk_level": "High",
+                "confidence": 1.5,
+                "reasons": [
+                    "Query Length: High (1.89\u03c3)",
+                    "Source Port: Low (0.69\u03c3)",
+                    "Response Time (ms): Low (0.67\u03c3)",
+                    "TTL: Low (0.67\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 98.0,
+                "TTL": 13203.0,
+                "Source Port": 11515.0,
+                "Query Length": 234.0
+            },
+            {
+                "record_id": 400,
+                "prediction": "DNS Poisoning",
+                "isolation_score": -0.0053,
+                "threat_score": 79.2,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "Query Length: Low (1.72\u03c3)",
+                    "TTL: High (1.66\u03c3)",
+                    "Source Port: Low (0.73\u03c3)",
+                    "Response Time (ms): Low (0.6\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 109.0,
+                "TTL": 86400.0,
+                "Source Port": 10721.0,
+                "Query Length": 23.0
+            },
+            {
+                "record_id": 403,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0191,
+                "threat_score": 87.1,
+                "risk_level": "Critical",
+                "confidence": 14.4,
+                "reasons": [
+                    "Source Port: High (1.82\u03c3)",
+                    "Query Length: High (1.77\u03c3)",
+                    "TTL: Low (0.37\u03c3)",
+                    "Response Time (ms): High (0.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 213.0,
+                "TTL": 22664.0,
+                "Source Port": 65198.0,
+                "Query Length": 227.0
+            },
+            {
+                "record_id": 415,
+                "prediction": "Normal",
+                "isolation_score": -0.0011,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 0.8,
+                "reasons": [
+                    "Source Port: High (1.58\u03c3)",
+                    "TTL: High (1.27\u03c3)",
+                    "Query Length: Low (1.15\u03c3)",
+                    "Response Time (ms): High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 376.0,
+                "TTL": 73972.0,
+                "Source Port": 60051.0,
+                "Query Length": 56.0
+            },
+            {
+                "record_id": 460,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0304,
+                "threat_score": 93.7,
+                "risk_level": "Critical",
+                "confidence": 23.1,
+                "reasons": [
+                    "Query Length: High (2.0\u03c3)",
+                    "Source Port: High (1.61\u03c3)",
+                    "TTL: High (1.54\u03c3)",
+                    "Response Time (ms): Low (0.92\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Response Time (ms)": 56.0,
+                "TTL": 82692.0,
+                "Source Port": 60681.0,
+                "Query Length": 240.0
+            },
+            {
+                "record_id": 469,
+                "prediction": "Normal",
+                "isolation_score": -0.0001,
+                "threat_score": 76.2,
+                "risk_level": "High",
+                "confidence": 0.1,
+                "reasons": [
+                    "Source Port: High (1.81\u03c3)",
+                    "Query Length: Low (1.58\u03c3)",
+                    "TTL: High (0.1\u03c3)",
+                    "Response Time (ms): Low (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 199.0,
+                "TTL": 37338.0,
+                "Source Port": 65042.0,
+                "Query Length": 31.0
+            },
+            {
+                "record_id": 474,
+                "prediction": "Data Exfiltration/DGA Activity",
+                "isolation_score": -0.0012,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "Query Length: High (1.89\u03c3)",
+                    "TTL: High (1.47\u03c3)",
+                    "Response Time (ms): Low (0.91\u03c3)",
+                    "Source Port: Low (0.78\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Response Time (ms)": 58.0,
+                "TTL": 80461.0,
+                "Source Port": 9471.0,
+                "Query Length": 234.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "None (already balanced)",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

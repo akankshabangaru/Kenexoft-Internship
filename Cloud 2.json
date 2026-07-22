@@ -1,0 +1,1075 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.2777777777777778,
+            "Precision": 0.2905528308318689,
+            "Recall": 0.2777777777777778,
+            "Weighted_F1": 0.27694403537740697,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.147904396057129,
+            "Prediction_Time": 0.20409774780273438,
+            "Reason": "Scope for improvement. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.25,
+            "Precision": 0.2525643283682233,
+            "Recall": 0.25,
+            "Weighted_F1": 0.2500271529094872,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7364027500152588,
+            "Prediction_Time": 0.13150358200073242,
+            "Reason": "Scope for improvement. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.25,
+            "Precision": 0.2581031237281237,
+            "Recall": 0.25,
+            "Weighted_F1": 0.2493296057530866,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5014586448669434,
+            "Prediction_Time": 0.06970405578613281,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.2361111111111111,
+            "Precision": 0.2470701058201058,
+            "Recall": 0.2361111111111111,
+            "Weighted_F1": 0.23601250329191506,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.4925470352172852,
+            "Prediction_Time": 0.10081100463867188,
+            "Reason": "Scope for improvement. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.22916666666666666,
+            "Precision": 0.23300656154274574,
+            "Recall": 0.22916666666666666,
+            "Weighted_F1": 0.22802754435107372,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.7400965690612793,
+            "Prediction_Time": 0.006093025207519531,
+            "Reason": "Scope for improvement. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.22916666666666666,
+            "Precision": 0.2297977378085737,
+            "Recall": 0.22916666666666666,
+            "Weighted_F1": 0.22684175049883099,
+            "ROC_AUC": NaN,
+            "Training_Time": 7.284244775772095,
+            "Prediction_Time": 0.20427489280700684,
+            "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.22916666666666666,
+            "Precision": 0.2319209287208009,
+            "Recall": 0.22916666666666666,
+            "Weighted_F1": 0.22553410887265704,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.8793728351593018,
+            "Prediction_Time": 0.044025421142578125,
+            "Reason": "Scope for improvement. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.22916666666666666,
+            "Precision": 0.24394882735399973,
+            "Recall": 0.22916666666666666,
+            "Weighted_F1": 0.21762020199933596,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.15607738494873047,
+            "Prediction_Time": 0.007521390914916992,
+            "Reason": "Scope for improvement. Very fast training. Max-margin classifier with RBF kernel."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.2222222222222222,
+            "Precision": 0.22130513449957895,
+            "Recall": 0.2222222222222222,
+            "Weighted_F1": 0.2123180233913832,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.027939558029174805,
+            "Prediction_Time": 0.002007007598876953,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.2013888888888889,
+            "Precision": 0.20514595786615353,
+            "Recall": 0.2013888888888889,
+            "Weighted_F1": 0.19977564803398362,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.016161441802978516,
+            "Prediction_Time": 0.004252910614013672,
+            "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.20833333333333334,
+            "Precision": 0.19926784553977533,
+            "Recall": 0.20833333333333334,
+            "Weighted_F1": 0.19832536431875863,
+            "ROC_AUC": NaN,
+            "Training_Time": 15.066860675811768,
+            "Prediction_Time": 0.07487988471984863,
+            "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.2013888888888889,
+            "Precision": 0.1994710690544024,
+            "Recall": 0.2013888888888889,
+            "Weighted_F1": 0.1969257140825768,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.274778604507446,
+            "Prediction_Time": 0.014362335205078125,
+            "Reason": "Scope for improvement. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.18055555555555555,
+            "Precision": 0.17484207101142585,
+            "Recall": 0.18055555555555555,
+            "Weighted_F1": 0.17291332565834663,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5515110492706299,
+            "Prediction_Time": 0.050729990005493164,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Extra Trees",
+                "Random Forest",
+                "Gradient Boosting"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Extra Trees",
+                "Random Forest",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Extra Trees",
+    "best_ensemble_model": "Soft Voting",
+    "final_winner": "Soft Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "Landscape",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "10",
+            "display": "Class_10"
+        },
+        {
+            "encoded": 1,
+            "raw": "52",
+            "display": "Class_52"
+        },
+        {
+            "encoded": 2,
+            "raw": "53n",
+            "display": "53n"
+        },
+        {
+            "encoded": 3,
+            "raw": "53s",
+            "display": "53s"
+        },
+        {
+            "encoded": 4,
+            "raw": "54n",
+            "display": "54n"
+        },
+        {
+            "encoded": 5,
+            "raw": "54s",
+            "display": "54s"
+        },
+        {
+            "encoded": 6,
+            "raw": "57",
+            "display": "Class_57"
+        },
+        {
+            "encoded": 7,
+            "raw": "8",
+            "display": "Class_8"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Growth",
+            "Log_size"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 718,
+            "anomalies": 36,
+            "normal": 682,
+            "anomaly_rate_pct": 5.01
+        },
+        "top_attack": "52",
+        "risk_breakdown": {
+            "Critical": 15,
+            "High": 21,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.09823980684793543,
+            "isolation_score_max": 0.19164129921340328,
+            "isolation_score_mean": 0.1271605952639339,
+            "threat_score_mean": 79.34250000000002,
+            "confidence_mean": 20.018055555555556
+        },
+        "top_features": [
+            {
+                "feature": "Log_size",
+                "contribution_pct": 51.2
+            },
+            {
+                "feature": "Growth",
+                "contribution_pct": 48.8
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "10",
+                "anomalies": 7,
+                "total": 112,
+                "pct": 6.25
+            },
+            {
+                "attack_class": "52",
+                "anomalies": 10,
+                "total": 108,
+                "pct": 9.26
+            },
+            {
+                "attack_class": "53N",
+                "anomalies": 2,
+                "total": 64,
+                "pct": 3.12
+            },
+            {
+                "attack_class": "53S",
+                "anomalies": 3,
+                "total": 79,
+                "pct": 3.8
+            },
+            {
+                "attack_class": "54N",
+                "anomalies": 4,
+                "total": 81,
+                "pct": 4.94
+            },
+            {
+                "attack_class": "54S",
+                "anomalies": 6,
+                "total": 69,
+                "pct": 8.7
+            },
+            {
+                "attack_class": "57",
+                "anomalies": 1,
+                "total": 97,
+                "pct": 1.03
+            },
+            {
+                "attack_class": "8",
+                "anomalies": 3,
+                "total": 108,
+                "pct": 2.78
+            }
+        ],
+        "records": [
+            {
+                "record_id": 18,
+                "prediction": "10",
+                "isolation_score": -0.0967,
+                "threat_score": 99.5,
+                "risk_level": "Critical",
+                "confidence": 50.4,
+                "reasons": [
+                    "Growth: Low (2.94\u03c3)",
+                    "Log_size: Low (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 2.2407,
+                "Log_size": 2.911
+            },
+            {
+                "record_id": 51,
+                "prediction": "10",
+                "isolation_score": -0.0065,
+                "threat_score": 68.3,
+                "risk_level": "High",
+                "confidence": 3.4,
+                "reasons": [
+                    "Growth: Low (2.21\u03c3)",
+                    "Log_size: High (0.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 3.8555,
+                "Log_size": 6.5855
+            },
+            {
+                "record_id": 66,
+                "prediction": "10",
+                "isolation_score": -0.0239,
+                "threat_score": 74.3,
+                "risk_level": "High",
+                "confidence": 12.5,
+                "reasons": [
+                    "Log_size: High (1.7\u03c3)",
+                    "Growth: Low (1.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 5.9661,
+                "Log_size": 8.2327
+            },
+            {
+                "record_id": 82,
+                "prediction": "10",
+                "isolation_score": -0.069,
+                "threat_score": 89.9,
+                "risk_level": "Critical",
+                "confidence": 36.0,
+                "reasons": [
+                    "Growth: Low (2.91\u03c3)",
+                    "Log_size: High (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 2.3026,
+                "Log_size": 6.1092
+            },
+            {
+                "record_id": 91,
+                "prediction": "10",
+                "isolation_score": -0.0061,
+                "threat_score": 68.2,
+                "risk_level": "High",
+                "confidence": 3.2,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: High (0.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 8.8939,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 105,
+                "prediction": "10",
+                "isolation_score": -0.0096,
+                "threat_score": 69.4,
+                "risk_level": "High",
+                "confidence": 5.0,
+                "reasons": [
+                    "Growth: Low (2.37\u03c3)",
+                    "Log_size: Low (0.65\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 3.519,
+                "Log_size": 5.0106
+            },
+            {
+                "record_id": 108,
+                "prediction": "10",
+                "isolation_score": -0.0661,
+                "threat_score": 88.9,
+                "risk_level": "Critical",
+                "confidence": 34.5,
+                "reasons": [
+                    "Growth: Low (2.42\u03c3)",
+                    "Log_size: Low (2.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 3.4012,
+                "Log_size": 2.8258
+            },
+            {
+                "record_id": 139,
+                "prediction": "52",
+                "isolation_score": -0.0447,
+                "threat_score": 81.5,
+                "risk_level": "Critical",
+                "confidence": 23.3,
+                "reasons": [
+                    "Log_size: High (2.3\u03c3)",
+                    "Growth: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 12.4203,
+                "Log_size": 9.0475
+            },
+            {
+                "record_id": 152,
+                "prediction": "52",
+                "isolation_score": -0.062,
+                "threat_score": 87.5,
+                "risk_level": "Critical",
+                "confidence": 32.3,
+                "reasons": [
+                    "Log_size: High (2.6\u03c3)",
+                    "Growth: High (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 11.1637,
+                "Log_size": 9.469
+            },
+            {
+                "record_id": 155,
+                "prediction": "52",
+                "isolation_score": -0.0161,
+                "threat_score": 71.7,
+                "risk_level": "High",
+                "confidence": 8.4,
+                "reasons": [
+                    "Growth: Low (2.14\u03c3)",
+                    "Log_size: Low (1.91\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 4.0298,
+                "Log_size": 3.2958
+            },
+            {
+                "record_id": 158,
+                "prediction": "52",
+                "isolation_score": -0.0343,
+                "threat_score": 77.9,
+                "risk_level": "High",
+                "confidence": 17.9,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: High (0.93\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 10.8412,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 188,
+                "prediction": "52",
+                "isolation_score": -0.0439,
+                "threat_score": 81.3,
+                "risk_level": "Critical",
+                "confidence": 22.9,
+                "reasons": [
+                    "Growth: Low (2.69\u03c3)",
+                    "Log_size: Low (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 2.8034,
+                "Log_size": 5.8377
+            },
+            {
+                "record_id": 191,
+                "prediction": "52",
+                "isolation_score": -0.0568,
+                "threat_score": 85.7,
+                "risk_level": "Critical",
+                "confidence": 29.6,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: High (1.2\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 11.4447,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 205,
+                "prediction": "52",
+                "isolation_score": -0.0275,
+                "threat_score": 75.6,
+                "risk_level": "High",
+                "confidence": 14.3,
+                "reasons": [
+                    "Growth: High (1.69\u03c3)",
+                    "Log_size: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 12.5277,
+                "Log_size": 4.0943
+            },
+            {
+                "record_id": 208,
+                "prediction": "52",
+                "isolation_score": -0.0655,
+                "threat_score": 88.7,
+                "risk_level": "Critical",
+                "confidence": 34.2,
+                "reasons": [
+                    "Log_size: High (2.6\u03c3)",
+                    "Growth: High (1.47\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 12.0237,
+                "Log_size": 9.469
+            },
+            {
+                "record_id": 213,
+                "prediction": "52",
+                "isolation_score": -0.0128,
+                "threat_score": 70.5,
+                "risk_level": "High",
+                "confidence": 6.7,
+                "reasons": [
+                    "Log_size: Low (2.2\u03c3)",
+                    "Growth: Low (1.96\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 4.4308,
+                "Log_size": 2.8904
+            },
+            {
+                "record_id": 218,
+                "prediction": "52",
+                "isolation_score": -0.0677,
+                "threat_score": 89.5,
+                "risk_level": "Critical",
+                "confidence": 35.3,
+                "reasons": [
+                    "Growth: High (2.11\u03c3)",
+                    "Log_size: High (1.87\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 13.4443,
+                "Log_size": 8.4623
+            },
+            {
+                "record_id": 247,
+                "prediction": "53N",
+                "isolation_score": -0.0061,
+                "threat_score": 68.2,
+                "risk_level": "High",
+                "confidence": 3.2,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (0.55\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 7.5554,
+                "Log_size": 2.4849
+            },
+            {
+                "record_id": 269,
+                "prediction": "53N",
+                "isolation_score": -0.0109,
+                "threat_score": 69.9,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (1.57\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 5.2883,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 299,
+                "prediction": "53S",
+                "isolation_score": -0.0179,
+                "threat_score": 72.3,
+                "risk_level": "High",
+                "confidence": 9.3,
+                "reasons": [
+                    "Growth: High (2.21\u03c3)",
+                    "Log_size: High (1.2\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 13.6714,
+                "Log_size": 7.5517
+            },
+            {
+                "record_id": 325,
+                "prediction": "53S",
+                "isolation_score": -0.0362,
+                "threat_score": 78.6,
+                "risk_level": "High",
+                "confidence": 18.9,
+                "reasons": [
+                    "Growth: Low (2.6\u03c3)",
+                    "Log_size: Low (1.09\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 3.0082,
+                "Log_size": 4.4128
+            },
+            {
+                "record_id": 350,
+                "prediction": "53S",
+                "isolation_score": -0.0268,
+                "threat_score": 75.4,
+                "risk_level": "High",
+                "confidence": 14.0,
+                "reasons": [
+                    "Log_size: Low (2.0\u03c3)",
+                    "Growth: High (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 11.1744,
+                "Log_size": 3.1623
+            },
+            {
+                "record_id": 368,
+                "prediction": "54N",
+                "isolation_score": -0.0194,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 10.1,
+                "reasons": [
+                    "Growth: Low (2.36\u03c3)",
+                    "Log_size: Low (1.49\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 3.5264,
+                "Log_size": 3.8712
+            },
+            {
+                "record_id": 395,
+                "prediction": "54N",
+                "isolation_score": -0.0452,
+                "threat_score": 81.7,
+                "risk_level": "Critical",
+                "confidence": 23.6,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (2.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 4.1431,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 398,
+                "prediction": "54N",
+                "isolation_score": -0.0259,
+                "threat_score": 75.0,
+                "risk_level": "High",
+                "confidence": 13.5,
+                "reasons": [
+                    "Log_size: High (2.17\u03c3)",
+                    "Growth: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 11.8742,
+                "Log_size": 8.8749
+            },
+            {
+                "record_id": 428,
+                "prediction": "54N",
+                "isolation_score": -0.0194,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 10.1,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: High (0.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 9.8442,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 447,
+                "prediction": "54S",
+                "isolation_score": -0.0653,
+                "threat_score": 88.7,
+                "risk_level": "Critical",
+                "confidence": 34.1,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (2.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 3.8067,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 462,
+                "prediction": "54S",
+                "isolation_score": -0.0094,
+                "threat_score": 69.3,
+                "risk_level": "High",
+                "confidence": 4.9,
+                "reasons": [
+                    "Log_size: High (1.66\u03c3)",
+                    "Growth: Low (1.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 6.2344,
+                "Log_size": 8.1803
+            },
+            {
+                "record_id": 467,
+                "prediction": "54S",
+                "isolation_score": -0.0007,
+                "threat_score": 66.4,
+                "risk_level": "High",
+                "confidence": 0.4,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (0.28\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 8.1594,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 475,
+                "prediction": "54S",
+                "isolation_score": -0.0359,
+                "threat_score": 78.5,
+                "risk_level": "High",
+                "confidence": 18.8,
+                "reasons": [
+                    "Growth: Low (2.58\u03c3)",
+                    "Log_size: Low (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 3.0445,
+                "Log_size": 4.4998
+            },
+            {
+                "record_id": 480,
+                "prediction": "54S",
+                "isolation_score": -0.0982,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 51.3,
+                "reasons": [
+                    "Growth: Low (2.94\u03c3)",
+                    "Log_size: High (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 2.2407,
+                "Log_size": 7.5018
+            },
+            {
+                "record_id": 505,
+                "prediction": "54S",
+                "isolation_score": -0.0653,
+                "threat_score": 88.7,
+                "risk_level": "Critical",
+                "confidence": 34.1,
+                "reasons": [
+                    "Log_size: Low (2.5\u03c3)",
+                    "Growth: Low (2.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 3.8067,
+                "Log_size": 2.4811
+            },
+            {
+                "record_id": 525,
+                "prediction": "57",
+                "isolation_score": -0.0409,
+                "threat_score": 80.2,
+                "risk_level": "Critical",
+                "confidence": 21.3,
+                "reasons": [
+                    "Growth: Low (2.64\u03c3)",
+                    "Log_size: Low (0.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 2.911,
+                "Log_size": 5.5984
+            },
+            {
+                "record_id": 633,
+                "prediction": "8",
+                "isolation_score": -0.0213,
+                "threat_score": 73.5,
+                "risk_level": "High",
+                "confidence": 11.1,
+                "reasons": [
+                    "Log_size: High (2.19\u03c3)",
+                    "Growth: High (0.07\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 8.9227,
+                "Log_size": 8.8989
+            },
+            {
+                "record_id": 636,
+                "prediction": "8",
+                "isolation_score": -0.0326,
+                "threat_score": 77.3,
+                "risk_level": "High",
+                "confidence": 17.0,
+                "reasons": [
+                    "Log_size: High (2.28\u03c3)",
+                    "Growth: High (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Growth": 11.775,
+                "Log_size": 9.0329
+            },
+            {
+                "record_id": 649,
+                "prediction": "8",
+                "isolation_score": -0.0944,
+                "threat_score": 98.7,
+                "risk_level": "Critical",
+                "confidence": 49.2,
+                "reasons": [
+                    "Log_size: High (2.1\u03c3)",
+                    "Growth: Low (2.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Growth": 4.2103,
+                "Log_size": 8.7796
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

@@ -1,0 +1,1947 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 2.481886625289917,
+            "Prediction_Time": 0.18173503875732422,
+            "Reason": "Excellent separation. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.4305956363677979,
+            "Prediction_Time": 0.0034911632537841797,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.2029900550842285,
+            "Prediction_Time": 0.02033710479736328,
+            "Reason": "Excellent separation. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.6468029022216797,
+            "Prediction_Time": 0.06925773620605469,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.6049139499664307,
+            "Prediction_Time": 0.014215469360351562,
+            "Reason": "Excellent separation. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.2954185009002686,
+            "Prediction_Time": 0.09936022758483887,
+            "Reason": "Excellent separation. Heavier computation. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 1.0676870346069336,
+            "Prediction_Time": 0.13646388053894043,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.013309001922607,
+            "Prediction_Time": 0.11099433898925781,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 0.9999999999999999,
+            "Training_Time": 1.3005931377410889,
+            "Prediction_Time": 0.12955546379089355,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 7.482495307922363,
+            "Prediction_Time": 0.07736945152282715,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.9962962962962963,
+            "Precision": 0.9963264077085215,
+            "Recall": 0.9962962962962963,
+            "Weighted_F1": 0.9962975774113789,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.04869389533996582,
+            "Prediction_Time": 0.004153013229370117,
+            "Reason": "Excellent separation. Very fast training. Max-margin classifier with RBF kernel."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.9962962962962963,
+            "Precision": 0.9963211533681332,
+            "Recall": 0.9962962962962963,
+            "Weighted_F1": 0.996294910698203,
+            "ROC_AUC": 0.9959016393442623,
+            "Training_Time": 0.019052505493164062,
+            "Prediction_Time": 0.004264354705810547,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.9851851851851852,
+            "Precision": 0.9856554967666078,
+            "Recall": 0.9851851851851852,
+            "Weighted_F1": 0.98520318816386,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.053353309631347656,
+            "Prediction_Time": 0.0026831626892089844,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "XGBoost",
+                "Random Forest"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Random Forest",
+                "XGBoost",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Random Forest",
+    "best_ensemble_model": "AdaBoost",
+    "final_winner": "AdaBoost",
+    "winner_type": "Ensemble Model",
+    "label_map": {
+        "0": "Normal",
+        "1": "Malicious"
+    },
+    "label_map_inv": {
+        "Normal": "0",
+        "Malicious": "1"
+    },
+    "target_column": "class",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "0.0",
+            "display": "Normal"
+        },
+        {
+            "encoded": 1,
+            "raw": "1.0",
+            "display": "Malicious"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "variance",
+            "skewness",
+            "curtosis",
+            "entropy"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 1348,
+            "anomalies": 68,
+            "normal": 1280,
+            "anomaly_rate_pct": 5.04
+        },
+        "top_attack": "Malicious",
+        "risk_breakdown": {
+            "Critical": 26,
+            "High": 42,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.06251931087175433,
+            "isolation_score_max": 0.1660441341932346,
+            "isolation_score_mean": 0.09396852379037754,
+            "threat_score_mean": 80.45970588235294,
+            "confidence_mean": 10.75529411764706
+        },
+        "top_features": [
+            {
+                "feature": "skewness",
+                "contribution_pct": 28.5
+            },
+            {
+                "feature": "entropy",
+                "contribution_pct": 27.8
+            },
+            {
+                "feature": "variance",
+                "contribution_pct": 22.0
+            },
+            {
+                "feature": "curtosis",
+                "contribution_pct": 21.7
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Malicious",
+                "anomalies": 50,
+                "total": 610,
+                "pct": 8.2
+            },
+            {
+                "attack_class": "Normal",
+                "anomalies": 18,
+                "total": 738,
+                "pct": 2.44
+            }
+        ],
+        "records": [
+            {
+                "record_id": 41,
+                "prediction": "Normal",
+                "isolation_score": -0.0014,
+                "threat_score": 73.3,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "curtosis: Low (1.25\u03c3)",
+                    "skewness: High (1.25\u03c3)",
+                    "variance: Low (0.23\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -0.2062,
+                "skewness": 9.2207,
+                "curtosis": -3.7044,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 45,
+                "prediction": "Normal",
+                "isolation_score": -0.0122,
+                "threat_score": 78.0,
+                "risk_level": "High",
+                "confidence": 7.3,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.3\u03c3)",
+                    "curtosis: Low (1.28\u03c3)",
+                    "variance: Low (0.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -0.7869,
+                "skewness": 9.5663,
+                "curtosis": -3.7867,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 59,
+                "prediction": "Normal",
+                "isolation_score": -0.0024,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.61\u03c3)",
+                    "variance: Low (0.43\u03c3)",
+                    "curtosis: Low (0.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -0.7829,
+                "skewness": 11.3603,
+                "curtosis": -0.3764,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 99,
+                "prediction": "Normal",
+                "isolation_score": -0.001,
+                "threat_score": 73.1,
+                "risk_level": "High",
+                "confidence": 0.6,
+                "reasons": [
+                    "entropy: Low (2.17\u03c3)",
+                    "skewness: High (1.62\u03c3)",
+                    "variance: Low (1.11\u03c3)",
+                    "curtosis: High (0.31\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.7419,
+                "skewness": 11.4038,
+                "curtosis": 2.5394,
+                "entropy": -5.5793
+            },
+            {
+                "record_id": 126,
+                "prediction": "Normal",
+                "isolation_score": -0.0463,
+                "threat_score": 92.9,
+                "risk_level": "Critical",
+                "confidence": 27.9,
+                "reasons": [
+                    "entropy: Low (2.35\u03c3)",
+                    "skewness: High (1.88\u03c3)",
+                    "variance: Low (0.97\u03c3)",
+                    "curtosis: High (0.51\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -2.343,
+                "skewness": 12.9516,
+                "curtosis": 3.3285,
+                "entropy": -5.9426
+            },
+            {
+                "record_id": 184,
+                "prediction": "Normal",
+                "isolation_score": -0.0034,
+                "threat_score": 74.1,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "entropy: Low (1.84\u03c3)",
+                    "skewness: High (1.71\u03c3)",
+                    "variance: Low (0.77\u03c3)",
+                    "curtosis: High (0.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -1.7559,
+                "skewness": 11.9459,
+                "curtosis": 3.0946,
+                "entropy": -4.8978
+            },
+            {
+                "record_id": 194,
+                "prediction": "Normal",
+                "isolation_score": -0.0159,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 9.6,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.78\u03c3)",
+                    "variance: Low (0.97\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.341,
+                "skewness": 12.3784,
+                "curtosis": 0.704,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 202,
+                "prediction": "Normal",
+                "isolation_score": -0.0122,
+                "threat_score": 78.0,
+                "risk_level": "High",
+                "confidence": 7.3,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.3\u03c3)",
+                    "curtosis: Low (1.28\u03c3)",
+                    "variance: Low (0.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -0.7869,
+                "skewness": 9.5663,
+                "curtosis": -3.7867,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 231,
+                "prediction": "Normal",
+                "isolation_score": -0.0146,
+                "threat_score": 79.0,
+                "risk_level": "High",
+                "confidence": 8.8,
+                "reasons": [
+                    "entropy: Low (2.1\u03c3)",
+                    "skewness: High (1.71\u03c3)",
+                    "variance: Low (0.97\u03c3)",
+                    "curtosis: High (0.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.3361,
+                "skewness": 11.9604,
+                "curtosis": 3.0835,
+                "entropy": -5.4435
+            },
+            {
+                "record_id": 291,
+                "prediction": "Normal",
+                "isolation_score": -0.0067,
+                "threat_score": 75.6,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.71\u03c3)",
+                    "variance: Low (0.93\u03c3)",
+                    "curtosis: Low (0.3\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.2153,
+                "skewness": 11.9625,
+                "curtosis": 0.0785,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 394,
+                "prediction": "Normal",
+                "isolation_score": -0.0124,
+                "threat_score": 78.1,
+                "risk_level": "High",
+                "confidence": 7.5,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.74\u03c3)",
+                    "variance: Low (0.95\u03c3)",
+                    "curtosis: Low (0.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.2623,
+                "skewness": 12.1177,
+                "curtosis": 0.2885,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 465,
+                "prediction": "Normal",
+                "isolation_score": -0.0132,
+                "threat_score": 78.4,
+                "risk_level": "High",
+                "confidence": 7.9,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.75\u03c3)",
+                    "variance: Low (1.1\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.6989,
+                "skewness": 12.1984,
+                "curtosis": 0.6766,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 516,
+                "prediction": "Normal",
+                "isolation_score": -0.0379,
+                "threat_score": 89.2,
+                "risk_level": "Critical",
+                "confidence": 22.8,
+                "reasons": [
+                    "entropy: Low (2.27\u03c3)",
+                    "skewness: High (1.82\u03c3)",
+                    "variance: Low (0.99\u03c3)",
+                    "curtosis: High (0.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -2.3983,
+                "skewness": 12.606,
+                "curtosis": 2.9464,
+                "entropy": -5.7888
+            },
+            {
+                "record_id": 529,
+                "prediction": "Normal",
+                "isolation_score": -0.0155,
+                "threat_score": 79.5,
+                "risk_level": "High",
+                "confidence": 9.4,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.81\u03c3)",
+                    "variance: Low (0.64\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -1.3885,
+                "skewness": 12.5026,
+                "curtosis": 0.6912,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 562,
+                "prediction": "Normal",
+                "isolation_score": -0.0266,
+                "threat_score": 84.3,
+                "risk_level": "Critical",
+                "confidence": 16.0,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.84\u03c3)",
+                    "variance: Low (1.02\u03c3)",
+                    "curtosis: Low (0.09\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -2.4604,
+                "skewness": 12.7302,
+                "curtosis": 0.9174,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 581,
+                "prediction": "Normal",
+                "isolation_score": -0.0044,
+                "threat_score": 74.6,
+                "risk_level": "High",
+                "confidence": 2.7,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.69\u03c3)",
+                    "variance: Low (0.84\u03c3)",
+                    "curtosis: Low (0.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -1.9667,
+                "skewness": 11.8052,
+                "curtosis": -0.4047,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 606,
+                "prediction": "Normal",
+                "isolation_score": -0.0037,
+                "threat_score": 74.3,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.7\u03c3)",
+                    "variance: Low (0.65\u03c3)",
+                    "curtosis: Low (0.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -1.4275,
+                "skewness": 11.8797,
+                "curtosis": 0.4161,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 740,
+                "prediction": "Normal",
+                "isolation_score": -0.022,
+                "threat_score": 82.2,
+                "risk_level": "Critical",
+                "confidence": 13.2,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "skewness: High (1.83\u03c3)",
+                    "variance: Low (1.01\u03c3)",
+                    "curtosis: Low (0.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -2.4473,
+                "skewness": 12.6247,
+                "curtosis": 0.7357,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 766,
+                "prediction": "Malicious",
+                "isolation_score": -0.0026,
+                "threat_score": 73.8,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "curtosis: High (2.21\u03c3)",
+                    "skewness: Low (1.72\u03c3)",
+                    "variance: Low (1.4\u03c3)",
+                    "entropy: High (1.04\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.5681,
+                "skewness": -8.213,
+                "curtosis": 10.083,
+                "entropy": 0.9677
+            },
+            {
+                "record_id": 776,
+                "prediction": "Malicious",
+                "isolation_score": -0.0023,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.22\u03c3)",
+                    "skewness: High (0.79\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -5.9034,
+                "skewness": 6.5679,
+                "curtosis": 0.6766,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 780,
+                "prediction": "Malicious",
+                "isolation_score": -0.0098,
+                "threat_score": 77.0,
+                "risk_level": "High",
+                "confidence": 5.9,
+                "reasons": [
+                    "skewness: Low (2.53\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.41\u03c3)",
+                    "entropy: Low (0.69\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.5801,
+                "skewness": -12.9309,
+                "curtosis": 10.3179,
+                "entropy": -2.5677
+            },
+            {
+                "record_id": 797,
+                "prediction": "Malicious",
+                "isolation_score": -0.0142,
+                "threat_score": 78.9,
+                "risk_level": "High",
+                "confidence": 8.6,
+                "reasons": [
+                    "entropy: Low (2.42\u03c3)",
+                    "curtosis: Low (1.65\u03c3)",
+                    "skewness: High (0.5\u03c3)",
+                    "variance: High (0.13\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": 0.8158,
+                "skewness": 4.84,
+                "curtosis": -5.2613,
+                "entropy": -6.0823
+            },
+            {
+                "record_id": 820,
+                "prediction": "Malicious",
+                "isolation_score": -0.0576,
+                "threat_score": 97.9,
+                "risk_level": "Critical",
+                "confidence": 34.7,
+                "reasons": [
+                    "skewness: Low (2.63\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.55\u03c3)",
+                    "entropy: Low (1.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -4.0025,
+                "skewness": -13.4979,
+                "curtosis": 10.3179,
+                "entropy": -3.3202
+            },
+            {
+                "record_id": 826,
+                "prediction": "Malicious",
+                "isolation_score": -0.0058,
+                "threat_score": 75.2,
+                "risk_level": "High",
+                "confidence": 3.5,
+                "reasons": [
+                    "skewness: Low (2.45\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.63\u03c3)",
+                    "entropy: Low (0.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -4.211,
+                "skewness": -12.4736,
+                "curtosis": 10.3179,
+                "entropy": -1.3884
+            },
+            {
+                "record_id": 837,
+                "prediction": "Malicious",
+                "isolation_score": -0.0102,
+                "threat_score": 77.1,
+                "risk_level": "High",
+                "confidence": 6.1,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.35\u03c3)",
+                    "skewness: High (0.81\u03c3)",
+                    "curtosis: Low (0.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -6.2815,
+                "skewness": 6.6651,
+                "curtosis": 0.5258,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 841,
+                "prediction": "Malicious",
+                "isolation_score": -0.0407,
+                "threat_score": 90.4,
+                "risk_level": "Critical",
+                "confidence": 24.5,
+                "reasons": [
+                    "skewness: Low (2.51\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.51\u03c3)",
+                    "entropy: Low (0.97\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.8858,
+                "skewness": -12.8461,
+                "curtosis": 10.3179,
+                "entropy": -3.1353
+            },
+            {
+                "record_id": 858,
+                "prediction": "Malicious",
+                "isolation_score": -0.0205,
+                "threat_score": 81.6,
+                "risk_level": "Critical",
+                "confidence": 12.3,
+                "reasons": [
+                    "entropy: Low (2.57\u03c3)",
+                    "curtosis: Low (1.59\u03c3)",
+                    "skewness: High (0.53\u03c3)",
+                    "variance: Low (0.07\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": 0.2594,
+                "skewness": 5.0097,
+                "curtosis": -5.0394,
+                "entropy": -6.3862
+            },
+            {
+                "record_id": 877,
+                "prediction": "Malicious",
+                "isolation_score": -0.0016,
+                "threat_score": 73.3,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.94\u03c3)",
+                    "skewness: Low (1.23\u03c3)",
+                    "entropy: High (0.04\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -5.1216,
+                "skewness": -5.3118,
+                "curtosis": 10.3179,
+                "entropy": -1.0612
+            },
+            {
+                "record_id": 881,
+                "prediction": "Malicious",
+                "isolation_score": -0.0625,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 37.6,
+                "reasons": [
+                    "skewness: Low (2.59\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.72\u03c3)",
+                    "entropy: Low (1.01\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -4.4861,
+                "skewness": -13.2889,
+                "curtosis": 10.3179,
+                "entropy": -3.2194
+            },
+            {
+                "record_id": 887,
+                "prediction": "Malicious",
+                "isolation_score": -0.0055,
+                "threat_score": 75.1,
+                "risk_level": "High",
+                "confidence": 3.3,
+                "reasons": [
+                    "skewness: Low (2.5\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.3\u03c3)",
+                    "entropy: High (0.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.2692,
+                "skewness": -12.7406,
+                "curtosis": 10.3179,
+                "entropy": -0.1418
+            },
+            {
+                "record_id": 888,
+                "prediction": "Malicious",
+                "isolation_score": -0.0013,
+                "threat_score": 73.2,
+                "risk_level": "High",
+                "confidence": 0.8,
+                "reasons": [
+                    "curtosis: High (1.94\u03c3)",
+                    "entropy: High (1.61\u03c3)",
+                    "skewness: Low (1.49\u03c3)",
+                    "variance: Low (1.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.5701,
+                "skewness": -6.8452,
+                "curtosis": 8.9999,
+                "entropy": 2.1353
+            },
+            {
+                "record_id": 902,
+                "prediction": "Malicious",
+                "isolation_score": -0.0135,
+                "threat_score": 78.6,
+                "risk_level": "High",
+                "confidence": 8.2,
+                "reasons": [
+                    "skewness: Low (2.37\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.17\u03c3)",
+                    "entropy: Low (0.79\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.8957,
+                "skewness": -12.0205,
+                "curtosis": 10.3179,
+                "entropy": -2.7552
+            },
+            {
+                "record_id": 942,
+                "prediction": "Malicious",
+                "isolation_score": -0.0227,
+                "threat_score": 82.6,
+                "risk_level": "Critical",
+                "confidence": 13.7,
+                "reasons": [
+                    "skewness: Low (2.67\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.34\u03c3)",
+                    "entropy: Low (0.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.3793,
+                "skewness": -13.7731,
+                "curtosis": 10.3179,
+                "entropy": -2.0323
+            },
+            {
+                "record_id": 959,
+                "prediction": "Malicious",
+                "isolation_score": -0.0227,
+                "threat_score": 82.6,
+                "risk_level": "Critical",
+                "confidence": 13.7,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.39\u03c3)",
+                    "skewness: High (0.77\u03c3)",
+                    "curtosis: Low (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.3979,
+                "skewness": 6.4479,
+                "curtosis": 1.0836,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 963,
+                "prediction": "Malicious",
+                "isolation_score": -0.0163,
+                "threat_score": 79.8,
+                "risk_level": "High",
+                "confidence": 9.8,
+                "reasons": [
+                    "skewness: Low (2.54\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.34\u03c3)",
+                    "entropy: Low (0.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.3863,
+                "skewness": -12.9889,
+                "curtosis": 10.3179,
+                "entropy": -2.7202
+            },
+            {
+                "record_id": 980,
+                "prediction": "Malicious",
+                "isolation_score": -0.0167,
+                "threat_score": 80.0,
+                "risk_level": "High",
+                "confidence": 10.1,
+                "reasons": [
+                    "entropy: Low (2.44\u03c3)",
+                    "curtosis: Low (1.63\u03c3)",
+                    "skewness: High (0.56\u03c3)",
+                    "variance: High (0.07\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": 0.6365,
+                "skewness": 5.2022,
+                "curtosis": -5.2159,
+                "entropy": -6.1211
+            },
+            {
+                "record_id": 981,
+                "prediction": "Malicious",
+                "isolation_score": -0.0121,
+                "threat_score": 78.0,
+                "risk_level": "High",
+                "confidence": 7.3,
+                "reasons": [
+                    "entropy: Low (2.56\u03c3)",
+                    "variance: Low (2.27\u03c3)",
+                    "skewness: High (1.26\u03c3)",
+                    "curtosis: Low (0.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -6.0598,
+                "skewness": 9.2952,
+                "curtosis": -0.4364,
+                "entropy": -6.3694
+            },
+            {
+                "record_id": 1003,
+                "prediction": "Malicious",
+                "isolation_score": -0.0098,
+                "threat_score": 76.9,
+                "risk_level": "High",
+                "confidence": 5.9,
+                "reasons": [
+                    "skewness: Low (2.55\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.49\u03c3)",
+                    "entropy: Low (0.57\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.8203,
+                "skewness": -13.0551,
+                "curtosis": 10.3179,
+                "entropy": -2.3052
+            },
+            {
+                "record_id": 1024,
+                "prediction": "Malicious",
+                "isolation_score": -0.0004,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 0.3,
+                "reasons": [
+                    "skewness: Low (2.41\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.21\u03c3)",
+                    "entropy: Low (0.49\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.0061,
+                "skewness": -12.2377,
+                "curtosis": 10.3179,
+                "entropy": -2.1603
+            },
+            {
+                "record_id": 1064,
+                "prediction": "Malicious",
+                "isolation_score": -0.0327,
+                "threat_score": 86.9,
+                "risk_level": "Critical",
+                "confidence": 19.7,
+                "reasons": [
+                    "skewness: Low (2.66\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.45\u03c3)",
+                    "entropy: Low (0.72\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.6961,
+                "skewness": -13.6779,
+                "curtosis": 10.3179,
+                "entropy": -2.6181
+            },
+            {
+                "record_id": 1085,
+                "prediction": "Malicious",
+                "isolation_score": -0.0059,
+                "threat_score": 75.2,
+                "risk_level": "High",
+                "confidence": 3.6,
+                "reasons": [
+                    "skewness: Low (2.51\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.09\u03c3)",
+                    "entropy: Low (0.37\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -2.6649,
+                "skewness": -12.813,
+                "curtosis": 10.3179,
+                "entropy": -1.9082
+            },
+            {
+                "record_id": 1125,
+                "prediction": "Malicious",
+                "isolation_score": -0.026,
+                "threat_score": 84.0,
+                "risk_level": "Critical",
+                "confidence": 15.7,
+                "reasons": [
+                    "skewness: Low (2.65\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.41\u03c3)",
+                    "entropy: Low (0.66\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.5985,
+                "skewness": -13.6593,
+                "curtosis": 10.3179,
+                "entropy": -2.4927
+            },
+            {
+                "record_id": 1131,
+                "prediction": "Malicious",
+                "isolation_score": -0.0005,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 0.3,
+                "reasons": [
+                    "skewness: Low (2.51\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.56\u03c3)",
+                    "entropy: High (0.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -4.0214,
+                "skewness": -12.8006,
+                "curtosis": 10.3179,
+                "entropy": -0.9565
+            },
+            {
+                "record_id": 1142,
+                "prediction": "Malicious",
+                "isolation_score": -0.0262,
+                "threat_score": 84.1,
+                "risk_level": "Critical",
+                "confidence": 15.8,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.45\u03c3)",
+                    "skewness: High (0.83\u03c3)",
+                    "curtosis: Low (0.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.5773,
+                "skewness": 6.8017,
+                "curtosis": 0.8548,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1146,
+                "prediction": "Malicious",
+                "isolation_score": -0.018,
+                "threat_score": 80.5,
+                "risk_level": "Critical",
+                "confidence": 10.8,
+                "reasons": [
+                    "skewness: Low (2.54\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.46\u03c3)",
+                    "entropy: Low (0.75\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.73,
+                "skewness": -12.9723,
+                "curtosis": 10.3179,
+                "entropy": -2.684
+            },
+            {
+                "record_id": 1163,
+                "prediction": "Malicious",
+                "isolation_score": -0.0138,
+                "threat_score": 78.7,
+                "risk_level": "High",
+                "confidence": 8.3,
+                "reasons": [
+                    "entropy: Low (2.43\u03c3)",
+                    "curtosis: Low (1.63\u03c3)",
+                    "skewness: High (0.5\u03c3)",
+                    "variance: High (0.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": 0.6818,
+                "skewness": 4.8504,
+                "curtosis": -5.2133,
+                "entropy": -6.1043
+            },
+            {
+                "record_id": 1164,
+                "prediction": "Malicious",
+                "isolation_score": -0.0147,
+                "threat_score": 79.1,
+                "risk_level": "High",
+                "confidence": 8.9,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.37\u03c3)",
+                    "skewness: High (1.26\u03c3)",
+                    "curtosis: Low (0.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -6.3364,
+                "skewness": 9.2848,
+                "curtosis": 0.0143,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1186,
+                "prediction": "Malicious",
+                "isolation_score": -0.038,
+                "threat_score": 89.3,
+                "risk_level": "Critical",
+                "confidence": 22.9,
+                "reasons": [
+                    "skewness: Low (2.55\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.64\u03c3)",
+                    "entropy: Low (0.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -4.244,
+                "skewness": -13.0634,
+                "curtosis": 10.3179,
+                "entropy": -2.8017
+            },
+            {
+                "record_id": 1192,
+                "prediction": "Malicious",
+                "isolation_score": -0.0139,
+                "threat_score": 78.7,
+                "risk_level": "High",
+                "confidence": 8.4,
+                "reasons": [
+                    "skewness: Low (2.53\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.69\u03c3)",
+                    "entropy: Low (0.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -4.4018,
+                "skewness": -12.9371,
+                "curtosis": 10.3179,
+                "entropy": -1.6806
+            },
+            {
+                "record_id": 1203,
+                "prediction": "Malicious",
+                "isolation_score": -0.0276,
+                "threat_score": 84.7,
+                "risk_level": "Critical",
+                "confidence": 16.6,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.51\u03c3)",
+                    "skewness: High (0.87\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.7387,
+                "skewness": 6.9879,
+                "curtosis": 0.6783,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1207,
+                "prediction": "Malicious",
+                "isolation_score": -0.0163,
+                "threat_score": 79.8,
+                "risk_level": "High",
+                "confidence": 9.8,
+                "reasons": [
+                    "skewness: Low (2.49\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.48\u03c3)",
+                    "entropy: Low (0.82\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.793,
+                "skewness": -12.7095,
+                "curtosis": 10.3179,
+                "entropy": -2.825
+            },
+            {
+                "record_id": 1224,
+                "prediction": "Malicious",
+                "isolation_score": -0.023,
+                "threat_score": 82.7,
+                "risk_level": "Critical",
+                "confidence": 13.9,
+                "reasons": [
+                    "entropy: Low (2.57\u03c3)",
+                    "curtosis: Low (1.62\u03c3)",
+                    "skewness: High (0.52\u03c3)",
+                    "variance: Low (0.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": 0.2688,
+                "skewness": 4.987,
+                "curtosis": -5.1508,
+                "entropy": -6.3913
+            },
+            {
+                "record_id": 1225,
+                "prediction": "Malicious",
+                "isolation_score": -0.0291,
+                "threat_score": 85.4,
+                "risk_level": "Critical",
+                "confidence": 17.5,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.43\u03c3)",
+                    "skewness: High (1.31\u03c3)",
+                    "curtosis: Low (0.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.5235,
+                "skewness": 9.6014,
+                "curtosis": -0.2539,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1233,
+                "prediction": "Malicious",
+                "isolation_score": -0.0034,
+                "threat_score": 74.2,
+                "risk_level": "High",
+                "confidence": 2.1,
+                "reasons": [
+                    "variance: Low (2.62\u03c3)",
+                    "entropy: Low (1.73\u03c3)",
+                    "skewness: High (1.24\u03c3)",
+                    "curtosis: Low (0.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -7.0421,
+                "skewness": 9.2,
+                "curtosis": 0.2593,
+                "entropy": -4.6832
+            },
+            {
+                "record_id": 1247,
+                "prediction": "Malicious",
+                "isolation_score": -0.0532,
+                "threat_score": 95.9,
+                "risk_level": "Critical",
+                "confidence": 32.0,
+                "reasons": [
+                    "skewness: Low (2.55\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.72\u03c3)",
+                    "entropy: Low (0.92\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -4.4775,
+                "skewness": -13.0303,
+                "curtosis": 10.3179,
+                "entropy": -3.0345
+            },
+            {
+                "record_id": 1253,
+                "prediction": "Malicious",
+                "isolation_score": -0.014,
+                "threat_score": 78.8,
+                "risk_level": "High",
+                "confidence": 8.4,
+                "reasons": [
+                    "skewness: Low (2.47\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.75\u03c3)",
+                    "entropy: Low (0.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -4.5531,
+                "skewness": -12.5854,
+                "curtosis": 10.3179,
+                "entropy": -1.4983
+            },
+            {
+                "record_id": 1264,
+                "prediction": "Malicious",
+                "isolation_score": -0.025,
+                "threat_score": 83.6,
+                "risk_level": "Critical",
+                "confidence": 15.0,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.48\u03c3)",
+                    "skewness: High (0.83\u03c3)",
+                    "curtosis: Low (0.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.651,
+                "skewness": 6.7934,
+                "curtosis": 0.686,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1268,
+                "prediction": "Malicious",
+                "isolation_score": -0.0441,
+                "threat_score": 91.9,
+                "risk_level": "Critical",
+                "confidence": 26.6,
+                "reasons": [
+                    "skewness: Low (2.52\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.53\u03c3)",
+                    "entropy: Low (1.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.9411,
+                "skewness": -12.8792,
+                "curtosis": 10.3179,
+                "entropy": -3.3125
+            },
+            {
+                "record_id": 1275,
+                "prediction": "Malicious",
+                "isolation_score": -0.0075,
+                "threat_score": 75.9,
+                "risk_level": "High",
+                "confidence": 4.5,
+                "reasons": [
+                    "skewness: Low (2.11\u03c3)",
+                    "curtosis: High (1.93\u03c3)",
+                    "variance: Low (1.24\u03c3)",
+                    "entropy: Low (0.58\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -3.0986,
+                "skewness": -10.4602,
+                "curtosis": 8.9717,
+                "entropy": -2.3427
+            },
+            {
+                "record_id": 1285,
+                "prediction": "Malicious",
+                "isolation_score": -0.017,
+                "threat_score": 80.1,
+                "risk_level": "Critical",
+                "confidence": 10.2,
+                "reasons": [
+                    "entropy: Low (2.49\u03c3)",
+                    "curtosis: Low (1.62\u03c3)",
+                    "skewness: High (0.51\u03c3)",
+                    "variance: Low (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": 0.2952,
+                "skewness": 4.8856,
+                "curtosis": -5.149,
+                "entropy": -6.2323
+            },
+            {
+                "record_id": 1286,
+                "prediction": "Malicious",
+                "isolation_score": -0.0211,
+                "threat_score": 81.9,
+                "risk_level": "Critical",
+                "confidence": 12.7,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.4\u03c3)",
+                    "skewness: High (1.3\u03c3)",
+                    "curtosis: Low (0.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -6.4247,
+                "skewness": 9.5311,
+                "curtosis": 0.0228,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1294,
+                "prediction": "Malicious",
+                "isolation_score": -0.0035,
+                "threat_score": 74.2,
+                "risk_level": "High",
+                "confidence": 2.1,
+                "reasons": [
+                    "variance: Low (2.61\u03c3)",
+                    "entropy: Low (1.66\u03c3)",
+                    "skewness: High (1.26\u03c3)",
+                    "curtosis: Low (0.28\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -7.0364,
+                "skewness": 9.2931,
+                "curtosis": 0.1659,
+                "entropy": -4.5396
+            },
+            {
+                "record_id": 1304,
+                "prediction": "Malicious",
+                "isolation_score": -0.0058,
+                "threat_score": 75.2,
+                "risk_level": "High",
+                "confidence": 3.5,
+                "reasons": [
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (2.0\u03c3)",
+                    "skewness: Low (1.2\u03c3)",
+                    "entropy: High (0.02\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -5.2943,
+                "skewness": -5.1463,
+                "curtosis": 10.3179,
+                "entropy": -1.1181
+            },
+            {
+                "record_id": 1308,
+                "prediction": "Malicious",
+                "isolation_score": -0.0619,
+                "threat_score": 99.7,
+                "risk_level": "Critical",
+                "confidence": 37.3,
+                "reasons": [
+                    "skewness: Low (2.5\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.77\u03c3)",
+                    "entropy: Low (1.01\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -4.6338,
+                "skewness": -12.7509,
+                "curtosis": 10.3179,
+                "entropy": -3.2168
+            },
+            {
+                "record_id": 1325,
+                "prediction": "Malicious",
+                "isolation_score": -0.0075,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 4.5,
+                "reasons": [
+                    "entropy: Low (2.67\u03c3)",
+                    "variance: Low (2.09\u03c3)",
+                    "skewness: High (0.75\u03c3)",
+                    "curtosis: Low (0.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": -5.525,
+                "skewness": 6.3258,
+                "curtosis": 0.8977,
+                "entropy": -6.5885
+            },
+            {
+                "record_id": 1329,
+                "prediction": "Malicious",
+                "isolation_score": -0.0253,
+                "threat_score": 83.7,
+                "risk_level": "Critical",
+                "confidence": 15.2,
+                "reasons": [
+                    "skewness: Low (2.59\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.19\u03c3)",
+                    "entropy: Low (0.72\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -2.9672,
+                "skewness": -13.2869,
+                "curtosis": 10.3179,
+                "entropy": -2.6271
+            },
+            {
+                "record_id": 1346,
+                "prediction": "Malicious",
+                "isolation_score": -0.0109,
+                "threat_score": 77.4,
+                "risk_level": "High",
+                "confidence": 6.6,
+                "reasons": [
+                    "entropy: Low (2.32\u03c3)",
+                    "curtosis: Low (1.65\u03c3)",
+                    "skewness: High (0.51\u03c3)",
+                    "variance: High (0.28\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "variance": 1.2572,
+                "skewness": 4.8731,
+                "curtosis": -5.2861,
+                "entropy": -5.8741
+            },
+            {
+                "record_id": 1369,
+                "prediction": "Malicious",
+                "isolation_score": -0.0276,
+                "threat_score": 84.7,
+                "risk_level": "Critical",
+                "confidence": 16.6,
+                "reasons": [
+                    "skewness: Low (2.62\u03c3)",
+                    "curtosis: High (2.27\u03c3)",
+                    "variance: Low (1.47\u03c3)",
+                    "entropy: Low (0.8\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "variance": -3.7503,
+                "skewness": -13.4586,
+                "curtosis": 10.3179,
+                "entropy": -2.7771
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "None (already balanced)",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

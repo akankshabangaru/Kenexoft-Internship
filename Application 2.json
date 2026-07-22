@@ -1,0 +1,600 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.2,
+            "Precision": 0.24892609351432882,
+            "Recall": 0.2,
+            "Weighted_F1": 0.20177267745042682,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.601409673690796,
+            "Prediction_Time": 0.09193754196166992,
+            "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.18,
+            "Precision": 0.17714285714285716,
+            "Recall": 0.18,
+            "Weighted_F1": 0.17466281941985265,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5239973068237305,
+            "Prediction_Time": 0.09454917907714844,
+            "Reason": "Scope for improvement. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.18,
+            "Precision": 0.16430769230769232,
+            "Recall": 0.18,
+            "Weighted_F1": 0.17123809523809527,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5305633544921875,
+            "Prediction_Time": 0.05990147590637207,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.16,
+            "Precision": 0.1713015873015873,
+            "Recall": 0.16,
+            "Weighted_F1": 0.16110093415356574,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.016558170318603516,
+            "Prediction_Time": 0.002238035202026367,
+            "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.16,
+            "Precision": 0.17042105263157892,
+            "Recall": 0.16,
+            "Weighted_F1": 0.1525974025974026,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.05793619155883789,
+            "Prediction_Time": 0.004174232482910156,
+            "Reason": "Scope for improvement. Very fast training. Max-margin classifier with RBF kernel."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.14,
+            "Precision": 0.15369047619047618,
+            "Recall": 0.14,
+            "Weighted_F1": 0.14317370501352195,
+            "ROC_AUC": NaN,
+            "Training_Time": 8.39005160331726,
+            "Prediction_Time": 0.05353951454162598,
+            "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.14,
+            "Precision": 0.15174603174603174,
+            "Recall": 0.14,
+            "Weighted_F1": 0.14119617224880382,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.6894474029541016,
+            "Prediction_Time": 0.09777688980102539,
+            "Reason": "Scope for improvement. Very fast training. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.14,
+            "Precision": 0.13507692307692307,
+            "Recall": 0.14,
+            "Weighted_F1": 0.13494265734265734,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.0520808696746826,
+            "Prediction_Time": 0.16147994995117188,
+            "Reason": "Scope for improvement. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.14,
+            "Precision": 0.12717948717948718,
+            "Recall": 0.14,
+            "Weighted_F1": 0.12936363636363638,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5706887245178223,
+            "Prediction_Time": 0.012357234954833984,
+            "Reason": "Scope for improvement. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.12,
+            "Precision": 0.11599999999999999,
+            "Recall": 0.12,
+            "Weighted_F1": 0.11606837606837608,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.4398331642150879,
+            "Prediction_Time": 0.04115796089172363,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.12,
+            "Precision": 0.11106858054226475,
+            "Recall": 0.12,
+            "Weighted_F1": 0.11118012422360249,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.05651545524597168,
+            "Prediction_Time": 0.011662721633911133,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.12,
+            "Precision": 0.10253968253968253,
+            "Recall": 0.12,
+            "Weighted_F1": 0.10938461538461539,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.486889123916626,
+            "Prediction_Time": 0.003345012664794922,
+            "Reason": "Scope for improvement. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.12,
+            "Precision": 0.09864935064935064,
+            "Recall": 0.12,
+            "Weighted_F1": 0.10825641025641027,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.4507009983062744,
+            "Prediction_Time": 0.031212568283081055,
+            "Reason": "Scope for improvement. Heavier computation. Gradient boosting with strong regularisation."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Extra Trees",
+                "Decision Tree"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Extra Trees",
+                "Decision Tree",
+                "Support Vector Machine"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Extra Trees",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "event_type",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "apirequest",
+            "display": "apirequest"
+        },
+        {
+            "encoded": 1,
+            "raw": "fileupload",
+            "display": "fileupload"
+        },
+        {
+            "encoded": 2,
+            "raw": "login",
+            "display": "login"
+        },
+        {
+            "encoded": 3,
+            "raw": "searchquery",
+            "display": "searchquery"
+        },
+        {
+            "encoded": 4,
+            "raw": "transaction",
+            "display": "transaction"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "response_time_ms",
+            "active_users",
+            "anomaly_flag"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 250,
+            "anomalies": 13,
+            "normal": 237,
+            "anomaly_rate_pct": 5.2
+        },
+        "top_attack": "Login",
+        "risk_breakdown": {
+            "Critical": 3,
+            "High": 10,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.0469104741873031,
+            "isolation_score_max": 0.13619132413000823,
+            "isolation_score_mean": 0.07149601556428847,
+            "threat_score_mean": 80.93538461538462,
+            "confidence_mean": 8.813846153846153
+        },
+        "top_features": [
+            {
+                "feature": "response_time_ms",
+                "contribution_pct": 36.8
+            },
+            {
+                "feature": "active_users",
+                "contribution_pct": 36.3
+            },
+            {
+                "feature": "anomaly_flag",
+                "contribution_pct": 26.9
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "APIRequest",
+                "anomalies": 2,
+                "total": 53,
+                "pct": 3.77
+            },
+            {
+                "attack_class": "FileUpload",
+                "anomalies": 3,
+                "total": 48,
+                "pct": 6.25
+            },
+            {
+                "attack_class": "Login",
+                "anomalies": 4,
+                "total": 46,
+                "pct": 8.7
+            },
+            {
+                "attack_class": "SearchQuery",
+                "anomalies": 3,
+                "total": 62,
+                "pct": 4.84
+            },
+            {
+                "attack_class": "Transaction",
+                "anomalies": 1,
+                "total": 41,
+                "pct": 2.44
+            }
+        ],
+        "records": [
+            {
+                "record_id": 21,
+                "prediction": "APIRequest",
+                "isolation_score": -0.0013,
+                "threat_score": 75.1,
+                "risk_level": "High",
+                "confidence": 1.0,
+                "reasons": [
+                    "active_users: Low (1.73\u03c3)",
+                    "response_time_ms: Low (0.94\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 737.38,
+                "active_users": 11.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 28,
+                "prediction": "Login",
+                "isolation_score": -0.003,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "active_users: Low (1.67\u03c3)",
+                    "response_time_ms: Low (1.17\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 532.55,
+                "active_users": 20.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 39,
+                "prediction": "SearchQuery",
+                "isolation_score": -0.0469,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 34.4,
+                "reasons": [
+                    "active_users: Low (1.79\u03c3)",
+                    "response_time_ms: Low (1.59\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "response_time_ms": 161.6,
+                "active_users": 2.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 106,
+                "prediction": "SearchQuery",
+                "isolation_score": -0.005,
+                "threat_score": 77.1,
+                "risk_level": "High",
+                "confidence": 3.7,
+                "reasons": [
+                    "active_users: Low (1.57\u03c3)",
+                    "response_time_ms: Low (1.52\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 225.82,
+                "active_users": 35.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 109,
+                "prediction": "Login",
+                "isolation_score": -0.0073,
+                "threat_score": 78.4,
+                "risk_level": "High",
+                "confidence": 5.4,
+                "reasons": [
+                    "response_time_ms: Low (1.56\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)",
+                    "active_users: High (0.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 184.41,
+                "active_users": 353.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 122,
+                "prediction": "FileUpload",
+                "isolation_score": -0.0021,
+                "threat_score": 75.5,
+                "risk_level": "High",
+                "confidence": 1.5,
+                "reasons": [
+                    "active_users: Low (1.74\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)",
+                    "response_time_ms: Low (0.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 1466.36,
+                "active_users": 9.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 136,
+                "prediction": "FileUpload",
+                "isolation_score": -0.0043,
+                "threat_score": 76.7,
+                "risk_level": "High",
+                "confidence": 3.1,
+                "reasons": [
+                    "response_time_ms: Low (1.58\u03c3)",
+                    "active_users: Low (0.86\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 169.05,
+                "active_users": 141.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 160,
+                "prediction": "FileUpload",
+                "isolation_score": -0.0394,
+                "threat_score": 95.9,
+                "risk_level": "Critical",
+                "confidence": 28.9,
+                "reasons": [
+                    "active_users: High (1.54\u03c3)",
+                    "response_time_ms: Low (1.34\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "response_time_ms": 384.83,
+                "active_users": 500.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 161,
+                "prediction": "Transaction",
+                "isolation_score": -0.0021,
+                "threat_score": 75.5,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "response_time_ms: Low (1.62\u03c3)",
+                    "active_users: Low (1.4\u03c3)",
+                    "anomaly_flag: Low (1.2\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 130.76,
+                "active_users": 60.0,
+                "anomaly_flag": 0.0
+            },
+            {
+                "record_id": 179,
+                "prediction": "Login",
+                "isolation_score": -0.0038,
+                "threat_score": 76.5,
+                "risk_level": "High",
+                "confidence": 2.8,
+                "reasons": [
+                    "response_time_ms: Low (1.63\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)",
+                    "active_users: Low (0.22\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 127.45,
+                "active_users": 237.0,
+                "anomaly_flag": 1.0
+            },
+            {
+                "record_id": 185,
+                "prediction": "SearchQuery",
+                "isolation_score": -0.003,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "response_time_ms: Low (1.73\u03c3)",
+                    "anomaly_flag: Low (1.2\u03c3)",
+                    "active_users: Low (0.04\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 31.79,
+                "active_users": 264.0,
+                "anomaly_flag": 0.0
+            },
+            {
+                "record_id": 219,
+                "prediction": "APIRequest",
+                "isolation_score": -0.0101,
+                "threat_score": 79.9,
+                "risk_level": "High",
+                "confidence": 7.4,
+                "reasons": [
+                    "anomaly_flag: Low (1.2\u03c3)",
+                    "active_users: High (1.2\u03c3)",
+                    "response_time_ms: High (0.05\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "response_time_ms": 1624.89,
+                "active_users": 449.0,
+                "anomaly_flag": 0.0
+            },
+            {
+                "record_id": 227,
+                "prediction": "Login",
+                "isolation_score": -0.0277,
+                "threat_score": 89.5,
+                "risk_level": "Critical",
+                "confidence": 20.4,
+                "reasons": [
+                    "active_users: Low (1.79\u03c3)",
+                    "response_time_ms: High (1.45\u03c3)",
+                    "anomaly_flag: High (0.83\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "response_time_ms": 2869.51,
+                "active_users": 2.0,
+                "anomaly_flag": 1.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

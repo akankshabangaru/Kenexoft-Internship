@@ -1,0 +1,502 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.07297015190124512,
+            "Prediction_Time": 0.02382516860961914,
+            "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.636450290679932,
+            "Prediction_Time": 0.02869391441345215,
+            "Reason": "Scope for improvement. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.079036235809326,
+            "Prediction_Time": 0.08439302444458008,
+            "Reason": "Scope for improvement. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.878931283950806,
+            "Prediction_Time": 0.06706118583679199,
+            "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 9.558039426803589,
+            "Prediction_Time": 0.014815568923950195,
+            "Reason": "Scope for improvement. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.1869838237762451,
+            "Prediction_Time": 0.05023479461669922,
+            "Reason": "Scope for improvement. Heavier computation. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.8125,
+            "Precision": 0.7047491039426523,
+            "Recall": 0.8125,
+            "Weighted_F1": 0.752529761904762,
+            "ROC_AUC": NaN,
+            "Training_Time": 22.178725004196167,
+            "Prediction_Time": 0.08316183090209961,
+            "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.4375,
+            "Precision": 0.33669354838709675,
+            "Recall": 0.4375,
+            "Weighted_F1": 0.3530405405405405,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.17778778076171875,
+            "Prediction_Time": 0.06598019599914551,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.4166666666666667,
+            "Precision": 0.308915770609319,
+            "Recall": 0.4166666666666667,
+            "Weighted_F1": 0.32804054054054055,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.3063457012176514,
+            "Prediction_Time": 0.08477520942687988,
+            "Reason": "Scope for improvement. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.4166666666666667,
+            "Precision": 0.308915770609319,
+            "Recall": 0.4166666666666667,
+            "Weighted_F1": 0.32804054054054055,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.778806209564209,
+            "Prediction_Time": 0.1279149055480957,
+            "Reason": "Scope for improvement. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.4166666666666667,
+            "Precision": 0.308915770609319,
+            "Recall": 0.4166666666666667,
+            "Weighted_F1": 0.32804054054054055,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7511258125305176,
+            "Prediction_Time": 0.06983137130737305,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.4166666666666667,
+            "Precision": 0.308915770609319,
+            "Recall": 0.4166666666666667,
+            "Weighted_F1": 0.32804054054054055,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.993671655654907,
+            "Prediction_Time": 0.08966922760009766,
+            "Reason": "Scope for improvement. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.3125,
+            "Precision": 0.17269736842105265,
+            "Recall": 0.3125,
+            "Weighted_F1": 0.19814814814814816,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.6934046745300293,
+            "Prediction_Time": 0.03263974189758301,
+            "Reason": "Scope for improvement. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Decision Tree",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "Category",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "bridge",
+            "display": "bridge"
+        },
+        {
+            "encoded": 1,
+            "raw": "door",
+            "display": "door"
+        },
+        {
+            "encoded": 2,
+            "raw": "incline",
+            "display": "incline"
+        },
+        {
+            "encoded": 3,
+            "raw": "mailbox",
+            "display": "mailbox"
+        },
+        {
+            "encoded": 4,
+            "raw": "roofing",
+            "display": "roofing"
+        },
+        {
+            "encoded": 5,
+            "raw": "siding",
+            "display": "siding"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Buy"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 236,
+            "anomalies": 10,
+            "normal": 226,
+            "anomaly_rate_pct": 4.24
+        },
+        "top_attack": "Bridge",
+        "risk_breakdown": {
+            "Critical": 10,
+            "High": 0,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.06677491542816216,
+            "isolation_score_max": 0.24197776305698798,
+            "isolation_score_mean": 0.22378475584078777,
+            "threat_score_mean": 92.095,
+            "confidence_mean": 17.509
+        },
+        "top_features": [
+            {
+                "feature": "Buy",
+                "contribution_pct": 100.0
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Bridge",
+                "anomalies": 6,
+                "total": 8,
+                "pct": 75.0
+            },
+            {
+                "attack_class": "Door",
+                "anomalies": 0,
+                "total": 123,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "Incline",
+                "anomalies": 4,
+                "total": 8,
+                "pct": 50.0
+            },
+            {
+                "attack_class": "Mailbox",
+                "anomalies": 0,
+                "total": 33,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "Roofing",
+                "anomalies": 0,
+                "total": 32,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "Siding",
+                "anomalies": 0,
+                "total": 32,
+                "pct": 0.0
+            }
+        ],
+        "records": [
+            {
+                "record_id": 0,
+                "prediction": "Bridge",
+                "isolation_score": -0.0498,
+                "threat_score": 94.5,
+                "risk_level": "Critical",
+                "confidence": 20.6,
+                "reasons": [
+                    "Buy: High (4.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 198000.0
+            },
+            {
+                "record_id": 1,
+                "prediction": "Bridge",
+                "isolation_score": -0.0287,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "Buy: High (4.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 228000.0
+            },
+            {
+                "record_id": 2,
+                "prediction": "Bridge",
+                "isolation_score": -0.0668,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 27.6,
+                "reasons": [
+                    "Buy: High (1.84\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 98000.0
+            },
+            {
+                "record_id": 3,
+                "prediction": "Bridge",
+                "isolation_score": -0.0287,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "Buy: High (4.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 228000.0
+            },
+            {
+                "record_id": 5,
+                "prediction": "Bridge",
+                "isolation_score": -0.0468,
+                "threat_score": 93.5,
+                "risk_level": "Critical",
+                "confidence": 19.3,
+                "reasons": [
+                    "Buy: High (2.56\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 129800.0
+            },
+            {
+                "record_id": 7,
+                "prediction": "Bridge",
+                "isolation_score": -0.0287,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "Buy: High (4.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 228000.0
+            },
+            {
+                "record_id": 131,
+                "prediction": "Incline",
+                "isolation_score": -0.0287,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "Buy: High (4.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 228000.0
+            },
+            {
+                "record_id": 133,
+                "prediction": "Incline",
+                "isolation_score": -0.0498,
+                "threat_score": 94.5,
+                "risk_level": "Critical",
+                "confidence": 20.6,
+                "reasons": [
+                    "Buy: High (4.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 198000.0
+            },
+            {
+                "record_id": 135,
+                "prediction": "Incline",
+                "isolation_score": -0.0668,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 27.6,
+                "reasons": [
+                    "Buy: High (1.84\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 98000.0
+            },
+            {
+                "record_id": 136,
+                "prediction": "Incline",
+                "isolation_score": -0.0287,
+                "threat_score": 87.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "Buy: High (4.77\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Buy": 228000.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

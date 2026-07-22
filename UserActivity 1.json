@@ -1,0 +1,1088 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.04901242256164551,
+            "Prediction_Time": 0.009859085083007812,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.008244752883911133,
+            "Prediction_Time": 0.004102468490600586,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.7844889163970947,
+            "Prediction_Time": 0.07635045051574707,
+            "Reason": "Excellent separation. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.13527202606201172,
+            "Prediction_Time": 0.01137685775756836,
+            "Reason": "Excellent separation. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.17547059059143066,
+            "Prediction_Time": 0.0019698143005371094,
+            "Reason": "Excellent separation. Very fast training. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.0988616943359375,
+            "Prediction_Time": 0.003328561782836914,
+            "Reason": "Excellent separation. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.3003103733062744,
+            "Prediction_Time": 0.056122541427612305,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.979771852493286,
+            "Prediction_Time": 0.08202528953552246,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.6536760330200195,
+            "Prediction_Time": 0.08076024055480957,
+            "Reason": "Excellent separation. Very fast training. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.004381656646728516,
+            "Prediction_Time": 0.001627206802368164,
+            "Reason": "Excellent separation. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 0.3925168514251709,
+            "Prediction_Time": 0.08976602554321289,
+            "Reason": "Excellent separation. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 3.6072661876678467,
+            "Prediction_Time": 0.05088663101196289,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.97,
+            "Precision": 0.9716666666666666,
+            "Recall": 0.97,
+            "Weighted_F1": 0.9699548872180452,
+            "ROC_AUC": 0.9951980792316927,
+            "Training_Time": 0.061020612716674805,
+            "Prediction_Time": 0.006259918212890625,
+            "Reason": "Excellent separation. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Logistic Regression",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "is_remote",
+            "is_failure",
+            "is_priv_user",
+            "is_hi_risk_act",
+            "remote_fail",
+            "priv_remote",
+            "usr_e",
+            "act_e",
+            "loc_e",
+            "dev_e",
+            "src_o4",
+            "src_threat",
+            "dst_o4",
+            "dst_threat"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 499,
+            "anomalies": 25,
+            "normal": 474,
+            "anomaly_rate_pct": 5.01
+        },
+        "top_attack": "failure",
+        "risk_breakdown": {
+            "Critical": 11,
+            "High": 14,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.060126858908663094,
+            "isolation_score_max": 0.1475640959922404,
+            "isolation_score_mean": 0.07229638089685281,
+            "threat_score_mean": 80.44319999999999,
+            "confidence_mean": 13.220399999999998
+        },
+        "top_features": [
+            {
+                "feature": "priv_remote",
+                "contribution_pct": 24.6
+            },
+            {
+                "feature": "is_remote",
+                "contribution_pct": 11.5
+            },
+            {
+                "feature": "is_priv_user",
+                "contribution_pct": 11.4
+            },
+            {
+                "feature": "remote_fail",
+                "contribution_pct": 11.0
+            },
+            {
+                "feature": "loc_e",
+                "contribution_pct": 8.9
+            },
+            {
+                "feature": "usr_e",
+                "contribution_pct": 8.2
+            },
+            {
+                "feature": "is_hi_risk_act",
+                "contribution_pct": 6.5
+            },
+            {
+                "feature": "is_failure",
+                "contribution_pct": 6.4
+            },
+            {
+                "feature": "dev_e",
+                "contribution_pct": 5.9
+            },
+            {
+                "feature": "act_e",
+                "contribution_pct": 5.7
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "status": "failure",
+                "anomalies": 16,
+                "total": 247,
+                "pct": 6.48
+            },
+            {
+                "status": "success",
+                "anomalies": 9,
+                "total": 252,
+                "pct": 3.57
+            }
+        ],
+        "records": [
+            {
+                "record_id": 1,
+                "prediction": "failure",
+                "isolation_score": -0.0076,
+                "threat_score": 74.7,
+                "risk_level": "High",
+                "confidence": 5.2,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 2.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            },
+            {
+                "record_id": 5,
+                "prediction": "failure",
+                "isolation_score": -0.0214,
+                "threat_score": 81.3,
+                "risk_level": "Critical",
+                "confidence": 14.5,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 4.0,
+                "loc_e": 3.0,
+                "dev_e": 0.0
+            },
+            {
+                "record_id": 12,
+                "prediction": "success",
+                "isolation_score": -0.0298,
+                "threat_score": 85.4,
+                "risk_level": "Critical",
+                "confidence": 20.2,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "src_threat: Low (1.45\u03c3)",
+                    "dst_threat: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 3.0,
+                "loc_e": 3.0,
+                "dev_e": 0.0
+            },
+            {
+                "record_id": 13,
+                "prediction": "failure",
+                "isolation_score": -0.0147,
+                "threat_score": 78.1,
+                "risk_level": "High",
+                "confidence": 9.9,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: Low (1.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 2.0
+            },
+            {
+                "record_id": 19,
+                "prediction": "failure",
+                "isolation_score": -0.0055,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 3.8,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 3.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            },
+            {
+                "record_id": 20,
+                "prediction": "failure",
+                "isolation_score": -0.017,
+                "threat_score": 79.2,
+                "risk_level": "High",
+                "confidence": 11.5,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: High (1.51\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 6.0,
+                "loc_e": 3.0,
+                "dev_e": 2.0
+            },
+            {
+                "record_id": 26,
+                "prediction": "failure",
+                "isolation_score": -0.0197,
+                "threat_score": 80.5,
+                "risk_level": "Critical",
+                "confidence": 13.3,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: Low (1.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 30,
+                "prediction": "failure",
+                "isolation_score": -0.0332,
+                "threat_score": 87.1,
+                "risk_level": "Critical",
+                "confidence": 22.5,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: Low (1.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 2.0
+            },
+            {
+                "record_id": 45,
+                "prediction": "failure",
+                "isolation_score": -0.0054,
+                "threat_score": 73.6,
+                "risk_level": "High",
+                "confidence": 3.6,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 2.0,
+                "loc_e": 3.0,
+                "dev_e": 0.0
+            },
+            {
+                "record_id": 63,
+                "prediction": "success",
+                "isolation_score": -0.0381,
+                "threat_score": 89.4,
+                "risk_level": "Critical",
+                "confidence": 25.8,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: High (1.51\u03c3)",
+                    "src_threat: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 6.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            },
+            {
+                "record_id": 107,
+                "prediction": "success",
+                "isolation_score": -0.0245,
+                "threat_score": 82.9,
+                "risk_level": "Critical",
+                "confidence": 16.6,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: High (1.51\u03c3)",
+                    "src_threat: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 6.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            },
+            {
+                "record_id": 119,
+                "prediction": "success",
+                "isolation_score": -0.0182,
+                "threat_score": 79.8,
+                "risk_level": "High",
+                "confidence": 12.4,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: High (1.51\u03c3)",
+                    "dev_e: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 6.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 132,
+                "prediction": "success",
+                "isolation_score": -0.0601,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 40.8,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "src_threat: High (1.64\u03c3)",
+                    "dst_threat: High (1.64\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 133,
+                "prediction": "failure",
+                "isolation_score": -0.0325,
+                "threat_score": 86.7,
+                "risk_level": "Critical",
+                "confidence": 22.0,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "dev_e: High (1.43\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 4.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 139,
+                "prediction": "failure",
+                "isolation_score": -0.0179,
+                "threat_score": 79.7,
+                "risk_level": "High",
+                "confidence": 12.2,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 4.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            },
+            {
+                "record_id": 149,
+                "prediction": "failure",
+                "isolation_score": -0.0076,
+                "threat_score": 74.7,
+                "risk_level": "High",
+                "confidence": 5.1,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 3.0,
+                "loc_e": 3.0,
+                "dev_e": 3.0
+            },
+            {
+                "record_id": 171,
+                "prediction": "failure",
+                "isolation_score": -0.0348,
+                "threat_score": 87.8,
+                "risk_level": "Critical",
+                "confidence": 23.6,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 3.0,
+                "loc_e": 3.0,
+                "dev_e": 3.0
+            },
+            {
+                "record_id": 172,
+                "prediction": "failure",
+                "isolation_score": -0.0044,
+                "threat_score": 73.2,
+                "risk_level": "High",
+                "confidence": 3.0,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: Low (1.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 3.0
+            },
+            {
+                "record_id": 197,
+                "prediction": "failure",
+                "isolation_score": -0.0521,
+                "threat_score": 96.1,
+                "risk_level": "Critical",
+                "confidence": 35.3,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "src_o4: Low (1.55\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 1.0,
+                "loc_e": 3.0,
+                "dev_e": 0.0
+            },
+            {
+                "record_id": 355,
+                "prediction": "success",
+                "isolation_score": -0.0051,
+                "threat_score": 73.5,
+                "risk_level": "High",
+                "confidence": 3.5,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "dev_e: High (1.43\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 2.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 441,
+                "prediction": "failure",
+                "isolation_score": -0.0122,
+                "threat_score": 76.9,
+                "risk_level": "High",
+                "confidence": 8.3,
+                "reasons": [
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "src_o4: High (1.73\u03c3)",
+                    "dst_o4: High (1.73\u03c3)",
+                    "act_e: High (1.51\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 0.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 1.0,
+                "priv_remote": 0.0,
+                "usr_e": 3.0,
+                "act_e": 6.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 449,
+                "prediction": "failure",
+                "isolation_score": -0.0189,
+                "threat_score": 80.2,
+                "risk_level": "Critical",
+                "confidence": 12.8,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "remote_fail: High (2.49\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 1.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 1.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 5.0,
+                "loc_e": 3.0,
+                "dev_e": 3.0
+            },
+            {
+                "record_id": 461,
+                "prediction": "success",
+                "isolation_score": -0.0039,
+                "threat_score": 72.9,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "act_e: Low (1.48\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 0.0,
+                "loc_e": 3.0,
+                "dev_e": 3.0
+            },
+            {
+                "record_id": 552,
+                "prediction": "success",
+                "isolation_score": -0.0027,
+                "threat_score": 72.4,
+                "risk_level": "High",
+                "confidence": 1.8,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "dev_e: High (1.43\u03c3)",
+                    "loc_e: High (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 1.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 2.0,
+                "loc_e": 3.0,
+                "dev_e": 4.0
+            },
+            {
+                "record_id": 1194,
+                "prediction": "success",
+                "isolation_score": -0.0003,
+                "threat_score": 71.2,
+                "risk_level": "High",
+                "confidence": 0.2,
+                "reasons": [
+                    "priv_remote: High (4.02\u03c3)",
+                    "is_priv_user: High (1.85\u03c3)",
+                    "is_remote: High (1.82\u03c3)",
+                    "loc_e: High (1.4\u03c3)",
+                    "usr_e: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "is_remote": 1.0,
+                "is_failure": 0.0,
+                "is_priv_user": 1.0,
+                "is_hi_risk_act": 0.0,
+                "remote_fail": 0.0,
+                "priv_remote": 1.0,
+                "usr_e": 0.0,
+                "act_e": 4.0,
+                "loc_e": 3.0,
+                "dev_e": 1.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "None (already balanced)",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

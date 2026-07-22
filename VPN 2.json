@@ -1,0 +1,2608 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.042139291763305664,
+            "Prediction_Time": 0.004903078079223633,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.010297536849975586,
+            "Prediction_Time": 0.0016596317291259766,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8678333759307861,
+            "Prediction_Time": 0.09696245193481445,
+            "Reason": "Excellent separation. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.7304942607879639,
+            "Prediction_Time": 0.009902477264404297,
+            "Reason": "Excellent separation. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 6.4080810546875,
+            "Prediction_Time": 0.010869264602661133,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.1575911045074463,
+            "Prediction_Time": 0.029006481170654297,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3984661102294922,
+            "Prediction_Time": 0.06500792503356934,
+            "Reason": "Excellent separation. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.5650701522827148,
+            "Prediction_Time": 0.018712520599365234,
+            "Reason": "Excellent separation. Very fast training. Max-margin classifier with RBF kernel."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 3.289705991744995,
+            "Prediction_Time": 0.09232163429260254,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.9241998195648193,
+            "Prediction_Time": 0.10245585441589355,
+            "Reason": "Excellent separation. Very fast training. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8913466930389404,
+            "Prediction_Time": 0.11446475982666016,
+            "Reason": "Excellent separation. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 23.01569676399231,
+            "Prediction_Time": 0.06842780113220215,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.5071428571428571,
+            "Precision": 0.33590347316031677,
+            "Recall": 0.5071428571428571,
+            "Weighted_F1": 0.39175908804504767,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.897308349609375,
+            "Prediction_Time": 0.04665803909301758,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Logistic Regression",
+                "Decision Tree",
+                "Random Forest"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Logistic Regression",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {
+        "0.0": "Normal",
+        "1.0": "Malicious",
+        "2.0": "Class_2",
+        "3.0": "Class_3",
+        "4.0": "Class_4",
+        "5.0": "Class_5",
+        "6.0": "Class_6",
+        "7.0": "Class_7"
+    },
+    "label_map_inv": {
+        "Normal": "0.0",
+        "Malicious": "1.0",
+        "Class_2": "2.0",
+        "Class_3": "3.0",
+        "Class_4": "4.0",
+        "Class_5": "5.0",
+        "Class_6": "6.0",
+        "Class_7": "7.0"
+    },
+    "target_column": "risk_score_heuristic",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "0.0",
+            "display": "Normal"
+        },
+        {
+            "encoded": 1,
+            "raw": "1.0",
+            "display": "Malicious"
+        },
+        {
+            "encoded": 2,
+            "raw": "2.0",
+            "display": "Class_2"
+        },
+        {
+            "encoded": 3,
+            "raw": "3.0",
+            "display": "Class_3"
+        },
+        {
+            "encoded": 4,
+            "raw": "4.0",
+            "display": "Class_4"
+        },
+        {
+            "encoded": 5,
+            "raw": "5.0",
+            "display": "Class_5"
+        },
+        {
+            "encoded": 6,
+            "raw": "6.0",
+            "display": "Class_6"
+        },
+        {
+            "encoded": 7,
+            "raw": "7.0",
+            "display": "Class_7"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "password_length",
+            "used_special_characters",
+            "login_attempts",
+            "was_capslock_on",
+            "browser_tab_count",
+            "typing_speed_wpm",
+            "risk_label",
+            "uses_special_char",
+            "capslock_on_flag",
+            "short_password_flag",
+            "many_login_attempts_flag",
+            "timezone_offset_hours"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 1400,
+            "anomalies": 70,
+            "normal": 1330,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "Class_5",
+        "risk_breakdown": {
+            "Critical": 38,
+            "High": 32,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.03934636435209116,
+            "isolation_score_max": 0.122448387392457,
+            "isolation_score_mean": 0.05159829340869749,
+            "threat_score_mean": 82.22785714285715,
+            "confidence_mean": 8.65
+        },
+        "top_features": [
+            {
+                "feature": "short_password_flag",
+                "contribution_pct": 13.2
+            },
+            {
+                "feature": "password_length",
+                "contribution_pct": 11.0
+            },
+            {
+                "feature": "login_attempts",
+                "contribution_pct": 10.8
+            },
+            {
+                "feature": "browser_tab_count",
+                "contribution_pct": 9.9
+            },
+            {
+                "feature": "typing_speed_wpm",
+                "contribution_pct": 9.9
+            },
+            {
+                "feature": "timezone_offset_hours",
+                "contribution_pct": 9.9
+            },
+            {
+                "feature": "many_login_attempts_flag",
+                "contribution_pct": 9.5
+            },
+            {
+                "feature": "risk_label",
+                "contribution_pct": 9.0
+            },
+            {
+                "feature": "capslock_on_flag",
+                "contribution_pct": 8.4
+            },
+            {
+                "feature": "was_capslock_on",
+                "contribution_pct": 8.4
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Class_2",
+                "anomalies": 8,
+                "total": 303,
+                "pct": 2.64
+            },
+            {
+                "attack_class": "Class_3",
+                "anomalies": 10,
+                "total": 297,
+                "pct": 3.37
+            },
+            {
+                "attack_class": "Class_4",
+                "anomalies": 22,
+                "total": 251,
+                "pct": 8.76
+            },
+            {
+                "attack_class": "Class_5",
+                "anomalies": 27,
+                "total": 240,
+                "pct": 11.25
+            },
+            {
+                "attack_class": "Class_6",
+                "anomalies": 0,
+                "total": 61,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "Class_7",
+                "anomalies": 2,
+                "total": 51,
+                "pct": 3.92
+            },
+            {
+                "attack_class": "Malicious",
+                "anomalies": 1,
+                "total": 95,
+                "pct": 1.05
+            },
+            {
+                "attack_class": "Normal",
+                "anomalies": 0,
+                "total": 102,
+                "pct": 0.0
+            }
+        ],
+        "records": [
+            {
+                "record_id": 83,
+                "prediction": "Class_4",
+                "isolation_score": -0.0116,
+                "threat_score": 82.8,
+                "risk_level": "Critical",
+                "confidence": 9.5,
+                "reasons": [
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: High (1.53\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 114.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 87,
+                "prediction": "Class_2",
+                "isolation_score": -0.0135,
+                "threat_score": 84.0,
+                "risk_level": "Critical",
+                "confidence": 11.0,
+                "reasons": [
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 82.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 98,
+                "prediction": "Class_2",
+                "isolation_score": -0.0006,
+                "threat_score": 76.0,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 7.0,
+                "typing_speed_wpm": 61.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 168,
+                "prediction": "Class_5",
+                "isolation_score": -0.012,
+                "threat_score": 83.1,
+                "risk_level": "Critical",
+                "confidence": 9.8,
+                "reasons": [
+                    "typing_speed_wpm: Low (1.73\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "login_attempts: High (1.23\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 9.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 12.0,
+                "typing_speed_wpm": 20.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 177,
+                "prediction": "Class_4",
+                "isolation_score": -0.0041,
+                "threat_score": 78.2,
+                "risk_level": "High",
+                "confidence": 3.4,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.53\u03c3)",
+                    "browser_tab_count: High (1.34\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 14.0,
+                "typing_speed_wpm": 114.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 212,
+                "prediction": "Malicious",
+                "isolation_score": -0.0057,
+                "threat_score": 79.2,
+                "risk_level": "High",
+                "confidence": 4.7,
+                "reasons": [
+                    "typing_speed_wpm: High (1.7\u03c3)",
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 15.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 119.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 0.0
+            },
+            {
+                "record_id": 243,
+                "prediction": "Class_5",
+                "isolation_score": -0.0065,
+                "threat_score": 79.7,
+                "risk_level": "High",
+                "confidence": 5.3,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 97.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 248,
+                "prediction": "Class_4",
+                "isolation_score": -0.0003,
+                "threat_score": 75.8,
+                "risk_level": "High",
+                "confidence": 0.2,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 8.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 65.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 255,
+                "prediction": "Class_3",
+                "isolation_score": -0.001,
+                "threat_score": 76.3,
+                "risk_level": "High",
+                "confidence": 0.8,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.56\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 4.0,
+                "typing_speed_wpm": 115.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 280,
+                "prediction": "Class_3",
+                "isolation_score": -0.0018,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 12.0,
+                "typing_speed_wpm": 98.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 315,
+                "prediction": "Class_2",
+                "isolation_score": -0.0181,
+                "threat_score": 86.9,
+                "risk_level": "Critical",
+                "confidence": 14.8,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "typing_speed_wpm: Low (1.53\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 5.0,
+                "typing_speed_wpm": 26.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 344,
+                "prediction": "Class_4",
+                "isolation_score": -0.0393,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 32.1,
+                "reasons": [
+                    "typing_speed_wpm: High (1.63\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 117.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 349,
+                "prediction": "Class_5",
+                "isolation_score": -0.0016,
+                "threat_score": 76.7,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: Low (1.39\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 11.0,
+                "typing_speed_wpm": 30.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 444,
+                "prediction": "Class_4",
+                "isolation_score": -0.0127,
+                "threat_score": 83.5,
+                "risk_level": "Critical",
+                "confidence": 10.4,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)",
+                    "typing_speed_wpm: Low (1.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 30.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 448,
+                "prediction": "Class_2",
+                "isolation_score": -0.0128,
+                "threat_score": 83.6,
+                "risk_level": "Critical",
+                "confidence": 10.5,
+                "reasons": [
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "typing_speed_wpm: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 4.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 103.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 464,
+                "prediction": "Class_5",
+                "isolation_score": -0.0099,
+                "threat_score": 81.8,
+                "risk_level": "Critical",
+                "confidence": 8.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 6.0,
+                "typing_speed_wpm": 88.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 508,
+                "prediction": "Class_2",
+                "isolation_score": -0.0063,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 5.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 52.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 545,
+                "prediction": "Class_4",
+                "isolation_score": -0.0059,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 4.8,
+                "reasons": [
+                    "typing_speed_wpm: High (1.74\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 5.0,
+                "typing_speed_wpm": 120.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 556,
+                "prediction": "Class_4",
+                "isolation_score": -0.0068,
+                "threat_score": 79.8,
+                "risk_level": "High",
+                "confidence": 5.5,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 4.0,
+                "typing_speed_wpm": 76.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 566,
+                "prediction": "Class_5",
+                "isolation_score": -0.0094,
+                "threat_score": 81.5,
+                "risk_level": "Critical",
+                "confidence": 7.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "typing_speed_wpm: High (1.29\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 11.0,
+                "typing_speed_wpm": 107.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 567,
+                "prediction": "Class_4",
+                "isolation_score": -0.012,
+                "threat_score": 83.1,
+                "risk_level": "Critical",
+                "confidence": 9.8,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: High (1.56\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 115.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 620,
+                "prediction": "Class_5",
+                "isolation_score": -0.019,
+                "threat_score": 87.4,
+                "risk_level": "Critical",
+                "confidence": 15.5,
+                "reasons": [
+                    "typing_speed_wpm: High (1.7\u03c3)",
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "login_attempts: High (1.23\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 9.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 119.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 638,
+                "prediction": "Class_4",
+                "isolation_score": -0.0067,
+                "threat_score": 79.8,
+                "risk_level": "High",
+                "confidence": 5.5,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "typing_speed_wpm: High (1.36\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 109.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 657,
+                "prediction": "Class_4",
+                "isolation_score": -0.0139,
+                "threat_score": 84.3,
+                "risk_level": "Critical",
+                "confidence": 11.4,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 32.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 659,
+                "prediction": "Class_3",
+                "isolation_score": -0.0196,
+                "threat_score": 87.8,
+                "risk_level": "Critical",
+                "confidence": 16.0,
+                "reasons": [
+                    "password_length: High (1.67\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "typing_speed_wpm: High (1.42\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 20.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 111.0,
+                "risk_label": 0.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 0.0
+            },
+            {
+                "record_id": 662,
+                "prediction": "Class_5",
+                "isolation_score": -0.0007,
+                "threat_score": 76.1,
+                "risk_level": "High",
+                "confidence": 0.6,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 72.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 675,
+                "prediction": "Class_4",
+                "isolation_score": -0.0156,
+                "threat_score": 85.3,
+                "risk_level": "Critical",
+                "confidence": 12.7,
+                "reasons": [
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 75.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 682,
+                "prediction": "Class_4",
+                "isolation_score": -0.0167,
+                "threat_score": 86.0,
+                "risk_level": "Critical",
+                "confidence": 13.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "typing_speed_wpm: High (1.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 109.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 687,
+                "prediction": "Class_5",
+                "isolation_score": -0.0069,
+                "threat_score": 80.0,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 4.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 12.0,
+                "typing_speed_wpm": 55.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 698,
+                "prediction": "Class_4",
+                "isolation_score": -0.0032,
+                "threat_score": 77.6,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "typing_speed_wpm: Low (1.6\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 8.0,
+                "typing_speed_wpm": 24.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 723,
+                "prediction": "Class_2",
+                "isolation_score": -0.0013,
+                "threat_score": 76.5,
+                "risk_level": "High",
+                "confidence": 1.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.29\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "password_length: Low (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 4.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 5.0,
+                "typing_speed_wpm": 107.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 782,
+                "prediction": "Class_5",
+                "isolation_score": -0.0163,
+                "threat_score": 85.8,
+                "risk_level": "Critical",
+                "confidence": 13.3,
+                "reasons": [
+                    "typing_speed_wpm: Low (1.73\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "risk_label: High (1.15\u03c3)",
+                    "browser_tab_count: High (1.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 5.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 20.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 788,
+                "prediction": "Class_4",
+                "isolation_score": -0.0021,
+                "threat_score": 77.0,
+                "risk_level": "High",
+                "confidence": 1.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: Low (1.6\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 3.0,
+                "typing_speed_wpm": 24.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 847,
+                "prediction": "Class_4",
+                "isolation_score": -0.0017,
+                "threat_score": 76.7,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "browser_tab_count: Low (1.65\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.56\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 1.0,
+                "typing_speed_wpm": 115.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 853,
+                "prediction": "Class_3",
+                "isolation_score": -0.0234,
+                "threat_score": 90.2,
+                "risk_level": "Critical",
+                "confidence": 19.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 49.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 856,
+                "prediction": "Class_5",
+                "isolation_score": -0.0015,
+                "threat_score": 76.6,
+                "risk_level": "High",
+                "confidence": 1.2,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: Low (1.6\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 8.0,
+                "typing_speed_wpm": 24.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 863,
+                "prediction": "Class_5",
+                "isolation_score": -0.0251,
+                "threat_score": 91.2,
+                "risk_level": "Critical",
+                "confidence": 20.5,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.49\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 27.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 929,
+                "prediction": "Class_5",
+                "isolation_score": -0.0192,
+                "threat_score": 87.6,
+                "risk_level": "Critical",
+                "confidence": 15.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.49\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 27.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 931,
+                "prediction": "Class_5",
+                "isolation_score": -0.0012,
+                "threat_score": 76.4,
+                "risk_level": "High",
+                "confidence": 1.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 4.0,
+                "typing_speed_wpm": 97.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 942,
+                "prediction": "Class_3",
+                "isolation_score": -0.0045,
+                "threat_score": 78.5,
+                "risk_level": "High",
+                "confidence": 3.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: Low (1.6\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 10.0,
+                "typing_speed_wpm": 24.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 953,
+                "prediction": "Class_4",
+                "isolation_score": -0.0062,
+                "threat_score": 79.5,
+                "risk_level": "High",
+                "confidence": 5.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 77.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 970,
+                "prediction": "Class_5",
+                "isolation_score": -0.0049,
+                "threat_score": 78.7,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 70.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 972,
+                "prediction": "Class_4",
+                "isolation_score": -0.0183,
+                "threat_score": 87.0,
+                "risk_level": "Critical",
+                "confidence": 14.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: High (1.56\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 4.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 115.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1009,
+                "prediction": "Class_5",
+                "isolation_score": -0.023,
+                "threat_score": 89.9,
+                "risk_level": "Critical",
+                "confidence": 18.8,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "typing_speed_wpm: High (1.46\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 112.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1019,
+                "prediction": "Class_5",
+                "isolation_score": -0.0103,
+                "threat_score": 82.0,
+                "risk_level": "Critical",
+                "confidence": 8.4,
+                "reasons": [
+                    "typing_speed_wpm: Low (1.63\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: Low (1.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 3.0,
+                "typing_speed_wpm": 23.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1034,
+                "prediction": "Class_5",
+                "isolation_score": -0.0049,
+                "threat_score": 78.7,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)",
+                    "password_length: Low (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 12.0,
+                "typing_speed_wpm": 95.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1037,
+                "prediction": "Class_3",
+                "isolation_score": -0.0222,
+                "threat_score": 89.4,
+                "risk_level": "Critical",
+                "confidence": 18.1,
+                "reasons": [
+                    "typing_speed_wpm: High (1.63\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "browser_tab_count: High (1.34\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 14.0,
+                "typing_speed_wpm": 117.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1043,
+                "prediction": "Class_7",
+                "isolation_score": -0.0058,
+                "threat_score": 79.2,
+                "risk_level": "High",
+                "confidence": 4.7,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "typing_speed_wpm: Low (1.42\u03c3)",
+                    "password_length: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 29.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1088,
+                "prediction": "Class_5",
+                "isolation_score": -0.0244,
+                "threat_score": 90.8,
+                "risk_level": "Critical",
+                "confidence": 19.9,
+                "reasons": [
+                    "typing_speed_wpm: High (1.63\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 117.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1089,
+                "prediction": "Class_5",
+                "isolation_score": -0.0026,
+                "threat_score": 77.3,
+                "risk_level": "High",
+                "confidence": 2.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "typing_speed_wpm: Low (1.39\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 30.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1091,
+                "prediction": "Class_2",
+                "isolation_score": -0.008,
+                "threat_score": 80.7,
+                "risk_level": "Critical",
+                "confidence": 6.6,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.39\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 30.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1092,
+                "prediction": "Class_4",
+                "isolation_score": -0.0068,
+                "threat_score": 79.9,
+                "risk_level": "High",
+                "confidence": 5.6,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 46.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1099,
+                "prediction": "Class_3",
+                "isolation_score": -0.0018,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "password_length: High (1.67\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 20.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 85.0,
+                "risk_label": 0.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 0.0
+            },
+            {
+                "record_id": 1122,
+                "prediction": "Class_2",
+                "isolation_score": -0.02,
+                "threat_score": 88.0,
+                "risk_level": "Critical",
+                "confidence": 16.3,
+                "reasons": [
+                    "typing_speed_wpm: Low (1.73\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 12.0,
+                "typing_speed_wpm": 20.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1126,
+                "prediction": "Class_4",
+                "isolation_score": -0.0097,
+                "threat_score": 81.7,
+                "risk_level": "Critical",
+                "confidence": 7.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "typing_speed_wpm: Low (1.53\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 26.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1152,
+                "prediction": "Class_5",
+                "isolation_score": -0.0089,
+                "threat_score": 81.2,
+                "risk_level": "Critical",
+                "confidence": 7.2,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 9.0,
+                "typing_speed_wpm": 61.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1179,
+                "prediction": "Class_5",
+                "isolation_score": -0.0296,
+                "threat_score": 94.0,
+                "risk_level": "Critical",
+                "confidence": 24.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.56\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 25.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1186,
+                "prediction": "Class_5",
+                "isolation_score": -0.0146,
+                "threat_score": 84.7,
+                "risk_level": "Critical",
+                "confidence": 11.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 45.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1198,
+                "prediction": "Class_5",
+                "isolation_score": -0.0185,
+                "threat_score": 87.1,
+                "risk_level": "Critical",
+                "confidence": 15.1,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 13.0,
+                "typing_speed_wpm": 42.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1215,
+                "prediction": "Class_5",
+                "isolation_score": -0.0223,
+                "threat_score": 89.5,
+                "risk_level": "Critical",
+                "confidence": 18.2,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 66.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1244,
+                "prediction": "Class_5",
+                "isolation_score": -0.0057,
+                "threat_score": 79.2,
+                "risk_level": "High",
+                "confidence": 4.6,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.56\u03c3)",
+                    "browser_tab_count: Low (1.19\u03c3)",
+                    "risk_label: High (1.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 3.0,
+                "typing_speed_wpm": 115.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1245,
+                "prediction": "Class_3",
+                "isolation_score": -0.0086,
+                "threat_score": 81.0,
+                "risk_level": "Critical",
+                "confidence": 7.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "typing_speed_wpm: Low (1.28\u03c3)",
+                    "login_attempts: Low (1.25\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 8.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 2.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 33.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1256,
+                "prediction": "Class_7",
+                "isolation_score": -0.0024,
+                "threat_score": 77.2,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "typing_speed_wpm: High (1.6\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "browser_tab_count: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 8.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 2.0,
+                "typing_speed_wpm": 116.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1264,
+                "prediction": "Class_3",
+                "isolation_score": -0.0059,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 4.8,
+                "reasons": [
+                    "typing_speed_wpm: High (1.74\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 10.0,
+                "typing_speed_wpm": 120.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1277,
+                "prediction": "Class_4",
+                "isolation_score": -0.0186,
+                "threat_score": 87.2,
+                "risk_level": "Critical",
+                "confidence": 15.2,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "typing_speed_wpm: High (1.53\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 3.0,
+                "typing_speed_wpm": 114.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1283,
+                "prediction": "Class_5",
+                "isolation_score": -0.0078,
+                "threat_score": 80.5,
+                "risk_level": "Critical",
+                "confidence": 6.3,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "browser_tab_count: High (1.57\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "risk_label: High (1.15\u03c3)",
+                    "timezone_offset_hours: Low (1.06\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 9.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 15.0,
+                "typing_speed_wpm": 99.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1292,
+                "prediction": "Class_5",
+                "isolation_score": -0.0109,
+                "threat_score": 82.4,
+                "risk_level": "Critical",
+                "confidence": 8.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: Low (1.47\u03c3)",
+                    "password_length: Low (1.35\u03c3)",
+                    "browser_tab_count: High (1.34\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 7.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 14.0,
+                "typing_speed_wpm": 101.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1344,
+                "prediction": "Class_4",
+                "isolation_score": -0.0199,
+                "threat_score": 88.0,
+                "risk_level": "Critical",
+                "confidence": 16.2,
+                "reasons": [
+                    "typing_speed_wpm: Low (1.63\u03c3)",
+                    "short_password_flag: High (1.62\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "login_attempts: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 10.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 11.0,
+                "typing_speed_wpm": 23.0,
+                "risk_label": 1.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1350,
+                "prediction": "Class_4",
+                "isolation_score": -0.0011,
+                "threat_score": 76.4,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "browser_tab_count: High (1.34\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)",
+                    "typing_speed_wpm: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 0.0,
+                "login_attempts": 3.0,
+                "was_capslock_on": 0.0,
+                "browser_tab_count": 14.0,
+                "typing_speed_wpm": 104.0,
+                "risk_label": 1.0,
+                "uses_special_char": 0.0,
+                "capslock_on_flag": 0.0,
+                "short_password_flag": 1.0
+            },
+            {
+                "record_id": 1371,
+                "prediction": "Class_3",
+                "isolation_score": -0.0072,
+                "threat_score": 80.2,
+                "risk_level": "Critical",
+                "confidence": 5.9,
+                "reasons": [
+                    "short_password_flag: High (1.62\u03c3)",
+                    "login_attempts: Low (1.61\u03c3)",
+                    "timezone_offset_hours: High (1.59\u03c3)",
+                    "password_length: Low (1.59\u03c3)",
+                    "many_login_attempts_flag: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "password_length": 6.0,
+                "used_special_characters": 1.0,
+                "login_attempts": 1.0,
+                "was_capslock_on": 1.0,
+                "browser_tab_count": 4.0,
+                "typing_speed_wpm": 103.0,
+                "risk_label": 0.0,
+                "uses_special_char": 1.0,
+                "capslock_on_flag": 1.0,
+                "short_password_flag": 1.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

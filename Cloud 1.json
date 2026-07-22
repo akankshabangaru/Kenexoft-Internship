@@ -1,0 +1,550 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.2,
+            "Precision": 0.18333333333333332,
+            "Recall": 0.2,
+            "Weighted_F1": 0.17333333333333334,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.6308107376098633,
+            "Prediction_Time": 0.011793375015258789,
+            "Reason": "Scope for improvement. Very fast training. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.15,
+            "Precision": 0.14166666666666666,
+            "Recall": 0.15,
+            "Weighted_F1": 0.14,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.4965648651123047,
+            "Prediction_Time": 0.05582380294799805,
+            "Reason": "Scope for improvement. Very fast training. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.2,
+            "Precision": 0.10333333333333332,
+            "Recall": 0.2,
+            "Weighted_F1": 0.12333333333333334,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3009631633758545,
+            "Prediction_Time": 0.033669233322143555,
+            "Reason": "Scope for improvement. Very fast training. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.1,
+            "Precision": 0.125,
+            "Recall": 0.1,
+            "Weighted_F1": 0.1,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.004175662994384766,
+            "Prediction_Time": 0.0015566349029541016,
+            "Reason": "Scope for improvement. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.1,
+            "Precision": 0.125,
+            "Recall": 0.1,
+            "Weighted_F1": 0.1,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.784538745880127,
+            "Prediction_Time": 0.06948494911193848,
+            "Reason": "Scope for improvement. Very fast training. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.1,
+            "Precision": 0.075,
+            "Recall": 0.1,
+            "Weighted_F1": 0.08333333333333333,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.3558785915374756,
+            "Prediction_Time": 0.07550787925720215,
+            "Reason": "Scope for improvement. Very fast training. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.1,
+            "Precision": 0.05833333333333333,
+            "Recall": 0.1,
+            "Weighted_F1": 0.07333333333333333,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.38889527320861816,
+            "Prediction_Time": 0.015342473983764648,
+            "Reason": "Scope for improvement. Very fast training. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.1,
+            "Precision": 0.05333333333333333,
+            "Recall": 0.1,
+            "Weighted_F1": 0.06857142857142857,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.24037432670593262,
+            "Prediction_Time": 0.045228004455566406,
+            "Reason": "Scope for improvement. Very fast training. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.1,
+            "Precision": 0.05,
+            "Recall": 0.1,
+            "Weighted_F1": 0.065,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.860358476638794,
+            "Prediction_Time": 0.0660545825958252,
+            "Reason": "Scope for improvement. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.05,
+            "Precision": 0.05,
+            "Recall": 0.05,
+            "Weighted_F1": 0.05,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.023335933685302734,
+            "Prediction_Time": 0.004172086715698242,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.05,
+            "Precision": 0.03333333333333333,
+            "Recall": 0.05,
+            "Weighted_F1": 0.04,
+            "ROC_AUC": NaN,
+            "Training_Time": 7.339562177658081,
+            "Prediction_Time": 0.034200429916381836,
+            "Reason": "Scope for improvement. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 0.05,
+            "Precision": 0.01,
+            "Recall": 0.05,
+            "Weighted_F1": 0.016666666666666666,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.420018196105957,
+            "Prediction_Time": 0.002607583999633789,
+            "Reason": "Scope for improvement. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.0,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "Weighted_F1": 0.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.013709306716918945,
+            "Prediction_Time": 0.003300189971923828,
+            "Reason": "Scope for improvement. Very fast training. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Random Forest",
+                "Decision Tree"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "HistGradientBoosting",
+                "Random Forest",
+                "Decision Tree"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "HistGradientBoosting",
+    "best_ensemble_model": "AdaBoost",
+    "final_winner": "HistGradientBoosting",
+    "winner_type": "Individual Model",
+    "label_map": {},
+    "label_map_inv": {},
+    "target_column": "notes",
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "baseline",
+            "display": "baseline"
+        },
+        {
+            "encoded": 1,
+            "raw": "batch normalization experiment",
+            "display": "batch normalization experiment"
+        },
+        {
+            "encoded": 2,
+            "raw": "data augmentation",
+            "display": "data augmentation"
+        },
+        {
+            "encoded": 3,
+            "raw": "feature scaling applied",
+            "display": "feature scaling applied"
+        },
+        {
+            "encoded": 4,
+            "raw": "loss function experiment",
+            "display": "loss function experiment"
+        },
+        {
+            "encoded": 5,
+            "raw": "optimizer comparison",
+            "display": "optimizer comparison"
+        },
+        {
+            "encoded": 6,
+            "raw": "regularization test",
+            "display": "regularization test"
+        },
+        {
+            "encoded": 7,
+            "raw": "transfer learning",
+            "display": "transfer learning"
+        },
+        {
+            "encoded": 8,
+            "raw": "tuned hyperparameters",
+            "display": "tuned hyperparameters"
+        },
+        {
+            "encoded": 9,
+            "raw": "with dropout",
+            "display": "with dropout"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "dataset_version",
+            "learning_rate",
+            "batch_size",
+            "epochs",
+            "accuracy",
+            "precision",
+            "recall",
+            "f1_score",
+            "training_time_minutes"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 100,
+            "anomalies": 5,
+            "normal": 95,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "baseline",
+        "risk_breakdown": {
+            "Critical": 5,
+            "High": 0,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.03639957087465029,
+            "isolation_score_max": 0.12157387294943595,
+            "isolation_score_mean": 0.05074690497202517,
+            "threat_score_mean": 90.17600000000002,
+            "confidence_mean": 17.176
+        },
+        "top_features": [
+            {
+                "feature": "learning_rate",
+                "contribution_pct": 13.4
+            },
+            {
+                "feature": "precision",
+                "contribution_pct": 13.1
+            },
+            {
+                "feature": "f1_score",
+                "contribution_pct": 13.0
+            },
+            {
+                "feature": "recall",
+                "contribution_pct": 12.7
+            },
+            {
+                "feature": "accuracy",
+                "contribution_pct": 12.7
+            },
+            {
+                "feature": "epochs",
+                "contribution_pct": 9.4
+            },
+            {
+                "feature": "dataset_version",
+                "contribution_pct": 9.2
+            },
+            {
+                "feature": "training_time_minutes",
+                "contribution_pct": 9.1
+            },
+            {
+                "feature": "batch_size",
+                "contribution_pct": 7.5
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "baseline",
+                "anomalies": 1,
+                "total": 11,
+                "pct": 9.09
+            },
+            {
+                "attack_class": "batch normalization experiment",
+                "anomalies": 1,
+                "total": 11,
+                "pct": 9.09
+            },
+            {
+                "attack_class": "data augmentation",
+                "anomalies": 0,
+                "total": 5,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "feature scaling applied",
+                "anomalies": 0,
+                "total": 11,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "loss function experiment",
+                "anomalies": 1,
+                "total": 10,
+                "pct": 10.0
+            },
+            {
+                "attack_class": "optimizer comparison",
+                "anomalies": 0,
+                "total": 10,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "regularization test",
+                "anomalies": 1,
+                "total": 12,
+                "pct": 8.33
+            },
+            {
+                "attack_class": "transfer learning",
+                "anomalies": 0,
+                "total": 8,
+                "pct": 0.0
+            },
+            {
+                "attack_class": "tuned hyperparameters",
+                "anomalies": 1,
+                "total": 13,
+                "pct": 7.69
+            },
+            {
+                "attack_class": "with dropout",
+                "anomalies": 0,
+                "total": 9,
+                "pct": 0.0
+            }
+        ],
+        "records": [
+            {
+                "record_id": 13,
+                "prediction": "baseline",
+                "isolation_score": -0.0053,
+                "threat_score": 80.3,
+                "risk_level": "Critical",
+                "confidence": 4.3,
+                "reasons": [
+                    "learning_rate: High (2.13\u03c3)",
+                    "recall: High (1.61\u03c3)",
+                    "f1_score: High (1.52\u03c3)",
+                    "precision: High (1.41\u03c3)",
+                    "accuracy: High (1.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "dataset_version": 1.0,
+                "learning_rate": 0.038,
+                "batch_size": 128.0,
+                "epochs": 50.0,
+                "accuracy": 0.9385,
+                "precision": 0.9483,
+                "recall": 0.9807,
+                "f1_score": 0.9642,
+                "training_time_minutes": 877.0
+            },
+            {
+                "record_id": 51,
+                "prediction": "loss function experiment",
+                "isolation_score": -0.0209,
+                "threat_score": 90.2,
+                "risk_level": "Critical",
+                "confidence": 17.2,
+                "reasons": [
+                    "precision: Low (1.88\u03c3)",
+                    "f1_score: Low (1.69\u03c3)",
+                    "accuracy: Low (1.67\u03c3)",
+                    "epochs: Low (1.65\u03c3)",
+                    "training_time_minutes: Low (1.59\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "dataset_version": 2.0,
+                "learning_rate": 0.0027,
+                "batch_size": 32.0,
+                "epochs": 8.0,
+                "accuracy": 0.5045,
+                "precision": 0.4646,
+                "recall": 0.5209,
+                "f1_score": 0.4911,
+                "training_time_minutes": 104.0
+            },
+            {
+                "record_id": 60,
+                "prediction": "tuned hyperparameters",
+                "isolation_score": -0.0151,
+                "threat_score": 86.5,
+                "risk_level": "Critical",
+                "confidence": 12.5,
+                "reasons": [
+                    "learning_rate: High (2.13\u03c3)",
+                    "precision: High (1.76\u03c3)",
+                    "f1_score: High (1.61\u03c3)",
+                    "accuracy: High (1.59\u03c3)",
+                    "epochs: High (1.49\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "dataset_version": 2.0,
+                "learning_rate": 0.038,
+                "batch_size": 128.0,
+                "epochs": 93.0,
+                "accuracy": 0.9674,
+                "precision": 1.0,
+                "recall": 0.9544,
+                "f1_score": 0.9767,
+                "training_time_minutes": 322.0
+            },
+            {
+                "record_id": 66,
+                "prediction": "batch normalization experiment",
+                "isolation_score": -0.0364,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 29.9,
+                "reasons": [
+                    "batch_size: High (1.95\u03c3)",
+                    "learning_rate: High (1.71\u03c3)",
+                    "training_time_minutes: Low (1.66\u03c3)",
+                    "dataset_version: High (1.55\u03c3)",
+                    "epochs: High (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "dataset_version": 4.2,
+                "learning_rate": 0.0323,
+                "batch_size": 256.0,
+                "epochs": 89.0,
+                "accuracy": 0.863,
+                "precision": 0.8827,
+                "recall": 0.8832,
+                "f1_score": 0.8829,
+                "training_time_minutes": 65.0
+            },
+            {
+                "record_id": 94,
+                "prediction": "regularization test",
+                "isolation_score": -0.0267,
+                "threat_score": 93.9,
+                "risk_level": "Critical",
+                "confidence": 22.0,
+                "reasons": [
+                    "recall: Low (1.68\u03c3)",
+                    "accuracy: Low (1.62\u03c3)",
+                    "dataset_version: High (1.55\u03c3)",
+                    "f1_score: Low (1.53\u03c3)",
+                    "precision: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "dataset_version": 4.2,
+                "learning_rate": 0.024,
+                "batch_size": 32.0,
+                "epochs": 71.0,
+                "accuracy": 0.5114,
+                "precision": 0.5428,
+                "recall": 0.4896,
+                "f1_score": 0.5148,
+                "training_time_minutes": 789.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "RandomOverSampler",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}

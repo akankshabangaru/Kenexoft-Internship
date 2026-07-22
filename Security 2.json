@@ -1,0 +1,3354 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.03446793556213379,
+            "Prediction_Time": 0.005013704299926758,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 5.555013418197632,
+            "Prediction_Time": 0.007445335388183594,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.9522252082824707,
+            "Prediction_Time": 0.047339439392089844,
+            "Reason": "Excellent separation. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.6942458152771,
+            "Prediction_Time": 0.03688359260559082,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.400280475616455,
+            "Prediction_Time": 0.040283203125,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 42.338279247283936,
+            "Prediction_Time": 0.2007753849029541,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 7.988611936569214,
+            "Prediction_Time": 0.04260540008544922,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.9877312183380127,
+            "Prediction_Time": 0.14798259735107422,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.9789473684210527,
+            "Precision": 0.9790300441654124,
+            "Recall": 0.9789473684210527,
+            "Weighted_F1": 0.9788716155582301,
+            "ROC_AUC": NaN,
+            "Training_Time": 1.7748265266418457,
+            "Prediction_Time": 0.09389948844909668,
+            "Reason": "Excellent separation. Heavier computation. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.9605263157894737,
+            "Precision": 0.961634886626574,
+            "Recall": 0.9605263157894737,
+            "Weighted_F1": 0.9606570788185951,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.7916858196258545,
+            "Prediction_Time": 0.13628911972045898,
+            "Reason": "Excellent separation. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.5684210526315789,
+            "Precision": 0.5653538957445929,
+            "Recall": 0.5684210526315789,
+            "Weighted_F1": 0.5664247756109582,
+            "ROC_AUC": NaN,
+            "Training_Time": 0.8002195358276367,
+            "Prediction_Time": 0.03348898887634277,
+            "Reason": "Scope for improvement. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.5710526315789474,
+            "Precision": 0.40380295250320924,
+            "Recall": 0.5710526315789474,
+            "Weighted_F1": 0.4516462388848834,
+            "ROC_AUC": NaN,
+            "Training_Time": 2.5840609073638916,
+            "Prediction_Time": 0.087860107421875,
+            "Reason": "Scope for improvement. Heavier computation. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.21052631578947367,
+            "Precision": 0.21460517181701058,
+            "Recall": 0.21052631578947367,
+            "Weighted_F1": 0.2115484393312839,
+            "ROC_AUC": NaN,
+            "Training_Time": 4.2450621128082275,
+            "Prediction_Time": 0.21226930618286133,
+            "Reason": "Scope for improvement. Heavier computation. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Decision Tree",
+                "XGBoost",
+                "Gradient Boosting"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Decision Tree",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Hard Voting",
+    "winner_type": "Ensemble Model",
+    "label_map": {
+        "204800": "Class_204800",
+        "409600": "Class_409600",
+        "614400": "Class_614400",
+        "819200": "Class_819200",
+        "1024000": "Class_1024000",
+        "1228800": "Class_1228800",
+        "1433600": "Class_1433600"
+    },
+    "label_map_inv": {
+        "Class_204800": "204800",
+        "Class_409600": "409600",
+        "Class_614400": "614400",
+        "Class_819200": "819200",
+        "Class_1024000": "1024000",
+        "Class_1228800": "1228800",
+        "Class_1433600": "1433600"
+    },
+    "target_column": "Total_Blocks",
+    "target_column_was_auto_binned": false,
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "204800.0",
+            "display": "Class_204800"
+        },
+        {
+            "encoded": 1,
+            "raw": "409600.0",
+            "display": "Class_409600"
+        },
+        {
+            "encoded": 2,
+            "raw": "614400.0",
+            "display": "Class_614400"
+        },
+        {
+            "encoded": 3,
+            "raw": "819200.0",
+            "display": "Class_819200"
+        },
+        {
+            "encoded": 4,
+            "raw": "1024000.0",
+            "display": "Class_1024000"
+        },
+        {
+            "encoded": 5,
+            "raw": "1228800.0",
+            "display": "Class_1228800"
+        },
+        {
+            "encoded": 6,
+            "raw": "1433600.0",
+            "display": "Class_1433600"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "Record_ID",
+            "User_ID",
+            "Transaction_Amount",
+            "Device_ID",
+            "CPU_Usage",
+            "Memory_Usage",
+            "Request_Latency",
+            "Encryption_Flag",
+            "Hash_Mismatch",
+            "Timestamp_Anomaly",
+            "Role_Mismatch",
+            "Duplicate_Log",
+            "Modification_Frequency",
+            "Integrity_Status",
+            "File_Size_MB"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 1900,
+            "anomalies": 95,
+            "normal": 1805,
+            "anomaly_rate_pct": 5.0
+        },
+        "top_attack": "Class_204800",
+        "risk_breakdown": {
+            "Critical": 20,
+            "High": 75,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.06844143807983472,
+            "isolation_score_max": 0.13256966554854704,
+            "isolation_score_mean": 0.06937358554167444,
+            "threat_score_mean": 74.2698947368421,
+            "confidence_mean": 12.613263157894739
+        },
+        "top_features": [
+            {
+                "feature": "Timestamp_Anomaly",
+                "contribution_pct": 15.6
+            },
+            {
+                "feature": "Role_Mismatch",
+                "contribution_pct": 13.8
+            },
+            {
+                "feature": "Duplicate_Log",
+                "contribution_pct": 13.1
+            },
+            {
+                "feature": "Hash_Mismatch",
+                "contribution_pct": 9.1
+            },
+            {
+                "feature": "User_ID",
+                "contribution_pct": 8.4
+            },
+            {
+                "feature": "Modification_Frequency",
+                "contribution_pct": 8.2
+            },
+            {
+                "feature": "CPU_Usage",
+                "contribution_pct": 8.0
+            },
+            {
+                "feature": "Encryption_Flag",
+                "contribution_pct": 8.0
+            },
+            {
+                "feature": "Integrity_Status",
+                "contribution_pct": 7.9
+            },
+            {
+                "feature": "Memory_Usage",
+                "contribution_pct": 7.8
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Class_1024000",
+                "anomalies": 10,
+                "total": 271,
+                "pct": 3.69
+            },
+            {
+                "attack_class": "Class_1228800",
+                "anomalies": 14,
+                "total": 271,
+                "pct": 5.17
+            },
+            {
+                "attack_class": "Class_1433600",
+                "anomalies": 18,
+                "total": 271,
+                "pct": 6.64
+            },
+            {
+                "attack_class": "Class_204800",
+                "anomalies": 21,
+                "total": 272,
+                "pct": 7.72
+            },
+            {
+                "attack_class": "Class_409600",
+                "anomalies": 8,
+                "total": 272,
+                "pct": 2.94
+            },
+            {
+                "attack_class": "Class_614400",
+                "anomalies": 12,
+                "total": 272,
+                "pct": 4.41
+            },
+            {
+                "attack_class": "Class_819200",
+                "anomalies": 12,
+                "total": 271,
+                "pct": 4.43
+            }
+        ],
+        "records": [
+            {
+                "record_id": 13,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0145,
+                "threat_score": 73.1,
+                "risk_level": "High",
+                "confidence": 10.9,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Record_ID: Low (1.71\u03c3)",
+                    "Memory_Usage: Low (1.58\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Transaction_Amount: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 14.0,
+                "User_ID": 5635.0,
+                "Transaction_Amount": 5015.5,
+                "Device_ID": 433.0,
+                "CPU_Usage": 76.0267,
+                "Memory_Usage": 13.8355,
+                "Request_Latency": 150.0877,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 27,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0305,
+                "threat_score": 81.1,
+                "risk_level": "Critical",
+                "confidence": 23.0,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Record_ID: Low (1.68\u03c3)",
+                    "Memory_Usage: Low (1.55\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 28.0,
+                "User_ID": 9172.0,
+                "Transaction_Amount": 17903.65,
+                "Device_ID": 232.0,
+                "CPU_Usage": 56.3576,
+                "Memory_Usage": 14.5632,
+                "Request_Latency": 218.605,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 37,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0282,
+                "threat_score": 80.0,
+                "risk_level": "High",
+                "confidence": 21.2,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Record_ID: Low (1.66\u03c3)",
+                    "User_ID: Low (1.46\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "CPU_Usage: Low (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 38.0,
+                "User_ID": 1694.0,
+                "Transaction_Amount": 5251.84,
+                "Device_ID": 373.0,
+                "CPU_Usage": 13.0438,
+                "Memory_Usage": 54.7625,
+                "Request_Latency": 392.6585,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 41,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0076,
+                "threat_score": 69.7,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: High (1.68\u03c3)",
+                    "Record_ID: Low (1.66\u03c3)",
+                    "User_ID: Low (1.57\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 42.0,
+                "User_ID": 1400.0,
+                "Transaction_Amount": 49190.33,
+                "Device_ID": 217.0,
+                "CPU_Usage": 27.7309,
+                "Memory_Usage": 48.7628,
+                "Request_Latency": 184.4595,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 62,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0684,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 51.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Record_ID: Low (1.62\u03c3)",
+                    "Transaction_Amount: Low (1.53\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 63.0,
+                "User_ID": 5000.0,
+                "Transaction_Amount": 3418.42,
+                "Device_ID": 526.0,
+                "CPU_Usage": 13.2992,
+                "Memory_Usage": 66.8179,
+                "Request_Latency": 448.2679,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 89,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0312,
+                "threat_score": 81.5,
+                "risk_level": "Critical",
+                "confidence": 23.5,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Record_ID: Low (1.57\u03c3)",
+                    "Device_ID: Low (1.55\u03c3)",
+                    "Transaction_Amount: Low (1.48\u03c3)",
+                    "Request_Latency: Low (1.37\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 90.0,
+                "User_ID": 2052.0,
+                "Transaction_Amount": 4109.36,
+                "Device_ID": 144.0,
+                "CPU_Usage": 26.8406,
+                "Memory_Usage": 80.0047,
+                "Request_Latency": 54.5406,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 110,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0082,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Transaction_Amount: High (1.71\u03c3)",
+                    "Memory_Usage: High (1.59\u03c3)",
+                    "Record_ID: Low (1.53\u03c3)",
+                    "User_ID: High (1.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 111.0,
+                "User_ID": 8989.0,
+                "Transaction_Amount": 49544.34,
+                "Device_ID": 352.0,
+                "CPU_Usage": 73.2524,
+                "Memory_Usage": 87.5613,
+                "Request_Latency": 230.8204,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 111,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0519,
+                "threat_score": 91.8,
+                "risk_level": "Critical",
+                "confidence": 39.1,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Request_Latency: Low (1.67\u03c3)",
+                    "Record_ID: Low (1.53\u03c3)",
+                    "User_ID: Low (1.52\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 112.0,
+                "User_ID": 1535.0,
+                "Transaction_Amount": 36128.55,
+                "Device_ID": 613.0,
+                "CPU_Usage": 38.3918,
+                "Memory_Usage": 78.3973,
+                "Request_Latency": 12.3538,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 117,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0418,
+                "threat_score": 86.8,
+                "risk_level": "Critical",
+                "confidence": 31.5,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: High (1.65\u03c3)",
+                    "Device_ID: High (1.62\u03c3)",
+                    "Record_ID: Low (1.52\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 118.0,
+                "User_ID": 3455.0,
+                "Transaction_Amount": 48671.95,
+                "Device_ID": 972.0,
+                "CPU_Usage": 53.3844,
+                "Memory_Usage": 44.8776,
+                "Request_Latency": 233.747,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 125,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0365,
+                "threat_score": 84.1,
+                "risk_level": "Critical",
+                "confidence": 27.5,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Record_ID: Low (1.5\u03c3)",
+                    "CPU_Usage: Low (1.5\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 126.0,
+                "User_ID": 1805.0,
+                "Transaction_Amount": 36498.77,
+                "Device_ID": 653.0,
+                "CPU_Usage": 10.7665,
+                "Memory_Usage": 81.8832,
+                "Request_Latency": 289.3883,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 147,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0342,
+                "threat_score": 83.0,
+                "risk_level": "Critical",
+                "confidence": 25.8,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: Low (1.76\u03c3)",
+                    "CPU_Usage: High (1.7\u03c3)",
+                    "Memory_Usage: High (1.67\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 148.0,
+                "User_ID": 2764.0,
+                "Transaction_Amount": 144.4,
+                "Device_ID": 450.0,
+                "CPU_Usage": 94.9184,
+                "Memory_Usage": 89.3296,
+                "Request_Latency": 363.6017,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 154,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0017,
+                "threat_score": 66.8,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Transaction_Amount: High (1.46\u03c3)",
+                    "Record_ID: Low (1.45\u03c3)",
+                    "CPU_Usage: High (1.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 155.0,
+                "User_ID": 5470.0,
+                "Transaction_Amount": 45988.24,
+                "Device_ID": 340.0,
+                "CPU_Usage": 80.0749,
+                "Memory_Usage": 41.7291,
+                "Request_Latency": 203.0067,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 156,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0036,
+                "threat_score": 67.7,
+                "risk_level": "High",
+                "confidence": 2.7,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: High (1.67\u03c3)",
+                    "Record_ID: Low (1.45\u03c3)",
+                    "Request_Latency: Low (1.07\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 157.0,
+                "User_ID": 9866.0,
+                "Transaction_Amount": 14089.1,
+                "Device_ID": 351.0,
+                "CPU_Usage": 75.1688,
+                "Memory_Usage": 42.0153,
+                "Request_Latency": 97.1262,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 175,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0173,
+                "threat_score": 74.5,
+                "risk_level": "High",
+                "confidence": 13.0,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Record_ID: Low (1.41\u03c3)",
+                    "Device_ID: High (1.38\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 176.0,
+                "User_ID": 6161.0,
+                "Transaction_Amount": 9116.78,
+                "Device_ID": 909.0,
+                "CPU_Usage": 84.289,
+                "Memory_Usage": 59.0338,
+                "Request_Latency": 426.37,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 180,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0007,
+                "threat_score": 66.3,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Device_ID: Low (1.62\u03c3)",
+                    "Request_Latency: High (1.56\u03c3)",
+                    "CPU_Usage: Low (1.41\u03c3)",
+                    "Record_ID: Low (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 181.0,
+                "User_ID": 5569.0,
+                "Transaction_Amount": 39744.14,
+                "Device_ID": 125.0,
+                "CPU_Usage": 13.1105,
+                "Memory_Usage": 49.7826,
+                "Request_Latency": 473.6836,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 195,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0077,
+                "threat_score": 69.8,
+                "risk_level": "High",
+                "confidence": 5.8,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Request_Latency: Low (1.66\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Memory_Usage: High (1.39\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 196.0,
+                "User_ID": 3842.0,
+                "Transaction_Amount": 33249.38,
+                "Device_ID": 339.0,
+                "CPU_Usage": 18.1316,
+                "Memory_Usage": 82.854,
+                "Request_Latency": 12.677,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 293,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0184,
+                "threat_score": 75.1,
+                "risk_level": "High",
+                "confidence": 13.8,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Request_Latency: High (1.67\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Memory_Usage: High (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 294.0,
+                "User_ID": 8973.0,
+                "Transaction_Amount": 14038.23,
+                "Device_ID": 284.0,
+                "CPU_Usage": 22.2983,
+                "Memory_Usage": 81.9094,
+                "Request_Latency": 489.6606,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 297,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0161,
+                "threat_score": 73.9,
+                "risk_level": "High",
+                "confidence": 12.1,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: High (1.48\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: Low (1.44\u03c3)",
+                    "Transaction_Amount: Low (1.38\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 298.0,
+                "User_ID": 9373.0,
+                "Transaction_Amount": 5619.07,
+                "Device_ID": 677.0,
+                "CPU_Usage": 80.3185,
+                "Memory_Usage": 68.7919,
+                "Request_Latency": 44.8717,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 313,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0536,
+                "threat_score": 92.6,
+                "risk_level": "Critical",
+                "confidence": 40.4,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "User_ID: High (1.7\u03c3)",
+                    "CPU_Usage: Low (1.63\u03c3)",
+                    "Record_ID: Low (1.16\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 314.0,
+                "User_ID": 9963.0,
+                "Transaction_Amount": 33539.91,
+                "Device_ID": 261.0,
+                "CPU_Usage": 7.5132,
+                "Memory_Usage": 23.9258,
+                "Request_Latency": 257.9539,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 333,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0071,
+                "threat_score": 69.5,
+                "risk_level": "High",
+                "confidence": 5.3,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "CPU_Usage: Low (1.68\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Transaction_Amount: High (1.3\u03c3)",
+                    "Record_ID: Low (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 334.0,
+                "User_ID": 8209.0,
+                "Transaction_Amount": 43722.52,
+                "Device_ID": 751.0,
+                "CPU_Usage": 6.0792,
+                "Memory_Usage": 65.8463,
+                "Request_Latency": 396.4112,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 350,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0156,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 11.8,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Memory_Usage: High (1.68\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Transaction_Amount: Low (1.21\u03c3)",
+                    "Record_ID: Low (1.09\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 351.0,
+                "User_ID": 3184.0,
+                "Transaction_Amount": 8072.09,
+                "Device_ID": 766.0,
+                "CPU_Usage": 36.999,
+                "Memory_Usage": 89.6625,
+                "Request_Latency": 324.0834,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 352,
+                "prediction": "Class_614400",
+                "isolation_score": -0.011,
+                "threat_score": 71.4,
+                "risk_level": "High",
+                "confidence": 8.3,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Device_ID: Low (1.51\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: High (1.4\u03c3)",
+                    "CPU_Usage: Low (1.2\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 353.0,
+                "User_ID": 5567.0,
+                "Transaction_Amount": 41912.58,
+                "Device_ID": 154.0,
+                "CPU_Usage": 18.5973,
+                "Memory_Usage": 33.7755,
+                "Request_Latency": 451.2626,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 356,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0313,
+                "threat_score": 81.5,
+                "risk_level": "Critical",
+                "confidence": 23.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Request_Latency: High (1.29\u03c3)",
+                    "Record_ID: Low (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 357.0,
+                "User_ID": 7638.0,
+                "Transaction_Amount": 25871.4,
+                "Device_ID": 568.0,
+                "CPU_Usage": 45.8962,
+                "Memory_Usage": 30.6932,
+                "Request_Latency": 435.8117,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 381,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0113,
+                "threat_score": 71.6,
+                "risk_level": "High",
+                "confidence": 8.5,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: Low (1.51\u03c3)",
+                    "Memory_Usage: High (1.46\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "CPU_Usage: High (1.31\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 382.0,
+                "User_ID": 1550.0,
+                "Transaction_Amount": 13898.98,
+                "Device_ID": 232.0,
+                "CPU_Usage": 84.6391,
+                "Memory_Usage": 84.5656,
+                "Request_Latency": 123.9025,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 395,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0053,
+                "threat_score": 68.6,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Device_ID: Low (1.66\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Memory_Usage: High (1.26\u03c3)",
+                    "User_ID: Low (1.23\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 396.0,
+                "User_ID": 2296.0,
+                "Transaction_Amount": 9174.94,
+                "Device_ID": 114.0,
+                "CPU_Usage": 82.0947,
+                "Memory_Usage": 79.951,
+                "Request_Latency": 92.4393,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 402,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0151,
+                "threat_score": 73.4,
+                "risk_level": "High",
+                "confidence": 11.4,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: High (1.52\u03c3)",
+                    "CPU_Usage: Low (1.37\u03c3)",
+                    "Memory_Usage: Low (1.26\u03c3)",
+                    "Record_ID: Low (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 403.0,
+                "User_ID": 9490.0,
+                "Transaction_Amount": 12502.5,
+                "Device_ID": 327.0,
+                "CPU_Usage": 14.2824,
+                "Memory_Usage": 21.3174,
+                "Request_Latency": 269.895,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 440,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.003,
+                "threat_score": 67.4,
+                "risk_level": "High",
+                "confidence": 2.3,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "User_ID: High (1.36\u03c3)",
+                    "Device_ID: Low (1.33\u03c3)",
+                    "Transaction_Amount: Low (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 441.0,
+                "User_ID": 9069.0,
+                "Transaction_Amount": 9262.21,
+                "Device_ID": 200.0,
+                "CPU_Usage": 52.2451,
+                "Memory_Usage": 53.465,
+                "Request_Latency": 313.8151,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 443,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0034,
+                "threat_score": 67.7,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: High (1.73\u03c3)",
+                    "Device_ID: High (1.64\u03c3)",
+                    "Request_Latency: High (1.34\u03c3)",
+                    "Memory_Usage: Low (1.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 444.0,
+                "User_ID": 8767.0,
+                "Transaction_Amount": 49807.7,
+                "Device_ID": 975.0,
+                "CPU_Usage": 49.4531,
+                "Memory_Usage": 21.4101,
+                "Request_Latency": 442.666,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 472,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0012,
+                "threat_score": 66.5,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Device_ID: Low (1.69\u03c3)",
+                    "Memory_Usage: High (1.58\u03c3)",
+                    "User_ID: High (1.1\u03c3)",
+                    "Request_Latency: High (1.04\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 473.0,
+                "User_ID": 8387.0,
+                "Transaction_Amount": 29429.85,
+                "Device_ID": 106.0,
+                "CPU_Usage": 60.4677,
+                "Memory_Usage": 87.3138,
+                "Request_Latency": 399.2587,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 476,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0039,
+                "threat_score": 67.9,
+                "risk_level": "High",
+                "confidence": 3.0,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "User_ID: High (1.33\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 477.0,
+                "User_ID": 8978.0,
+                "Transaction_Amount": 22437.64,
+                "Device_ID": 318.0,
+                "CPU_Usage": 63.7354,
+                "Memory_Usage": 34.6021,
+                "Request_Latency": 156.6757,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 489,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.02,
+                "threat_score": 75.9,
+                "risk_level": "High",
+                "confidence": 15.1,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "CPU_Usage: Low (1.59\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "User_ID: Low (1.43\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 490.0,
+                "User_ID": 1762.0,
+                "Transaction_Amount": 11521.1,
+                "Device_ID": 284.0,
+                "CPU_Usage": 8.5177,
+                "Memory_Usage": 62.6672,
+                "Request_Latency": 286.0076,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 501,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0022,
+                "threat_score": 67.0,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: Low (1.52\u03c3)",
+                    "Memory_Usage: High (1.42\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Request_Latency: High (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 502.0,
+                "User_ID": 1516.0,
+                "Transaction_Amount": 35236.57,
+                "Device_ID": 301.0,
+                "CPU_Usage": 25.3663,
+                "Memory_Usage": 83.662,
+                "Request_Latency": 417.6644,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 504,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0075,
+                "threat_score": 69.7,
+                "risk_level": "High",
+                "confidence": 5.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "CPU_Usage: High (1.38\u03c3)",
+                    "Memory_Usage: High (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 505.0,
+                "User_ID": 2321.0,
+                "Transaction_Amount": 28450.45,
+                "Device_ID": 771.0,
+                "CPU_Usage": 86.4876,
+                "Memory_Usage": 81.9836,
+                "Request_Latency": 156.959,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 507,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0026,
+                "threat_score": 67.2,
+                "risk_level": "High",
+                "confidence": 1.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Device_ID: High (1.55\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "User_ID: High (1.34\u03c3)",
+                    "Request_Latency: High (1.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 508.0,
+                "User_ID": 9019.0,
+                "Transaction_Amount": 31275.7,
+                "Device_ID": 953.0,
+                "CPU_Usage": 68.5131,
+                "Memory_Usage": 48.8613,
+                "Request_Latency": 441.8194,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 509,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0014,
+                "threat_score": 66.7,
+                "risk_level": "High",
+                "confidence": 1.1,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "CPU_Usage: Low (1.66\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: High (1.4\u03c3)",
+                    "File_Size_MB: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 510.0,
+                "User_ID": 7378.0,
+                "Transaction_Amount": 24836.51,
+                "Device_ID": 393.0,
+                "CPU_Usage": 6.6075,
+                "Memory_Usage": 71.7563,
+                "Request_Latency": 451.7448,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 570,
+                "prediction": "Class_819200",
+                "isolation_score": -0.045,
+                "threat_score": 88.3,
+                "risk_level": "Critical",
+                "confidence": 33.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Request_Latency: Low (1.68\u03c3)",
+                    "Transaction_Amount: High (1.52\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 571.0,
+                "User_ID": 6097.0,
+                "Transaction_Amount": 46936.56,
+                "Device_ID": 323.0,
+                "CPU_Usage": 20.6467,
+                "Memory_Usage": 81.3595,
+                "Request_Latency": 10.8028,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 589,
+                "prediction": "Class_409600",
+                "isolation_score": -0.008,
+                "threat_score": 69.9,
+                "risk_level": "High",
+                "confidence": 6.0,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Transaction_Amount: High (1.57\u03c3)",
+                    "CPU_Usage: Low (1.4\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)",
+                    "File_Size_MB: Low (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 590.0,
+                "User_ID": 3421.0,
+                "Transaction_Amount": 47537.36,
+                "Device_ID": 355.0,
+                "CPU_Usage": 13.4967,
+                "Memory_Usage": 73.2946,
+                "Request_Latency": 133.0828,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 608,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0083,
+                "threat_score": 70.1,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Device_ID: Low (1.65\u03c3)",
+                    "User_ID: High (1.58\u03c3)",
+                    "Request_Latency: Low (1.53\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 609.0,
+                "User_ID": 9642.0,
+                "Transaction_Amount": 19215.15,
+                "Device_ID": 116.0,
+                "CPU_Usage": 69.3361,
+                "Memory_Usage": 42.9991,
+                "Request_Latency": 31.4591,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 616,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0021,
+                "threat_score": 67.0,
+                "risk_level": "High",
+                "confidence": 1.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Request_Latency: High (1.61\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "User_ID: Low (1.43\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 617.0,
+                "User_ID": 1759.0,
+                "Transaction_Amount": 23926.75,
+                "Device_ID": 613.0,
+                "CPU_Usage": 58.9275,
+                "Memory_Usage": 27.206,
+                "Request_Latency": 481.4056,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 630,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0614,
+                "threat_score": 96.5,
+                "risk_level": "Critical",
+                "confidence": 46.3,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Transaction_Amount: High (1.48\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 631.0,
+                "User_ID": 1775.0,
+                "Transaction_Amount": 46335.67,
+                "Device_ID": 184.0,
+                "CPU_Usage": 61.782,
+                "Memory_Usage": 64.1205,
+                "Request_Latency": 85.6117,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 679,
+                "prediction": "Class_204800",
+                "isolation_score": -0.042,
+                "threat_score": 86.9,
+                "risk_level": "Critical",
+                "confidence": 31.7,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "User_ID: High (1.54\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "CPU_Usage: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 680.0,
+                "User_ID": 9538.0,
+                "Transaction_Amount": 36089.19,
+                "Device_ID": 712.0,
+                "CPU_Usage": 17.6635,
+                "Memory_Usage": 32.2793,
+                "Request_Latency": 364.1433,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 733,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0124,
+                "threat_score": 72.1,
+                "risk_level": "High",
+                "confidence": 9.3,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Memory_Usage: Low (1.7\u03c3)",
+                    "CPU_Usage: Low (1.49\u03c3)",
+                    "User_ID: High (1.16\u03c3)",
+                    "File_Size_MB: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 734.0,
+                "User_ID": 8539.0,
+                "Transaction_Amount": 13509.53,
+                "Device_ID": 457.0,
+                "CPU_Usage": 11.0674,
+                "Memory_Usage": 11.1956,
+                "Request_Latency": 228.9233,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 746,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0178,
+                "threat_score": 74.8,
+                "risk_level": "High",
+                "confidence": 13.4,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "CPU_Usage: Low (1.42\u03c3)",
+                    "Device_ID: High (1.15\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 747.0,
+                "User_ID": 8109.0,
+                "Transaction_Amount": 22845.96,
+                "Device_ID": 849.0,
+                "CPU_Usage": 12.9586,
+                "Memory_Usage": 29.5481,
+                "Request_Latency": 338.1025,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 748,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0465,
+                "threat_score": 89.1,
+                "risk_level": "Critical",
+                "confidence": 35.1,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Request_Latency: Low (1.7\u03c3)",
+                    "CPU_Usage: Low (1.64\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 749.0,
+                "User_ID": 6707.0,
+                "Transaction_Amount": 21425.47,
+                "Device_ID": 584.0,
+                "CPU_Usage": 7.0553,
+                "Memory_Usage": 28.048,
+                "Request_Latency": 6.8921,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 749,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0179,
+                "threat_score": 74.8,
+                "risk_level": "High",
+                "confidence": 13.5,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: Low (1.62\u03c3)",
+                    "User_ID: High (1.6\u03c3)",
+                    "Memory_Usage: High (1.53\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 750.0,
+                "User_ID": 9693.0,
+                "Transaction_Amount": 2229.27,
+                "Device_ID": 331.0,
+                "CPU_Usage": 77.5075,
+                "Memory_Usage": 86.0168,
+                "Request_Latency": 57.3554,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 758,
+                "prediction": "Class_614400",
+                "isolation_score": -0.05,
+                "threat_score": 90.8,
+                "risk_level": "Critical",
+                "confidence": 37.8,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Device_ID: High (1.64\u03c3)",
+                    "CPU_Usage: High (1.56\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 759.0,
+                "User_ID": 3895.0,
+                "Transaction_Amount": 39098.36,
+                "Device_ID": 976.0,
+                "CPU_Usage": 91.2799,
+                "Memory_Usage": 41.7372,
+                "Request_Latency": 97.719,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 768,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0172,
+                "threat_score": 74.5,
+                "risk_level": "High",
+                "confidence": 12.9,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "CPU_Usage: Low (1.61\u03c3)",
+                    "Device_ID: High (1.53\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: Low (1.3\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 769.0,
+                "User_ID": 4752.0,
+                "Transaction_Amount": 7940.91,
+                "Device_ID": 947.0,
+                "CPU_Usage": 7.88,
+                "Memory_Usage": 33.9352,
+                "Request_Latency": 64.5236,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 770,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0167,
+                "threat_score": 74.2,
+                "risk_level": "High",
+                "confidence": 12.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Request_Latency: Low (1.66\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "User_ID: Low (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 771.0,
+                "User_ID": 1810.0,
+                "Transaction_Amount": 10151.85,
+                "Device_ID": 551.0,
+                "CPU_Usage": 51.3831,
+                "Memory_Usage": 48.8895,
+                "Request_Latency": 12.6039,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 771,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0004,
+                "threat_score": 66.2,
+                "risk_level": "High",
+                "confidence": 0.3,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "User_ID: High (1.44\u03c3)",
+                    "Device_ID: Low (1.44\u03c3)",
+                    "Request_Latency: High (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 772.0,
+                "User_ID": 9269.0,
+                "Transaction_Amount": 24505.26,
+                "Device_ID": 173.0,
+                "CPU_Usage": 67.772,
+                "Memory_Usage": 30.8599,
+                "Request_Latency": 453.4258,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 793,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0369,
+                "threat_score": 84.3,
+                "risk_level": "Critical",
+                "confidence": 27.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Memory_Usage: Low (1.48\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "User_ID: Low (1.31\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 794.0,
+                "User_ID": 2071.0,
+                "Transaction_Amount": 30524.21,
+                "Device_ID": 796.0,
+                "CPU_Usage": 23.3845,
+                "Memory_Usage": 16.2981,
+                "Request_Latency": 234.5911,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 802,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0015,
+                "threat_score": 66.7,
+                "risk_level": "High",
+                "confidence": 1.1,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: High (1.58\u03c3)",
+                    "Device_ID: Low (1.52\u03c3)",
+                    "Memory_Usage: High (1.3\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 803.0,
+                "User_ID": 9639.0,
+                "Transaction_Amount": 15321.79,
+                "Device_ID": 151.0,
+                "CPU_Usage": 46.0365,
+                "Memory_Usage": 80.8501,
+                "Request_Latency": 333.0241,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 813,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0235,
+                "threat_score": 77.6,
+                "risk_level": "High",
+                "confidence": 17.7,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Device_ID: High (1.64\u03c3)",
+                    "Transaction_Amount: Low (1.56\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Memory_Usage: Low (1.1\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 814.0,
+                "User_ID": 3499.0,
+                "Transaction_Amount": 2985.0,
+                "Device_ID": 976.0,
+                "CPU_Usage": 62.6298,
+                "Memory_Usage": 24.9963,
+                "Request_Latency": 200.2956,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 900,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0053,
+                "threat_score": 68.6,
+                "risk_level": "High",
+                "confidence": 4.0,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Transaction_Amount: Low (1.56\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Device_ID: Low (1.38\u03c3)",
+                    "Memory_Usage: High (1.12\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 901.0,
+                "User_ID": 5143.0,
+                "Transaction_Amount": 3029.39,
+                "Device_ID": 187.0,
+                "CPU_Usage": 77.6065,
+                "Memory_Usage": 76.524,
+                "Request_Latency": 204.2877,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 907,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0226,
+                "threat_score": 77.2,
+                "risk_level": "High",
+                "confidence": 17.0,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "User_ID: High (1.2\u03c3)",
+                    "Integrity_Status: High (0.99\u03c3)",
+                    "Encryption_Flag: Low (0.97\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 908.0,
+                "User_ID": 8642.0,
+                "Transaction_Amount": 16410.86,
+                "Device_ID": 597.0,
+                "CPU_Usage": 25.6791,
+                "Memory_Usage": 47.385,
+                "Request_Latency": 274.678,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 930,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0422,
+                "threat_score": 87.0,
+                "risk_level": "Critical",
+                "confidence": 31.9,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "Memory_Usage: Low (1.35\u03c3)",
+                    "CPU_Usage: Low (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 931.0,
+                "User_ID": 4580.0,
+                "Transaction_Amount": 10723.61,
+                "Device_ID": 449.0,
+                "CPU_Usage": 14.8254,
+                "Memory_Usage": 19.2427,
+                "Request_Latency": 233.0148,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 988,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0025,
+                "threat_score": 67.2,
+                "risk_level": "High",
+                "confidence": 1.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: Low (1.65\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Encryption_Flag: High (1.03\u03c3)",
+                    "File_Size_MB: Low (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 989.0,
+                "User_ID": 1182.0,
+                "Transaction_Amount": 36425.08,
+                "Device_ID": 724.0,
+                "CPU_Usage": 46.7913,
+                "Memory_Usage": 30.8353,
+                "Request_Latency": 298.5485,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1004,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0,
+                "threat_score": 66.0,
+                "risk_level": "High",
+                "confidence": 0.0,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: High (1.72\u03c3)",
+                    "User_ID: Low (1.61\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "CPU_Usage: Low (1.4\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1005.0,
+                "User_ID": 1277.0,
+                "Transaction_Amount": 49747.09,
+                "Device_ID": 756.0,
+                "CPU_Usage": 13.5229,
+                "Memory_Usage": 51.0534,
+                "Request_Latency": 84.5883,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1090,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0017,
+                "threat_score": 66.8,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Memory_Usage: Low (1.51\u03c3)",
+                    "CPU_Usage: High (1.46\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "File_Size_MB: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1091.0,
+                "User_ID": 4340.0,
+                "Transaction_Amount": 23279.39,
+                "Device_ID": 516.0,
+                "CPU_Usage": 88.4868,
+                "Memory_Usage": 15.532,
+                "Request_Latency": 134.4934,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1099,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0244,
+                "threat_score": 78.1,
+                "risk_level": "High",
+                "confidence": 18.4,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Device_ID: Low (1.54\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Memory_Usage: Low (1.17\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1100.0,
+                "User_ID": 3138.0,
+                "Transaction_Amount": 22953.58,
+                "Device_ID": 146.0,
+                "CPU_Usage": 57.5909,
+                "Memory_Usage": 23.5213,
+                "Request_Latency": 396.9959,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1112,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0354,
+                "threat_score": 83.5,
+                "risk_level": "Critical",
+                "confidence": 26.7,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Request_Latency: High (1.74\u03c3)",
+                    "CPU_Usage: High (1.62\u03c3)",
+                    "Memory_Usage: Low (1.61\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 1113.0,
+                "User_ID": 9379.0,
+                "Transaction_Amount": 4943.06,
+                "Device_ID": 881.0,
+                "CPU_Usage": 92.7724,
+                "Memory_Usage": 13.1533,
+                "Request_Latency": 499.7106,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1246,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0071,
+                "threat_score": 69.5,
+                "risk_level": "High",
+                "confidence": 5.4,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "CPU_Usage: Low (1.48\u03c3)",
+                    "Memory_Usage: Low (1.47\u03c3)",
+                    "Transaction_Amount: Low (1.38\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1247.0,
+                "User_ID": 5257.0,
+                "Transaction_Amount": 5602.47,
+                "Device_ID": 754.0,
+                "CPU_Usage": 11.207,
+                "Memory_Usage": 16.4019,
+                "Request_Latency": 239.2533,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1264,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0252,
+                "threat_score": 78.5,
+                "risk_level": "High",
+                "confidence": 19.0,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Request_Latency: Low (1.41\u03c3)",
+                    "Integrity_Status: High (0.99\u03c3)",
+                    "Encryption_Flag: Low (0.97\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1265.0,
+                "User_ID": 3357.0,
+                "Transaction_Amount": 28754.67,
+                "Device_ID": 527.0,
+                "CPU_Usage": 49.1917,
+                "Memory_Usage": 39.3772,
+                "Request_Latency": 48.5371,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1303,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0003,
+                "threat_score": 66.1,
+                "risk_level": "High",
+                "confidence": 0.2,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Memory_Usage: High (1.6\u03c3)",
+                    "Transaction_Amount: Low (1.53\u03c3)",
+                    "CPU_Usage: High (1.35\u03c3)",
+                    "Request_Latency: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1304.0,
+                "User_ID": 8120.0,
+                "Transaction_Amount": 3488.33,
+                "Device_ID": 532.0,
+                "CPU_Usage": 85.6515,
+                "Memory_Usage": 87.7034,
+                "Request_Latency": 72.9511,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1347,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0146,
+                "threat_score": 73.2,
+                "risk_level": "High",
+                "confidence": 11.0,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "Transaction_Amount: Low (1.75\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Memory_Usage: High (1.42\u03c3)",
+                    "Device_ID: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1348.0,
+                "User_ID": 3109.0,
+                "Transaction_Amount": 373.71,
+                "Device_ID": 810.0,
+                "CPU_Usage": 65.6457,
+                "Memory_Usage": 83.5262,
+                "Request_Latency": 203.4936,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1360,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0108,
+                "threat_score": 71.3,
+                "risk_level": "High",
+                "confidence": 8.1,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: Low (1.66\u03c3)",
+                    "CPU_Usage: High (1.62\u03c3)",
+                    "Request_Latency: Low (1.58\u03c3)",
+                    "Memory_Usage: High (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1361.0,
+                "User_ID": 1172.0,
+                "Transaction_Amount": 21907.48,
+                "Device_ID": 318.0,
+                "CPU_Usage": 92.6826,
+                "Memory_Usage": 83.4914,
+                "Request_Latency": 24.7447,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1365,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0237,
+                "threat_score": 77.8,
+                "risk_level": "High",
+                "confidence": 17.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "User_ID: Low (1.45\u03c3)",
+                    "CPU_Usage: Low (1.27\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1366.0,
+                "User_ID": 1719.0,
+                "Transaction_Amount": 41752.23,
+                "Device_ID": 224.0,
+                "CPU_Usage": 16.7913,
+                "Memory_Usage": 44.4126,
+                "Request_Latency": 268.0133,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1398,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0018,
+                "threat_score": 66.9,
+                "risk_level": "High",
+                "confidence": 1.4,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Memory_Usage: Low (1.47\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: High (1.3\u03c3)",
+                    "File_Size_MB: High (1.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1399.0,
+                "User_ID": 7984.0,
+                "Transaction_Amount": 28068.61,
+                "Device_ID": 399.0,
+                "CPU_Usage": 72.3563,
+                "Memory_Usage": 16.5015,
+                "Request_Latency": 437.4483,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1410,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0406,
+                "threat_score": 86.2,
+                "risk_level": "Critical",
+                "confidence": 30.6,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: High (1.63\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "CPU_Usage: High (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 1411.0,
+                "User_ID": 5744.0,
+                "Transaction_Amount": 48515.98,
+                "Device_ID": 429.0,
+                "CPU_Usage": 87.3574,
+                "Memory_Usage": 70.4686,
+                "Request_Latency": 297.7797,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1424,
+                "prediction": "Class_819200",
+                "isolation_score": -0.0247,
+                "threat_score": 78.2,
+                "risk_level": "High",
+                "confidence": 18.6,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: High (1.59\u03c3)",
+                    "Transaction_Amount: Low (1.48\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Memory_Usage: Low (1.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1425.0,
+                "User_ID": 9669.0,
+                "Transaction_Amount": 4223.97,
+                "Device_ID": 280.0,
+                "CPU_Usage": 32.806,
+                "Memory_Usage": 18.9116,
+                "Request_Latency": 84.3999,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1442,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0097,
+                "threat_score": 70.8,
+                "risk_level": "High",
+                "confidence": 7.3,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "CPU_Usage: High (1.39\u03c3)",
+                    "Request_Latency: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1443.0,
+                "User_ID": 5264.0,
+                "Transaction_Amount": 25125.12,
+                "Device_ID": 644.0,
+                "CPU_Usage": 86.644,
+                "Memory_Usage": 60.078,
+                "Request_Latency": 419.0071,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1460,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.005,
+                "threat_score": 68.4,
+                "risk_level": "High",
+                "confidence": 3.8,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "CPU_Usage: Low (1.28\u03c3)",
+                    "Transaction_Amount: Low (1.23\u03c3)",
+                    "Request_Latency: Low (1.02\u03c3)",
+                    "Device_ID: High (1.01\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1461.0,
+                "User_ID": 6663.0,
+                "Transaction_Amount": 7664.76,
+                "Device_ID": 811.0,
+                "CPU_Usage": 16.6927,
+                "Memory_Usage": 61.6339,
+                "Request_Latency": 104.3985,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1461,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0035,
+                "threat_score": 67.7,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Memory_Usage: High (1.46\u03c3)",
+                    "CPU_Usage: High (1.45\u03c3)",
+                    "Request_Latency: Low (1.39\u03c3)",
+                    "Device_ID: Low (1.13\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1462.0,
+                "User_ID": 3777.0,
+                "Transaction_Amount": 40068.65,
+                "Device_ID": 254.0,
+                "CPU_Usage": 88.2646,
+                "Memory_Usage": 84.5398,
+                "Request_Latency": 51.7507,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1469,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0149,
+                "threat_score": 73.3,
+                "risk_level": "High",
+                "confidence": 11.2,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "User_ID: Low (1.24\u03c3)",
+                    "Device_ID: High (1.2\u03c3)",
+                    "Transaction_Amount: Low (1.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1470.0,
+                "User_ID": 2268.0,
+                "Transaction_Amount": 9009.15,
+                "Device_ID": 861.0,
+                "CPU_Usage": 71.1656,
+                "Memory_Usage": 74.8505,
+                "Request_Latency": 370.5806,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1489,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0191,
+                "threat_score": 75.5,
+                "risk_level": "High",
+                "confidence": 14.4,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Request_Latency: Low (1.74\u03c3)",
+                    "Device_ID: High (1.72\u03c3)",
+                    "Memory_Usage: High (1.58\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1490.0,
+                "User_ID": 2693.0,
+                "Transaction_Amount": 31205.07,
+                "Device_ID": 998.0,
+                "CPU_Usage": 43.5463,
+                "Memory_Usage": 87.3676,
+                "Request_Latency": 1.2364,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1493,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0328,
+                "threat_score": 82.3,
+                "risk_level": "Critical",
+                "confidence": 24.7,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Device_ID: Low (1.57\u03c3)",
+                    "Request_Latency: Low (1.57\u03c3)",
+                    "Memory_Usage: High (1.25\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 1494.0,
+                "User_ID": 4537.0,
+                "Transaction_Amount": 11860.47,
+                "Device_ID": 138.0,
+                "CPU_Usage": 43.5431,
+                "Memory_Usage": 79.6949,
+                "Request_Latency": 26.4819,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1505,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0156,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 11.8,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Transaction_Amount: Low (1.56\u03c3)",
+                    "Request_Latency: Low (1.52\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1506.0,
+                "User_ID": 4836.0,
+                "Transaction_Amount": 2976.66,
+                "Device_ID": 439.0,
+                "CPU_Usage": 15.8282,
+                "Memory_Usage": 19.0209,
+                "Request_Latency": 33.7386,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1508,
+                "prediction": "Class_819200",
+                "isolation_score": -0.017,
+                "threat_score": 74.4,
+                "risk_level": "High",
+                "confidence": 12.8,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: Low (1.53\u03c3)",
+                    "Memory_Usage: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "CPU_Usage: Low (1.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1509.0,
+                "User_ID": 1498.0,
+                "Transaction_Amount": 20945.53,
+                "Device_ID": 589.0,
+                "CPU_Usage": 17.2247,
+                "Memory_Usage": 15.6996,
+                "Request_Latency": 126.4134,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1540,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0115,
+                "threat_score": 71.7,
+                "risk_level": "High",
+                "confidence": 8.7,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: Low (1.65\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)",
+                    "Request_Latency: Low (1.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1541.0,
+                "User_ID": 1196.0,
+                "Transaction_Amount": 17069.36,
+                "Device_ID": 683.0,
+                "CPU_Usage": 46.7033,
+                "Memory_Usage": 53.9659,
+                "Request_Latency": 47.8004,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1541,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0044,
+                "threat_score": 68.1,
+                "risk_level": "High",
+                "confidence": 3.3,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: Low (1.68\u03c3)",
+                    "Request_Latency: High (1.35\u03c3)",
+                    "Memory_Usage: High (1.19\u03c3)",
+                    "Record_ID: High (1.08\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1542.0,
+                "User_ID": 1096.0,
+                "Transaction_Amount": 29773.87,
+                "Device_ID": 718.0,
+                "CPU_Usage": 49.0985,
+                "Memory_Usage": 78.1843,
+                "Request_Latency": 443.7163,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1547,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0133,
+                "threat_score": 72.6,
+                "risk_level": "High",
+                "confidence": 10.0,
+                "reasons": [
+                    "Duplicate_Log: High (7.64\u03c3)",
+                    "User_ID: Low (1.64\u03c3)",
+                    "Request_Latency: High (1.6\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1548.0,
+                "User_ID": 1203.0,
+                "Transaction_Amount": 31344.65,
+                "Device_ID": 370.0,
+                "CPU_Usage": 87.7419,
+                "Memory_Usage": 65.7799,
+                "Request_Latency": 480.33,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1583,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0049,
+                "threat_score": 68.4,
+                "risk_level": "High",
+                "confidence": 3.7,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "CPU_Usage: Low (1.64\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Memory_Usage: High (1.4\u03c3)",
+                    "User_ID: High (1.34\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1584.0,
+                "User_ID": 8998.0,
+                "Transaction_Amount": 31464.54,
+                "Device_ID": 450.0,
+                "CPU_Usage": 7.2165,
+                "Memory_Usage": 83.0413,
+                "Request_Latency": 426.9167,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1621,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0061,
+                "threat_score": 69.0,
+                "risk_level": "High",
+                "confidence": 4.6,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "User_ID: High (1.57\u03c3)",
+                    "Request_Latency: Low (1.5\u03c3)",
+                    "CPU_Usage: High (1.5\u03c3)",
+                    "Device_ID: High (1.36\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1622.0,
+                "User_ID": 9601.0,
+                "Transaction_Amount": 16086.96,
+                "Device_ID": 902.0,
+                "CPU_Usage": 89.6361,
+                "Memory_Usage": 54.4192,
+                "Request_Latency": 35.8301,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1644,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.008,
+                "threat_score": 69.9,
+                "risk_level": "High",
+                "confidence": 6.0,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "User_ID: High (1.71\u03c3)",
+                    "Transaction_Amount: High (1.55\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)",
+                    "CPU_Usage: Low (1.38\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1645.0,
+                "User_ID": 9974.0,
+                "Transaction_Amount": 47372.8,
+                "Device_ID": 476.0,
+                "CPU_Usage": 14.0297,
+                "Memory_Usage": 34.7505,
+                "Request_Latency": 240.9278,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1663,
+                "prediction": "Class_1024000",
+                "isolation_score": -0.0012,
+                "threat_score": 66.5,
+                "risk_level": "High",
+                "confidence": 0.9,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Device_ID: High (1.59\u03c3)",
+                    "CPU_Usage: High (1.57\u03c3)",
+                    "User_ID: High (1.55\u03c3)",
+                    "Memory_Usage: Low (1.48\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1664.0,
+                "User_ID": 9552.0,
+                "Transaction_Amount": 29727.06,
+                "Device_ID": 964.0,
+                "CPU_Usage": 91.4262,
+                "Memory_Usage": 16.2924,
+                "Request_Latency": 315.9985,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1664,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0103,
+                "threat_score": 71.1,
+                "risk_level": "High",
+                "confidence": 7.8,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Record_ID: High (1.3\u03c3)",
+                    "File_Size_MB: High (1.0\u03c3)",
+                    "Integrity_Status: High (0.99\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1665.0,
+                "User_ID": 4509.0,
+                "Transaction_Amount": 23765.45,
+                "Device_ID": 323.0,
+                "CPU_Usage": 38.3369,
+                "Memory_Usage": 43.7957,
+                "Request_Latency": 240.0248,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1673,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0118,
+                "threat_score": 71.8,
+                "risk_level": "High",
+                "confidence": 8.9,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Device_ID: High (1.72\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Memory_Usage: High (1.48\u03c3)",
+                    "Modification_Frequency: Low (1.45\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1674.0,
+                "User_ID": 6378.0,
+                "Transaction_Amount": 11874.6,
+                "Device_ID": 997.0,
+                "CPU_Usage": 56.4718,
+                "Memory_Usage": 84.9483,
+                "Request_Latency": 126.8796,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1688,
+                "prediction": "Class_409600",
+                "isolation_score": -0.0008,
+                "threat_score": 66.3,
+                "risk_level": "High",
+                "confidence": 0.6,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "CPU_Usage: Low (1.46\u03c3)",
+                    "Memory_Usage: High (1.45\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Record_ID: High (1.35\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1689.0,
+                "User_ID": 3090.0,
+                "Transaction_Amount": 40235.85,
+                "Device_ID": 376.0,
+                "CPU_Usage": 11.8054,
+                "Memory_Usage": 84.1993,
+                "Request_Latency": 99.4982,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1752,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0099,
+                "threat_score": 70.9,
+                "risk_level": "High",
+                "confidence": 7.5,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Record_ID: High (1.46\u03c3)",
+                    "User_ID: High (1.38\u03c3)",
+                    "Transaction_Amount: High (1.35\u03c3)",
+                    "CPU_Usage: High (1.27\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1753.0,
+                "User_ID": 9104.0,
+                "Transaction_Amount": 44417.36,
+                "Device_ID": 343.0,
+                "CPU_Usage": 83.4583,
+                "Memory_Usage": 38.5793,
+                "Request_Latency": 182.0081,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1759,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0076,
+                "threat_score": 69.7,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Record_ID: High (1.48\u03c3)",
+                    "Transaction_Amount: Low (1.42\u03c3)",
+                    "User_ID: High (1.21\u03c3)",
+                    "Memory_Usage: High (1.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1760.0,
+                "User_ID": 8661.0,
+                "Transaction_Amount": 5078.99,
+                "Device_ID": 542.0,
+                "CPU_Usage": 21.7785,
+                "Memory_Usage": 76.3127,
+                "Request_Latency": 221.2375,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1777,
+                "prediction": "Class_1433600",
+                "isolation_score": -0.0387,
+                "threat_score": 85.2,
+                "risk_level": "Critical",
+                "confidence": 29.2,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Memory_Usage: Low (1.71\u03c3)",
+                    "Transaction_Amount: Low (1.59\u03c3)",
+                    "Record_ID: High (1.51\u03c3)",
+                    "File_Size_MB: High (1.5\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "Record_ID": 1778.0,
+                "User_ID": 2554.0,
+                "Transaction_Amount": 2623.01,
+                "Device_ID": 852.0,
+                "CPU_Usage": 63.0798,
+                "Memory_Usage": 10.9802,
+                "Request_Latency": 332.853,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1785,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0142,
+                "threat_score": 73.0,
+                "risk_level": "High",
+                "confidence": 10.7,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Record_ID: High (1.52\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "Request_Latency: High (1.48\u03c3)",
+                    "Device_ID: Low (1.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1786.0,
+                "User_ID": 2949.0,
+                "Transaction_Amount": 18735.48,
+                "Device_ID": 204.0,
+                "CPU_Usage": 29.6944,
+                "Memory_Usage": 75.7948,
+                "Request_Latency": 463.2334,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1836,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0067,
+                "threat_score": 69.3,
+                "risk_level": "High",
+                "confidence": 5.1,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Record_ID: High (1.62\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Transaction_Amount: Low (1.36\u03c3)",
+                    "User_ID: High (1.33\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1837.0,
+                "User_ID": 8979.0,
+                "Transaction_Amount": 5915.29,
+                "Device_ID": 387.0,
+                "CPU_Usage": 80.3285,
+                "Memory_Usage": 76.343,
+                "Request_Latency": 338.611,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1853,
+                "prediction": "Class_1228800",
+                "isolation_score": -0.0008,
+                "threat_score": 66.3,
+                "risk_level": "High",
+                "confidence": 0.6,
+                "reasons": [
+                    "Role_Mismatch: High (6.08\u03c3)",
+                    "Record_ID: High (1.65\u03c3)",
+                    "Modification_Frequency: High (1.41\u03c3)",
+                    "Device_ID: Low (1.36\u03c3)",
+                    "Request_Latency: High (1.26\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1854.0,
+                "User_ID": 7045.0,
+                "Transaction_Amount": 13551.17,
+                "Device_ID": 194.0,
+                "CPU_Usage": 26.6825,
+                "Memory_Usage": 27.8369,
+                "Request_Latency": 431.322,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 0.0
+            },
+            {
+                "record_id": 1857,
+                "prediction": "Class_614400",
+                "isolation_score": -0.0085,
+                "threat_score": 70.2,
+                "risk_level": "High",
+                "confidence": 6.4,
+                "reasons": [
+                    "Timestamp_Anomaly: High (4.2\u03c3)",
+                    "Record_ID: High (1.65\u03c3)",
+                    "Device_ID: Low (1.65\u03c3)",
+                    "CPU_Usage: Low (1.43\u03c3)",
+                    "Request_Latency: High (1.18\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1858.0,
+                "User_ID": 7534.0,
+                "Transaction_Amount": 18499.61,
+                "Device_ID": 118.0,
+                "CPU_Usage": 12.545,
+                "Memory_Usage": 51.6926,
+                "Request_Latency": 419.4842,
+                "Encryption_Flag": 1.0,
+                "Hash_Mismatch": 0.0,
+                "Timestamp_Anomaly": 1.0
+            },
+            {
+                "record_id": 1862,
+                "prediction": "Class_204800",
+                "isolation_score": -0.0082,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 6.2,
+                "reasons": [
+                    "Hash_Mismatch: High (2.97\u03c3)",
+                    "Record_ID: High (1.66\u03c3)",
+                    "Transaction_Amount: High (1.53\u03c3)",
+                    "File_Size_MB: Low (1.5\u03c3)",
+                    "CPU_Usage: High (1.47\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "Record_ID": 1863.0,
+                "User_ID": 2201.0,
+                "Transaction_Amount": 46977.79,
+                "Device_ID": 493.0,
+                "CPU_Usage": 88.7283,
+                "Memory_Usage": 73.6891,
+                "Request_Latency": 242.1631,
+                "Encryption_Flag": 0.0,
+                "Hash_Mismatch": 1.0,
+                "Timestamp_Anomaly": 0.0
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "None (already balanced)",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}
