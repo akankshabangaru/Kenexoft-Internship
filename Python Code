@@ -1,0 +1,1431 @@
+# SOURCE CODE
+
+# ==============================================================
+#  SHIELD v3.1 — FULL ML PIPELINE  (FIXED — works on ANY dataset,
+#  including Kaggle datasets with no clean classification label,
+#  e.g. FitBit activity/calorie/steps CSVs)
+#  Cybersecurity Threat Detection
+# ==============================================================
+
+import pandas as pd
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")          # non-interactive backend — safe in all envs
+import matplotlib.pyplot as plt
+import seaborn as sns
+import time, os, json, joblib, warnings
+
+from collections import Counter
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import LabelEncoder, StandardScaler, MinMaxScaler
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.ensemble import IsolationForest
+from sklearn.metrics import (
+    accuracy_score, precision_score, recall_score,
+    f1_score, confusion_matrix, classification_report, roc_auc_score
+)
+from sklearn.linear_model import LogisticRegression
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import (
+    RandomForestClassifier, ExtraTreesClassifier,
+    GradientBoostingClassifier, HistGradientBoostingClassifier,
+    VotingClassifier, BaggingClassifier, AdaBoostClassifier,
+    StackingClassifier
+)
+from sklearn.svm import SVC
+
+warnings.filterwarnings("ignore")
+
+# ──────────────────────────────────────────────────────────────
+#  GLOBAL CONFIG  — edit these before running
+# ──────────────────────────────────────────────────────────────
+AUTO_MODE                        = True
+FILE_PATH                        = None
+TARGET_COLUMN_OVERRIDE           = None
+TRAIN_HEAVY_MODELS_ON_LARGE_DATA = True
+ANOMALY_CONTAMINATION            = 0.05
+
+# ── NEW: continuous-target auto-binning controls ──
+AUTO_BIN_CONTINUOUS_TARGET   = True   # turn off if you want raw values
+CONTINUOUS_CARDINALITY_RATIO = 0.05   # unique/n_rows above this => "continuous"
+CONTINUOUS_UNIQUE_THRESHOLD  = 30     # or more unique values than this => "continuous"
+TARGET_BIN_COUNT              = 4     # quartiles by default
+
+# ── NEW: safe-split controls ──
+MIN_CLASS_SIZE_FOR_SPLIT = 2          # classes smaller than this get merged into "Other"
+
+
+def safe_input(prompt, default=""):
+    if AUTO_MODE:
+        print(f"{prompt}[AUTO default → '{default}']")
+        return default
+    try:
+        return input(prompt)
+    except EOFError:
+        return default
+
+
+# ──────────────────────────────────────────────────────────────
+#  HELPER: build a human-readable label for any target value
+# ──────────────────────────────────────────────────────────────
+def _make_label(raw_value, target_col_name, dataset_label_map=None):
+    if dataset_label_map and str(raw_value) in dataset_label_map:
+        return dataset_label_map[str(raw_value)]
+
+    s = str(raw_value).strip()
+
+    if not s.replace(".", "", 1).lstrip("-").isdigit():
+        return s
+
+    try:
+        v = float(s)
+        if v == 0.0:
+            return "Normal"
+        if v == 1.0:
+            return "Malicious"
+        return f"Class_{int(v)}"
+    except ValueError:
+        return s
+
+
+# ──────────────────────────────────────────────────────────────
+#  HELPER: safe stratified split
+#  Merges rare classes into "Other", auto-expands test_size when
+#  there are too many classes for it, and falls back to a plain
+#  split if stratification still isn't possible.
+# ──────────────────────────────────────────────────────────────
+def safe_stratified_split(X, y, test_size=0.20, random_state=42,
+                          min_class_size=MIN_CLASS_SIZE_FOR_SPLIT):
+    y = np.asarray(y)
+    counts = Counter(y)
+
+    # 1. Merge classes with too few samples into a single "Other" bucket
+    rare_labels = {c for c, cnt in counts.items() if cnt < min_class_size}
+    if rare_labels:
+        print(f"[WARN] {len(rare_labels)} class(es) have < {min_class_size} "
+              f"sample(s) — merging them into a single 'Other' bucket so "
+              f"the split can proceed.")
+        other_label = max(y) + 1 if np.issubdtype(y.dtype, np.integer) else -1
+        y = np.array([other_label if v in rare_labels else v for v in y])
+        counts = Counter(y)
+
+    # 2. Re-encode to a CONTIGUOUS 0..k-1 label range. This must happen
+    #    regardless of whether merging occurred, so every downstream
+    #    classifier (especially XGBoost) sees a clean, gap-free class set.
+    uniq_sorted = sorted(counts.keys())
+    remap       = {old: new for new, old in enumerate(uniq_sorted)}
+    if any(old != new for old, new in remap.items()):
+        print(f"[INFO] Re-encoding {len(uniq_sorted)} class label(s) to a "
+              f"contiguous 0..{len(uniq_sorted) - 1} range for classifier "
+              f"compatibility (e.g. XGBoost requires this).")
+    y = np.array([remap[v] for v in y])
+    counts = Counter(y)
+
+    n_classes  = len(counts)
+    n_samples  = len(y)
+
+    # 3. Make sure test_size is large enough to hold >= 1 of every class
+    min_test_size_needed = n_classes / n_samples
+    if test_size < min_test_size_needed:
+        adjusted = min(0.5, round(min_test_size_needed * 1.5, 3))
+        print(f"[WARN] test_size={test_size} is too small for {n_classes} "
+              f"classes — increasing to {adjusted} to allow a valid "
+              f"stratified split.")
+        test_size = adjusted
+
+    # 4. Try stratified split; fall back to plain split if it still fails
+    try:
+        X_train, X_test, y_train, y_test = train_test_split(
+            X, y, test_size=test_size, random_state=random_state, stratify=y
+        )
+        print(f"Stratified split succeeded  |  test_size={test_size}  |  "
+              f"classes={n_classes}")
+    except ValueError as e:
+        print(f"[WARN] Stratified split still failed ({e}). "
+              f"Falling back to a plain (non-stratified) split.")
+        X_train, X_test, y_train, y_test = train_test_split(
+            X, y, test_size=test_size, random_state=random_state, stratify=None
+        )
+
+    return X_train, X_test, y_train, y_test
+
+
+# ==============================================================
+#  PART 1 — DATASET UPLOAD & INITIAL ANALYSIS
+# ==============================================================
+print("=" * 80)
+print("PART 1 — UNIVERSAL DATASET LOADER")
+print("=" * 80)
+
+if FILE_PATH:
+    filename = FILE_PATH
+else:
+    try:
+        from google.colab import files
+        print("\nUpload a CSV or Excel file:\n")
+        uploaded = files.upload()
+        filename = list(uploaded.keys())[0]
+    except Exception:
+        filename = safe_input("\nEnter complete file path: ", default="").strip()
+        if not filename:
+            raise Exception(
+                "No FILE_PATH configured and no interactive input available. "
+                "Set FILE_PATH at the top of the script."
+            )
+
+ext = os.path.splitext(filename)[1].lower()
+if ext == ".csv":
+    df = pd.read_csv(filename)
+elif ext in [".xlsx", ".xls"]:
+    df = pd.read_excel(filename)
+else:
+    raise Exception("Unsupported format. Upload CSV or Excel only.")
+
+print("\nDataset Loaded Successfully.")
+print("Dataset Name  :", os.path.basename(filename))
+print("Rows          :", df.shape[0])
+print("Columns       :", df.shape[1])
+print("\nFIRST 5 ROWS\n", df.head())
+print("\nLAST 5 ROWS\n",  df.tail())
+
+print("\nCOLUMN NAMES")
+for i, col in enumerate(df.columns):
+    print(f"  {i+1}. {col}")
+
+print("\nDATA TYPES\n", df.dtypes)
+
+memory = df.memory_usage(deep=True) / 1024 / 1024
+print("\nMEMORY USAGE\n", memory)
+print("Total Memory Used :", round(memory.sum(), 2), "MB")
+
+df.info()
+print("\nSTATISTICAL SUMMARY\n", df.describe(include="all"))
+
+duplicates = df.duplicated().sum()
+print(f"\nDuplicate Rows      : {duplicates}")
+print(f"Duplicate Percentage: {round((duplicates / len(df)) * 100, 2)}%")
+
+missing         = df.isnull().sum()
+missing_percent = ((missing / len(df)) * 100).round(2)
+print("\nMISSING VALUE ANALYSIS")
+print(pd.DataFrame({"Missing Values": missing, "Percentage": missing_percent}))
+print("Total Missing Values :", missing.sum())
+
+numeric_columns     = df.select_dtypes(include=np.number).columns.tolist()
+categorical_columns = df.select_dtypes(include=["object", "category"]).columns.tolist()
+datetime_columns    = df.select_dtypes(include=["datetime64[ns]"]).columns.tolist()
+boolean_columns     = df.select_dtypes(include=["bool"]).columns.tolist()
+
+print("\nNumeric Columns    :", len(numeric_columns),     "\n", numeric_columns)
+print("Categorical Columns:", len(categorical_columns), "\n", categorical_columns)
+print("Datetime Columns   :", len(datetime_columns),    "\n", datetime_columns)
+print("Boolean Columns    :", len(boolean_columns),     "\n", boolean_columns)
+
+converted = []
+for col in categorical_columns.copy():
+    try:
+        temp = pd.to_datetime(df[col], errors="coerce")
+        if temp.notnull().sum() > 0.80 * len(df):
+            df[col]   = temp
+            converted.append(col)
+    except Exception:
+        pass
+print("Converted to Datetime:", converted if converted else "None")
+datetime_columns = df.select_dtypes(include=["datetime64[ns]"]).columns.tolist()
+
+constant = [col for col in df.columns if df[col].nunique(dropna=False) == 1]
+print("Constant Columns:", constant if constant else "None")
+
+high_cardinality = [(col, df[col].nunique()) for col in categorical_columns if df[col].nunique() > 50]
+print("High Cardinality Columns (>50):", high_cardinality if high_cardinality else "None")
+
+# ── Target column detection ──
+POSSIBLE_TARGET_KEYWORDS = [
+    "target", "label", "class", "attack", "attack_type", "attack.type",
+    "category", "status", "result", "type", "output", "y",
+    "modifier", "renda", "idade", "uf", "sexo", "cor", "malicious",
+    "is_attack", "threat", "anomaly_label", "event_type",
+]
+
+if TARGET_COLUMN_OVERRIDE:
+    target_column = TARGET_COLUMN_OVERRIDE
+else:
+    target_column = None
+    for col in df.columns:
+        if col.lower().strip() in POSSIBLE_TARGET_KEYWORDS:
+            target_column = col
+            break
+    if target_column is None:
+        default_target = df.columns[-1]
+        target_column  = safe_input("\nEnter Target Column Name: ", default=default_target).strip()
+        if target_column not in df.columns:
+            target_column = default_target
+
+print("\nTarget Column Selected :", target_column)
+
+
+CONTINUOUS_TARGET_DETECTED = False
+_n_unique      = df[target_column].nunique(dropna=True)
+_cardinality_r = _n_unique / max(len(df), 1)
+_is_numeric_tc = pd.api.types.is_numeric_dtype(df[target_column])
+
+if AUTO_BIN_CONTINUOUS_TARGET and _is_numeric_tc and (
+    _cardinality_r > CONTINUOUS_CARDINALITY_RATIO or _n_unique > CONTINUOUS_UNIQUE_THRESHOLD
+):
+    CONTINUOUS_TARGET_DETECTED = True
+    print(f"\n[INFO] Target column '{target_column}' looks continuous "
+          f"({_n_unique} unique values across {len(df)} rows, "
+          f"ratio={_cardinality_r:.3f}).")
+    print(f"[INFO] Binning into {TARGET_BIN_COUNT} quantile classes so it "
+          f"can be used for classification / threat scoring.")
+    bin_labels_all = ["Low", "Medium", "High", "Very High", "Extreme"][:TARGET_BIN_COUNT]
+    try:
+        binned = pd.qcut(df[target_column], q=TARGET_BIN_COUNT,
+                         labels=bin_labels_all, duplicates="drop")
+        if binned.nunique() < 2:
+            binned = pd.qcut(df[target_column], q=2,
+                             labels=["Low", "High"], duplicates="drop")
+        df[f"{target_column}_raw"] = df[target_column]   # keep original values around
+        df[target_column] = binned.astype(str)
+        print("  Binned class counts:\n", df[target_column].value_counts())
+        print(f"  (Original numeric values preserved in "
+              f"'{target_column}_raw' for reference.)")
+    except Exception as e:
+        print(f"[WARN] Could not bin target column ({e}). Proceeding with "
+              f"raw values — the safe-split fallback in Part 3.1 will "
+              f"still protect against crashes.")
+
+print("Target Distribution:\n",   df[target_column].value_counts())
+print("Percentage:\n",            (df[target_column].value_counts(normalize=True) * 100).round(2))
+
+# ── build a label map for numeric / binary targets ──────
+raw_classes      = df[target_column].dropna().unique()
+target_is_numeric = all(
+    str(v).replace(".", "", 1).lstrip("-").isdigit()
+    for v in raw_classes
+)
+
+DATASET_LABEL_MAP = {}
+DATASET_LABEL_MAP_INV = {}
+
+if target_is_numeric:
+    print("\n[INFO] Target column contains numeric values — mapping to human labels.")
+    for v in sorted(raw_classes, key=float):
+        label = _make_label(v, target_column)
+        DATASET_LABEL_MAP[str(v)] = label
+    DATASET_LABEL_MAP_INV = {v: k for k, v in DATASET_LABEL_MAP.items()}
+    print("  Label map:", DATASET_LABEL_MAP)
+
+    df["_attack_label"] = df[target_column].apply(
+        lambda x: DATASET_LABEL_MAP.get(str(x), _make_label(x, target_column))
+    )
+    ATTACK_LABEL_COL = "_attack_label"
+else:
+    df["_attack_label"] = df[target_column].astype(str).str.strip()
+    ATTACK_LABEL_COL = "_attack_label"
+
+print("\nPART 1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2A.1 — DATA CLEANING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2A.1 — DATA CLEANING")
+print("=" * 80)
+
+n_dup = df.duplicated().sum()
+if n_dup > 0:
+    df.drop_duplicates(inplace=True)
+    print(f"Duplicate Rows Removed  : {n_dup}")
+else:
+    print("No Duplicate Rows Found.")
+
+dup_cols = df.columns[df.columns.duplicated()].tolist()
+if dup_cols:
+    df = df.loc[:, ~df.columns.duplicated()]
+    print("Duplicate Columns Removed:", dup_cols)
+
+missing_count   = df.isnull().sum()
+missing_percent = ((missing_count / len(df)) * 100).round(2)
+print("\nMISSING VALUE ANALYSIS")
+print(pd.DataFrame({"Missing Values": missing_count, "Percentage (%)": missing_percent}))
+
+empty_rows = df.isnull().all(axis=1).sum()
+if empty_rows > 0:
+    df.dropna(how="all", inplace=True)
+empty_cols = df.columns[df.isnull().all()].tolist()
+if empty_cols:
+    df.drop(columns=empty_cols, inplace=True)
+
+constant_columns = [col for col in df.columns if df[col].nunique(dropna=False) == 1]
+if constant_columns:
+    df.drop(columns=constant_columns, inplace=True)
+    print("Constant Columns Removed:", constant_columns)
+
+numeric_columns     = df.select_dtypes(include=np.number).columns.tolist()
+categorical_columns = df.select_dtypes(include=["object", "category"]).columns.tolist()
+datetime_columns    = df.select_dtypes(include=["datetime64[ns]"]).columns.tolist()
+boolean_columns     = df.select_dtypes(include=["bool"]).columns.tolist()
+
+print(f"Rows : {df.shape[0]}  |  Columns : {df.shape[1]}")
+print("PART 2A.1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2A.2 — ADVANCED DATA CLEANING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2A.2 — ADVANCED DATA CLEANING")
+print("=" * 80)
+
+converted_dates = []
+for col in categorical_columns.copy():
+    try:
+        temp = pd.to_datetime(df[col], errors="coerce")
+        if temp.notnull().sum() >= 0.80 * len(df):
+            df[col] = temp
+            converted_dates.append(col)
+    except Exception:
+        pass
+print("Date Columns Converted:", converted_dates if converted_dates else "None")
+datetime_columns    = df.select_dtypes(include=["datetime64[ns]"]).columns.tolist()
+categorical_columns = df.select_dtypes(include=["object", "category"]).columns.tolist()
+
+# Exclude helper/raw columns from cleaning loops
+_SKIP_CLEAN = {ATTACK_LABEL_COL, f"{target_column}_raw"}
+
+for col in categorical_columns:
+    if col in _SKIP_CLEAN:
+        continue
+    is_null = df[col].isnull()
+    cleaned = df[col].astype(str).str.strip().str.lower().str.replace(r"\s+", " ", regex=True)
+    df[col] = cleaned.where(~is_null, np.nan)
+
+bool_map = {"yes": 1, "no": 0, "true": 1, "false": 0, "y": 1, "n": 0, "t": 1, "f": 0}
+for col in categorical_columns.copy():
+    if col in _SKIP_CLEAN:
+        continue
+    unique_vals = set(df[col].dropna().astype(str).str.lower().unique())
+    if unique_vals and unique_vals.issubset(bool_map.keys()):
+        df[col] = df[col].astype(str).str.lower().map(bool_map)
+
+inf_count = np.isinf(df.select_dtypes(include=np.number)).sum().sum()
+df.replace([np.inf, -np.inf], np.nan, inplace=True)
+print(f"Infinite Values Replaced: {inf_count}")
+
+numeric_columns     = df.select_dtypes(include=np.number).columns.tolist()
+categorical_columns = [c for c in df.select_dtypes(include=["object", "category"]).columns
+                       if c not in _SKIP_CLEAN]
+
+if numeric_columns:
+    df[numeric_columns]     = SimpleImputer(strategy="median").fit_transform(df[numeric_columns])
+if categorical_columns:
+    df[categorical_columns] = SimpleImputer(strategy="most_frequent").fit_transform(df[categorical_columns])
+for col in datetime_columns:
+    if df[col].isnull().sum() > 0:
+        df[col] = df[col].ffill().bfill()
+
+print(f"Rows : {df.shape[0]}  |  Columns : {df.shape[1]}")
+print("Remaining Missing:", df.isnull().sum().sum())
+print("PART 2A.2 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2A.3 — OUTLIER DETECTION & DATA QUALITY
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2A.3 — OUTLIER DETECTION & DATA QUALITY")
+print("=" * 80)
+
+numeric_columns = [c for c in df.select_dtypes(include=np.number).columns
+                   if c != target_column and c not in _SKIP_CLEAN]
+outlier_summary = []
+for col in numeric_columns:
+    if df[col].nunique() <= 1:
+        continue
+    Q1, Q3 = df[col].quantile(0.25), df[col].quantile(0.75)
+    IQR    = Q3 - Q1
+    if IQR == 0:
+        continue
+    lower, upper = Q1 - 1.5 * IQR, Q3 + 1.5 * IQR
+    before       = ((df[col] < lower) | (df[col] > upper)).sum()
+    df[col]      = df[col].clip(lower, upper)
+    after        = ((df[col] < lower) | (df[col] > upper)).sum()
+    outlier_summary.append([col, before, after])
+
+print("\nOutlier Report:")
+print(pd.DataFrame(outlier_summary, columns=["Column", "Outliers Before", "Outliers After"]))
+
+if numeric_columns:
+    skewness  = df[numeric_columns].skew()
+    high_skew = skewness[abs(skewness) > 1]
+    print("\nHighly Skewed Columns:", high_skew.index.tolist() if len(high_skew) else "None")
+
+high_corr = []
+if len(numeric_columns) > 1:
+    corr_matrix = df[numeric_columns].corr()
+    upper       = corr_matrix.abs().where(np.triu(np.ones(corr_matrix.shape), k=1).astype(bool))
+    high_corr   = [col for col in upper.columns if any(upper[col] > 0.95)]
+    print("Highly Correlated Features (>0.95):", high_corr if high_corr else "None")
+
+quality = max(0, 100 - min(df.isnull().sum().sum(), 20)
+                      - min(df.duplicated().sum(), 10)
+                      - len(constant_columns))
+label   = ("Excellent" if quality >= 95 else "Very Good" if quality >= 85
+           else "Good" if quality >= 70 else "Needs More Cleaning")
+print(f"\nData Quality Score: {quality}/100  ({label})")
+
+df.to_csv("cleaned_dataset.csv", index=False)
+try:
+    df.to_excel("cleaned_dataset.xlsx", index=False)
+except Exception:
+    pass
+print("Saved: cleaned_dataset.csv")
+print("PART 2A.3 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2A.4 — ENHANCED ANOMALY DETECTION (ISOLATION FOREST)
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2A.4 — ENHANCED ANOMALY DETECTION (ISOLATION FOREST)")
+print("=" * 80)
+
+numeric_columns      = df.select_dtypes(include=np.number).columns.tolist()
+anomaly_feature_cols = [c for c in numeric_columns
+                        if c != target_column and c not in _SKIP_CLEAN]
+anomaly_summary      = {"method": "IsolationForest"}
+
+if len(anomaly_feature_cols) < 1:
+    print("No numeric columns available for anomaly detection. Skipped.")
+    anomaly_summary.update({"status": "skipped - no numeric feature columns"})
+else:
+    iso_forest = IsolationForest(
+        n_estimators=200,
+        contamination=ANOMALY_CONTAMINATION,
+        random_state=42,
+        n_jobs=-1,
+    )
+    iso_pred   = iso_forest.fit_predict(df[anomaly_feature_cols])
+    iso_scores = iso_forest.decision_function(df[anomaly_feature_cols])
+
+    df["anomaly_score"] = iso_scores
+    df["is_anomaly"]    = np.where(iso_pred == -1, 1, 0)
+
+    n_anomalies   = int(df["is_anomaly"].sum())
+    pct_anomalies = round((n_anomalies / len(df)) * 100, 2)
+    print(f"Anomalies Detected : {n_anomalies} ({pct_anomalies}%)")
+    print(f"Normal Records     : {len(df) - n_anomalies}")
+
+    score_scaler  = MinMaxScaler(feature_range=(0, 100))
+    threat_scores = score_scaler.fit_transform(
+        (-df["anomaly_score"]).values.reshape(-1, 1)
+    ).flatten()
+    df["threat_score"] = threat_scores.round(2)
+
+    def assign_risk_level(score):
+        if score >= 80:   return "Critical"
+        elif score >= 60: return "High"
+        elif score >= 40: return "Medium"
+        else:             return "Low"
+
+    df["risk_level"] = df["threat_score"].apply(assign_risk_level)
+    risk_counts      = df[df["is_anomaly"] == 1]["risk_level"].value_counts().to_dict()
+    print("\nRisk Level Breakdown (anomalies only):")
+    for level in ["Critical", "High", "Medium", "Low"]:
+        print(f"  {level:10s}: {risk_counts.get(level, 0)}")
+
+    abs_scores       = np.abs(df["anomaly_score"])
+    max_abs          = abs_scores.max() if abs_scores.max() != 0 else 1.0
+    df["confidence"] = ((abs_scores / max_abs) * 100).round(2)
+
+    feature_data = df[anomaly_feature_cols]
+    feat_mean    = feature_data.mean()
+    feat_std     = feature_data.std().replace(0, 1)
+
+    def explain_record(row):
+        z_scores = ((row - feat_mean) / feat_std).abs()
+        top5     = z_scores.nlargest(5)
+        reasons  = []
+        for feat, z_val in top5.items():
+            direction = "High" if row[feat] > feat_mean[feat] else "Low"
+            reasons.append(f"{feat}: {direction} ({round(z_val, 2)}\u03c3)")
+        return reasons
+
+    print("Calculating per-record explanations …")
+    df["anomaly_reason"] = [explain_record(row) for _, row in feature_data.iterrows()]
+
+    RECOMMENDATIONS = {
+        "Critical": [
+            "Block source IP immediately",
+            "Inspect DNS / network traffic logs",
+            "Review and tighten firewall rules",
+            "Escalate to Tier-2 SOC analyst",
+            "Enable rate limiting on affected endpoint",
+        ],
+        "High": [
+            "Investigate user / device activity",
+            "Monitor traffic for 24 hours",
+            "Review authentication logs",
+            "Alert network security team",
+        ],
+        "Medium": [
+            "Flag for manual review",
+            "Correlate with other anomaly events",
+            "Monitor source IP for repeated behaviour",
+        ],
+        "Low": [
+            "Log and continue monitoring",
+            "No immediate action required",
+        ],
+    }
+    df["recommendation"] = df["risk_level"].apply(lambda r: RECOMMENDATIONS.get(r, ["Monitor"]))
+
+    if ATTACK_LABEL_COL in df.columns:
+        breakdown = (
+            df.groupby(ATTACK_LABEL_COL)["is_anomaly"]
+              .agg(["sum", "count"])
+              .rename(columns={"sum": "anomalies", "count": "total"})
+        )
+        breakdown["pct"]   = (breakdown["anomalies"] / breakdown["total"] * 100).round(2)
+        anomaly_by_class   = [
+            {
+                "attack_class": str(idx),
+                "anomalies":    int(row["anomalies"]),
+                "total":        int(row["total"]),
+                "pct":          float(row["pct"]),
+            }
+            for idx, row in breakdown.iterrows()
+        ]
+        print("\nAnomalies by Attack Class:\n", breakdown)
+    else:
+        anomaly_by_class = []
+
+    anomaly_rows    = df[df["is_anomaly"] == 1][anomaly_feature_cols]
+    global_z        = ((anomaly_rows - feat_mean) / feat_std).abs().mean()
+    top_features    = global_z.sort_values(ascending=False).head(10)
+
+    _top_sum = top_features.sum()
+    if pd.isna(_top_sum) or _top_sum == 0:
+        top_feature_pct = pd.Series(0.0, index=top_features.index)
+    else:
+        top_feature_pct = (top_features / _top_sum * 100).round(1)
+
+    top_features_list = [
+        {"feature": feat, "contribution_pct": float(pct) if pd.notna(pct) else 0.0}
+        for feat, pct in top_feature_pct.items()
+    ]
+    print("\nTop Contributing Features (across all anomalies):")
+    for item in top_features_list:
+        pct = item["contribution_pct"]
+        bar_len = int(pct / 2) if pd.notna(pct) else 0
+        bar = "█" * bar_len
+        print(f"  {item['feature']:30s} {bar}  {pct}%")
+
+    if ATTACK_LABEL_COL in df.columns and df[df["is_anomaly"] == 1][ATTACK_LABEL_COL].nunique() > 0:
+        top_attack = str(
+            df[df["is_anomaly"] == 1][ATTACK_LABEL_COL].value_counts().idxmax()
+        )
+    else:
+        top_attack = "Unknown"
+
+    anomalies_df = df[df["is_anomaly"] == 1].copy()
+    export_cols  = (
+        [target_column, ATTACK_LABEL_COL,
+         "anomaly_score", "threat_score", "risk_level", "confidence"]
+        + anomaly_feature_cols
+        + ["anomaly_reason", "recommendation"]
+    )
+    export_cols       = [c for c in export_cols if c in anomalies_df.columns]
+    anomalies_export  = anomalies_df[export_cols].copy()
+    anomalies_export["anomaly_reason"]  = anomalies_export["anomaly_reason"].apply(
+        lambda x: " | ".join(x) if isinstance(x, list) else x)
+    anomalies_export["recommendation"] = anomalies_export["recommendation"].apply(
+        lambda x: " | ".join(x) if isinstance(x, list) else x)
+    anomalies_export.to_csv("anomalies_report.csv", index=True)
+    print(f"\nSaved: anomalies_report.csv  ({n_anomalies} rows)")
+
+    plt.figure(figsize=(8, 5))
+    plt.hist(df["anomaly_score"], bins=40, color="#2196F3", edgecolor="white")
+    plt.axvline(x=0, color="red", linestyle="--", label="Decision boundary (0)")
+    plt.title("Isolation Forest — Anomaly Score Distribution")
+    plt.xlabel("Anomaly Score  (lower = more anomalous)")
+    plt.ylabel("Count")
+    plt.legend()
+    plt.tight_layout()
+    plt.savefig("anomaly_score_dist.png", dpi=120)
+    plt.close()
+
+    records_detail = []
+    for idx, row in df[df["is_anomaly"] == 1].iterrows():
+        pred_label = str(row[ATTACK_LABEL_COL]) if ATTACK_LABEL_COL in row else "Unknown"
+
+        record = {
+            "record_id":       int(idx),
+            "prediction":      pred_label,
+            "isolation_score": round(float(row["anomaly_score"]), 4),
+            "threat_score":    round(float(row["threat_score"]), 1),
+            "risk_level":      str(row["risk_level"]),
+            "confidence":      round(float(row["confidence"]), 1),
+            "reasons":         (row["anomaly_reason"]
+                                if isinstance(row["anomaly_reason"], list)
+                                else [str(row["anomaly_reason"])]),
+            "recommendation":  (row["recommendation"]
+                                if isinstance(row["recommendation"], list)
+                                else [str(row["recommendation"])]),
+        }
+        for feat in anomaly_feature_cols[:10]:
+            if feat in row:
+                record[feat] = round(float(row[feat]), 4)
+        records_detail.append(record)
+
+    anomaly_summary.update({
+        "status":               "completed",
+        "numeric_columns_used": anomaly_feature_cols,
+        "contamination":        ANOMALY_CONTAMINATION,
+        "summary": {
+            "total_records":    int(len(df)),
+            "anomalies":        n_anomalies,
+            "normal":           int(len(df) - n_anomalies),
+            "anomaly_rate_pct": pct_anomalies,
+        },
+        "top_attack":  top_attack,
+        "risk_breakdown": {
+            "Critical": int(risk_counts.get("Critical", 0)),
+            "High":     int(risk_counts.get("High",     0)),
+            "Medium":   int(risk_counts.get("Medium",   0)),
+            "Low":      int(risk_counts.get("Low",      0)),
+        },
+        "score_stats": {
+            "isolation_score_min":  float(df["anomaly_score"].min()),
+            "isolation_score_max":  float(df["anomaly_score"].max()),
+            "isolation_score_mean": float(df["anomaly_score"].mean()),
+            "threat_score_mean":    float(df[df["is_anomaly"] == 1]["threat_score"].mean()),
+            "confidence_mean":      float(df[df["is_anomaly"] == 1]["confidence"].mean()),
+        },
+        "top_features":              top_features_list,
+        "anomalies_by_target_class": anomaly_by_class,
+        "records":                   records_detail,
+        "anomalies_report_file":     "anomalies_report.csv",
+    })
+
+    print("\nANOMALY DETECTION SUMMARY")
+    print(f"  Total Records    : {len(df)}")
+    print(f"  Anomalies Found  : {n_anomalies}  ({pct_anomalies}%)")
+    print(f"  Top Attack Type  : {top_attack}")
+    print(f"  Avg Threat Score : {anomaly_summary['score_stats']['threat_score_mean']:.1f}/100")
+    print(f"  Avg Confidence   : {anomaly_summary['score_stats']['confidence_mean']:.1f}%")
+    print(f"  Risk Breakdown   : {anomaly_summary['risk_breakdown']}")
+
+print("\nPART 2A.4 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2B.1 — FEATURE ENGINEERING & CLASS BALANCING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2B.1 — FEATURE ENGINEERING")
+print("=" * 80)
+
+print("Target Column (reused from Part 1):", target_column)
+
+anomaly_diagnostic_cols = [c for c in [
+    "anomaly_score", "is_anomaly", "threat_score", "risk_level",
+    "confidence", "anomaly_reason", "recommendation", ATTACK_LABEL_COL,
+    f"{target_column}_raw"
+] if c in df.columns]
+
+X = df.drop(columns=[target_column] + anomaly_diagnostic_cols)
+y = df[target_column]
+
+numeric_columns     = X.select_dtypes(include=np.number).columns.tolist()
+categorical_columns = X.select_dtypes(include=["object", "category"]).columns.tolist()
+print("Numeric Features     :", len(numeric_columns))
+print("Categorical Features :", len(categorical_columns))
+print("Anomaly Cols Excluded:", anomaly_diagnostic_cols if anomaly_diagnostic_cols else "None")
+
+target_encoder = LabelEncoder()
+y              = target_encoder.fit_transform(y)
+print("\nTarget Classes:")
+for i, name in enumerate(target_encoder.classes_):
+    decoded = _make_label(name, target_column, DATASET_LABEL_MAP)
+    print(f"  {i} → {name}  (display: {decoded})")
+
+if categorical_columns:
+    X = pd.get_dummies(X, columns=categorical_columns, drop_first=True)
+    print(f"One-Hot Encoding done. Total Features: {X.shape[1]}")
+
+dt_cols = X.select_dtypes(include=["datetime64[ns]"]).columns.tolist()
+if dt_cols:
+    X.drop(columns=dt_cols, inplace=True)
+
+bool_cols = X.select_dtypes(include=["bool"]).columns.tolist()
+if bool_cols:
+    X[bool_cols] = X[bool_cols].astype(int)
+
+distribution = Counter(y)
+largest      = max(distribution.values())
+smallest     = min(distribution.values())
+ratio        = largest / smallest
+print(f"\nClass Distribution (pre-split): {dict(distribution)}")
+print(f"Imbalance Ratio (informational): {round(ratio, 2)}")
+print("Note: balancing happens AFTER split in Part 3.1 to prevent leakage.")
+
+processed = pd.DataFrame(X)
+processed[target_column] = y
+processed.to_csv("processed_dataset.csv", index=False)
+try:
+    processed.to_excel("processed_dataset.xlsx", index=False)
+except Exception:
+    pass
+print("Saved: processed_dataset.csv")
+print("PART 2B.1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 2B.2 — VISUALISATION & PREPROCESSING REPORT
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 2B.2 — DATA VISUALISATION")
+print("=" * 80)
+
+decoded_classes = [
+    _make_label(cls, target_column, DATASET_LABEL_MAP)
+    for cls in target_encoder.classes_
+]
+
+plt.figure(figsize=(8, 5))
+plt.bar(range(len(np.unique(y))), np.bincount(y))
+plt.xticks(range(len(decoded_classes)), decoded_classes, rotation=45, ha="right")
+plt.title("Target Class Distribution")
+plt.xlabel("Classes")
+plt.ylabel("Count")
+plt.tight_layout()
+plt.savefig("class_distribution.png", dpi=120)
+plt.close()
+
+numeric_features = processed.drop(columns=[target_column]).select_dtypes(include=np.number)
+if len(numeric_features.columns) > 0:
+    numeric_features.hist(figsize=(15, 12), bins=20)
+    plt.tight_layout()
+    plt.savefig("feature_histograms.png", dpi=100)
+    plt.close()
+
+if len(numeric_features.columns) > 1:
+    plt.figure(figsize=(12, 8))
+    sns.heatmap(numeric_features.corr(), cmap="coolwarm", center=0, square=True)
+    plt.title("Correlation Heatmap")
+    plt.tight_layout()
+    plt.savefig("correlation_heatmap.png", dpi=100)
+    plt.close()
+
+variance    = numeric_features.var()
+variance_df = pd.DataFrame({"Feature": variance.index, "Variance": variance.values})
+variance_df = variance_df.sort_values("Variance", ascending=False)
+low_variance = variance_df[variance_df["Variance"] < 0.0001]["Feature"].tolist()
+if low_variance:
+    processed.drop(columns=low_variance, inplace=True, errors="ignore")
+    print("Low Variance Features Removed:", low_variance)
+else:
+    print("No Low Variance Features Found.")
+
+joblib.dump(target_encoder, "target_encoder.pkl")
+processed.to_csv("final_preprocessed_dataset.csv", index=False)
+try:
+    processed.to_excel("final_preprocessed_dataset.xlsx", index=False)
+except Exception:
+    pass
+print("Saved: final_preprocessed_dataset.csv  |  target_encoder.pkl")
+print("PART 2B.2 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 3.1 — TRAIN / TEST SPLIT & SCALING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.1 — PREPARING DATA FOR MACHINE LEARNING")
+print("=" * 80)
+
+df_proc            = pd.read_csv("final_preprocessed_dataset.csv")
+target_column_proc = target_column if target_column in df_proc.columns else df_proc.columns[-1]
+
+leakage_keywords = ["prediction", "predicted", "output", "result",
+                     "label_encoded", "target_encoded"]
+possible_leakage = [col for col in df_proc.columns
+                    if col != target_column_proc
+                    and any(w in col.lower() for w in leakage_keywords)]
+if possible_leakage:
+    df_proc.drop(columns=possible_leakage, inplace=True)
+    print("Leakage Columns Removed:", possible_leakage)
+
+X_proc = df_proc.drop(columns=[target_column_proc])
+y_proc = df_proc[target_column_proc].values
+
+dt_drop = ["transaction_datetime", "business_day"]
+X_proc.drop(columns=[c for c in dt_drop if c in X_proc.columns], inplace=True, errors="ignore")
+
+# ── FIX #1: safe_stratified_split now guarantees a contiguous
+#    0..k-1 label space (see the helper above), so XGBoost and
+#    every other classifier downstream get a clean class set no
+#    matter how rare classes were merged.
+X_train, X_test, y_train, y_test = safe_stratified_split(
+    X_proc, y_proc, test_size=0.20, random_state=42
+)
+print(f"Training Samples : {len(X_train)}")
+print(f"Testing Samples  : {len(X_test)}")
+print("Training Distribution:", dict(Counter(y_train)))
+print("Testing Distribution :", dict(Counter(y_test)))
+
+train_distribution    = Counter(y_train)
+train_ratio           = max(train_distribution.values()) / min(train_distribution.values())
+balancing_method_used = "None (already balanced)"
+
+if train_ratio > 1.5:
+    try:
+        from imblearn.over_sampling import SMOTE, RandomOverSampler
+        if min(train_distribution.values()) >= 6:
+            print("Applying SMOTE to training data only …")
+            X_train, y_train      = SMOTE(random_state=42).fit_resample(X_train, y_train)
+            balancing_method_used = "SMOTE"
+        else:
+            print("Applying RandomOverSampler to training data only …")
+            X_train, y_train      = RandomOverSampler(random_state=42).fit_resample(X_train, y_train)
+            balancing_method_used = "RandomOverSampler"
+        print("Balanced Training Distribution:", dict(Counter(y_train)))
+    except ImportError:
+        print("imbalanced-learn not installed. Run: pip install imbalanced-learn")
+        balancing_method_used = "Skipped (imbalanced-learn not installed)"
+
+X_train_unscaled = X_train.copy()
+X_test_unscaled  = X_test.copy()
+
+numeric_cols_ml = X_train.select_dtypes(include=np.number).columns
+scaler_ml       = StandardScaler()
+X_train_scaled  = X_train.copy()
+X_test_scaled   = X_test.copy()
+X_train_scaled[numeric_cols_ml] = scaler_ml.fit_transform(X_train[numeric_cols_ml])
+X_test_scaled[numeric_cols_ml]  = scaler_ml.transform(X_test[numeric_cols_ml])
+joblib.dump(scaler_ml, "scaler.pkl")
+
+print("Balancing Method Used:", balancing_method_used)
+print("PART 3.1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  SHARED EVALUATE FUNCTION
+# ==============================================================
+results          = []
+trained_models   = {}
+predictions_dict = {}
+
+MODEL_REASONS = {
+    "Logistic Regression":    "Linear boundary. Good generalisation.",
+    "Decision Tree":          "Non-linear decision boundaries.",
+    "Random Forest":          "Ensemble bagging — reduced overfitting.",
+    "Extra Trees":            "Randomised splits — fast ensemble.",
+    "XGBoost":                "Gradient boosting with strong regularisation.",
+    "Gradient Boosting":      "Sequential boosting corrected previous mistakes.",
+    "HistGradientBoosting":   "Histogram optimisation — efficient on large data.",
+    "Support Vector Machine": "Max-margin classifier with RBF kernel.",
+    "Hard Voting":            "Majority vote across top individual models.",
+    "Soft Voting":            "Probability-weighted vote across top models.",
+    "Bagging":                "Variance reduction via bootstrap aggregation.",
+    "AdaBoost":               "Iterative boosting of weak learners.",
+    "Stacking":               "Meta-learner combines diverse base models.",
+}
+
+
+def evaluate_model(model, model_name, use_scaled=False):
+    print("\n" + "=" * 80)
+    print(model_name)
+    print("=" * 80)
+    Xtr, Xte = (X_train_scaled, X_test_scaled) if use_scaled \
+               else (X_train_unscaled, X_test_unscaled)
+    t0 = time.time(); model.fit(Xtr, y_train); train_t = time.time() - t0
+    t0 = time.time(); y_pred = model.predict(Xte); pred_t  = time.time() - t0
+    acc  = accuracy_score(y_test, y_pred)
+    prec = precision_score(y_test, y_pred, average="weighted", zero_division=0)
+    rec  = recall_score(y_test, y_pred, average="weighted", zero_division=0)
+    f1   = f1_score(y_test, y_pred, average="weighted", zero_division=0)
+    roc  = np.nan
+    if len(np.unique(y_test)) == 2 and hasattr(model, "predict_proba"):
+        roc = roc_auc_score(y_test, model.predict_proba(Xte)[:, 1])
+    print(f"  Accuracy      : {acc:.4f}")
+    print(f"  Precision     : {prec:.4f}")
+    print(f"  Recall        : {rec:.4f}")
+    print(f"  Weighted F1   : {f1:.4f}")
+    if not np.isnan(roc):
+        print(f"  ROC-AUC       : {roc:.4f}")
+    print(f"  Training Time : {train_t:.4f} sec")
+    print(f"  Predict Time  : {pred_t:.4f} sec")
+    print("\nClassification Report:\n", classification_report(y_test, y_pred))
+    print("Confusion Matrix:\n",        confusion_matrix(y_test, y_pred))
+    perf_r  = ("Excellent separation." if f1 >= 0.95 else
+                "Good discrimination."  if f1 >= 0.85 else "Scope for improvement.")
+    speed_r = "Very fast training." if train_t < 1 else "Heavier computation."
+    model_r = MODEL_REASONS.get(model_name, "")
+    reason  = " ".join([perf_r, speed_r, model_r])
+    print("\nReason:", reason)
+    results.append({
+        "Type": "Individual", "Model": model_name,
+        "Accuracy": acc, "Precision": prec, "Recall": rec,
+        "Weighted_F1": f1, "ROC_AUC": roc,
+        "Training_Time": train_t, "Prediction_Time": pred_t,
+        "Reason": reason,
+    })
+    trained_models[model_name]   = model
+    predictions_dict[model_name] = y_pred
+
+
+# ==============================================================
+#  PART 3.2 — LOGISTIC REGRESSION, DECISION TREE, RANDOM FOREST
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.2 — INDIVIDUAL ML MODELS")
+print("=" * 80)
+
+evaluate_model(LogisticRegression(max_iter=1000, random_state=42),
+               "Logistic Regression", use_scaled=True)
+evaluate_model(DecisionTreeClassifier(max_depth=20, random_state=42),
+               "Decision Tree", use_scaled=False)
+evaluate_model(RandomForestClassifier(n_estimators=300, random_state=42, n_jobs=-1),
+               "Random Forest", use_scaled=False)
+print("PART 3.2 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 3.3A.1 — XGBOOST
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.3A.1 — XGBOOST")
+print("=" * 80)
+
+rows         = len(X_train_unscaled)
+dataset_type = "Small" if rows < 10_000 else "Medium" if rows < 100_000 else "Large"
+xgb_est      = {"Small": 200, "Medium": 300, "Large": 500}[dataset_type]
+xgb_depth    = {"Small": 6,   "Medium": 8,   "Large": 10}[dataset_type]
+
+try:
+    from xgboost import XGBClassifier
+    n_classes  = len(np.unique(y_train))
+    xgb_kwargs = dict(n_estimators=xgb_est, learning_rate=0.1,
+                      max_depth=xgb_depth, subsample=0.8,
+                      colsample_bytree=0.8, random_state=42, n_jobs=-1)
+    if n_classes > 2:
+        xgb_kwargs.update(objective="multi:softprob", num_class=n_classes, eval_metric="mlogloss")
+    else:
+        xgb_kwargs.update(objective="binary:logistic", eval_metric="logloss")
+    evaluate_model(XGBClassifier(**xgb_kwargs), "XGBoost", use_scaled=False)
+except ImportError:
+    print("XGBoost not installed. Run: pip install xgboost")
+print("PART 3.3A.1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 3.3A.2 — GRADIENT BOOSTING & HIST GRADIENT BOOSTING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.3A.2 — BOOSTING MODELS")
+print("=" * 80)
+
+rows         = len(X_train_unscaled)
+dataset_size = "Small" if rows < 10_000 else "Medium" if rows < 100_000 else "Large"
+
+gb_default = "y" if TRAIN_HEAVY_MODELS_ON_LARGE_DATA else "n"
+choice     = "y"
+if dataset_size == "Large":
+    choice = safe_input("Large dataset — GB can be slow. Train? (y/n): ", default=gb_default).lower()
+
+if choice == "y":
+    gb_cfg     = {"Small": (150, 3), "Medium": (250, 5), "Large": (300, 6)}
+    gb_e, gb_d = gb_cfg[dataset_size]
+    evaluate_model(
+        GradientBoostingClassifier(n_estimators=gb_e, learning_rate=0.1, max_depth=gb_d, random_state=42),
+        "Gradient Boosting", use_scaled=False)
+else:
+    print("Gradient Boosting Skipped.")
+
+hgb_iters = {"Small": 150, "Medium": 250, "Large": 400}[dataset_size]
+evaluate_model(
+    HistGradientBoostingClassifier(max_iter=hgb_iters, learning_rate=0.1, random_state=42),
+    "HistGradientBoosting", use_scaled=False)
+print("PART 3.3A.2 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 3.3B.1 — EXTRA TREES
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.3B.1 — EXTRA TREES")
+print("=" * 80)
+
+rows         = len(X_train_unscaled)
+dataset_size = "Small" if rows < 10_000 else "Medium" if rows < 100_000 else "Large"
+et_est       = {"Small": 200, "Medium": 300, "Large": 500}[dataset_size]
+evaluate_model(
+    ExtraTreesClassifier(n_estimators=et_est, random_state=42, n_jobs=-1),
+    "Extra Trees", use_scaled=False)
+print("PART 3.3B.1 COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 3.3B.2A — SUPPORT VECTOR MACHINE
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 3.3B.2A — SUPPORT VECTOR MACHINE")
+print("=" * 80)
+
+rows         = len(X_train_scaled)
+dataset_size = "Small" if rows < 10_000 else "Medium" if rows < 50_000 else "Large"
+train_svm    = True
+svm_default  = "y" if TRAIN_HEAVY_MODELS_ON_LARGE_DATA else "n"
+if dataset_size == "Large":
+    choice    = safe_input("Large dataset — SVM may be slow. Train? (y/n): ", default=svm_default).lower()
+    train_svm = (choice == "y")
+
+if train_svm:
+    evaluate_model(
+        SVC(kernel="rbf", C=1.0, gamma="scale", probability=True, random_state=42),
+        "Support Vector Machine", use_scaled=True)
+else:
+    print("Support Vector Machine Skipped.")
+    results.append({
+        "Type": "Individual", "Model": "Support Vector Machine",
+        "Accuracy": np.nan, "Precision": np.nan, "Recall": np.nan,
+        "Weighted_F1": np.nan, "ROC_AUC": np.nan,
+        "Training_Time": np.nan, "Prediction_Time": np.nan,
+        "Reason": "Skipped — dataset too large.",
+    })
+
+results_df = (pd.DataFrame(results).dropna(subset=["Weighted_F1"])
+                .sort_values("Weighted_F1", ascending=False).reset_index(drop=True))
+print("\nFINAL INDIVIDUAL MODEL RANKING")
+for i, row in results_df.iterrows():
+    print(f"  {i+1}. {row['Model']:<30} Accuracy={row['Accuracy']:.4f} | F1={row['Weighted_F1']:.4f}")
+
+results_df.to_csv("Individual_Model_Results.csv", index=False)
+try:
+    results_df.to_excel("Individual_Model_Results.xlsx", index=False)
+except Exception:
+    pass
+print("Saved: Individual_Model_Results.csv")
+print("PART 3.3B.2A COMPLETED SUCCESSFULLY")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 4.1A — HARD VOTING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 4.1A — HARD VOTING")
+print("=" * 80)
+
+ensemble_information = {}
+
+available_models_map = {
+    "Logistic Regression": Pipeline([("scaler", StandardScaler()),
+                                      ("clf", LogisticRegression(max_iter=1000, random_state=42))]),
+    "Decision Tree":       DecisionTreeClassifier(random_state=42),
+    "Random Forest":       RandomForestClassifier(n_estimators=300, random_state=42, n_jobs=-1),
+    "Extra Trees":         ExtraTreesClassifier(n_estimators=300, random_state=42, n_jobs=-1),
+    "Gradient Boosting":   GradientBoostingClassifier(random_state=42),
+}
+try:
+    from xgboost import XGBClassifier
+    _nc     = len(np.unique(y_train))
+    _xgb_kw = dict(random_state=42, n_estimators=300)
+    if _nc > 2:
+        _xgb_kw.update(objective="multi:softprob", num_class=_nc, eval_metric="mlogloss")
+    else:
+        _xgb_kw.update(objective="binary:logistic", eval_metric="logloss")
+    available_models_map["XGBoost"] = XGBClassifier(**_xgb_kw)
+except ImportError:
+    pass
+
+top_models    = (pd.DataFrame(results).dropna(subset=["Weighted_F1"])
+                   .sort_values("Weighted_F1", ascending=False)["Model"].head(3).tolist())
+estimators_hv = [(m.lower().replace(" ", "_"), available_models_map[m])
+                 for m in top_models if m in available_models_map]
+combination_hv = [m for m in top_models if m in available_models_map]
+
+if len(estimators_hv) < 2:
+    estimators_hv  = [("rf", RandomForestClassifier(n_estimators=300, random_state=42)),
+                      ("dt", DecisionTreeClassifier(random_state=42)),
+                      ("lr", Pipeline([("scaler", StandardScaler()),
+                                        ("clf", LogisticRegression(max_iter=1000))]))]
+    combination_hv = ["Random Forest", "Decision Tree", "Logistic Regression"]
+
+print("Hard Voting Combination:", combination_hv)
+evaluate_model(VotingClassifier(estimators=estimators_hv, voting="hard", n_jobs=-1),
+               "Hard Voting", use_scaled=False)
+ensemble_information["Hard Voting"] = {"Combination": combination_hv}
+print("PART 4.1A COMPLETED")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 4.1B — SOFT VOTING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 4.1B — SOFT VOTING")
+print("=" * 80)
+
+soft_models_map = {
+    "Logistic Regression":    Pipeline([("scaler", StandardScaler()),
+                                         ("clf", LogisticRegression(max_iter=1000, random_state=42))]),
+    "Decision Tree":          DecisionTreeClassifier(random_state=42),
+    "Random Forest":          RandomForestClassifier(n_estimators=300, random_state=42, n_jobs=-1),
+    "Extra Trees":            ExtraTreesClassifier(n_estimators=300, random_state=42, n_jobs=-1),
+    "Gradient Boosting":      GradientBoostingClassifier(random_state=42),
+    "HistGradientBoosting":   HistGradientBoostingClassifier(random_state=42),
+    "Support Vector Machine": Pipeline([("scaler", StandardScaler()),
+                                         ("clf", SVC(probability=True, kernel="rbf", random_state=42))]),
+}
+try:
+    from xgboost import XGBClassifier
+    _nc2    = len(np.unique(y_train))
+    _xgb_kw2 = dict(random_state=42, n_estimators=300, learning_rate=0.1)
+    if _nc2 > 2:
+        _xgb_kw2.update(objective="multi:softprob", num_class=_nc2, eval_metric="mlogloss")
+    else:
+        _xgb_kw2.update(objective="binary:logistic", eval_metric="logloss")
+    soft_models_map["XGBoost"] = XGBClassifier(**_xgb_kw2)
+except ImportError:
+    pass
+
+ranked_models  = (pd.DataFrame(results).dropna(subset=["Weighted_F1"])
+                    .sort_values("Weighted_F1", ascending=False)["Model"].tolist())
+estimators_sv  = []
+combination_sv = []
+for m in ranked_models:
+    if m in soft_models_map and hasattr(soft_models_map[m], "predict_proba"):
+        estimators_sv.append((m.lower().replace(" ", "_"), soft_models_map[m]))
+        combination_sv.append(m)
+        if len(estimators_sv) == 3:
+            break
+
+if len(estimators_sv) < 2:
+    estimators_sv  = [("lr", Pipeline([("scaler", StandardScaler()),
+                                        ("clf", LogisticRegression(max_iter=1000))])),
+                      ("rf", RandomForestClassifier(n_estimators=300, random_state=42))]
+    combination_sv = ["Logistic Regression", "Random Forest"]
+
+print("Soft Voting Combination:", combination_sv)
+evaluate_model(VotingClassifier(estimators=estimators_sv, voting="soft", n_jobs=-1),
+               "Soft Voting", use_scaled=False)
+ensemble_information["Soft Voting"] = {"Combination": combination_sv}
+print("PART 4.1B COMPLETED")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 4.2 — BAGGING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 4.2 — BAGGING")
+print("=" * 80)
+
+try:
+    bagging = BaggingClassifier(estimator=DecisionTreeClassifier(random_state=42),
+                                n_estimators=200, random_state=42, n_jobs=-1)
+except TypeError:
+    bagging = BaggingClassifier(base_estimator=DecisionTreeClassifier(random_state=42),
+                                n_estimators=200, random_state=42, n_jobs=-1)
+evaluate_model(bagging, "Bagging", use_scaled=False)
+ensemble_information["Bagging"] = {"Combination": ["Decision Tree × 200 bootstrap samples"]}
+print("PART 4.2 COMPLETED")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 4.3 — ADABOOST
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 4.3 — ADABOOST")
+print("=" * 80)
+
+try:
+    adaboost = AdaBoostClassifier(
+        estimator=DecisionTreeClassifier(max_depth=2, random_state=42),
+        n_estimators=200, learning_rate=0.5, random_state=42)
+except TypeError:
+    adaboost = AdaBoostClassifier(
+        base_estimator=DecisionTreeClassifier(max_depth=2, random_state=42),
+        n_estimators=200, learning_rate=0.5, random_state=42)
+evaluate_model(adaboost, "AdaBoost", use_scaled=False)
+ensemble_information["AdaBoost"] = {"Combination": ["Weak Decision Tree (depth=2) × 200"]}
+print("PART 4.3 COMPLETED")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 4.4 — STACKING
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 4.4 — STACKING")
+print("=" * 80)
+
+stacking = StackingClassifier(
+    estimators=[
+        ("rf", RandomForestClassifier(n_estimators=200, random_state=42)),
+        ("et", ExtraTreesClassifier(n_estimators=200, random_state=42)),
+        ("gb", GradientBoostingClassifier(random_state=42)),
+    ],
+    final_estimator=LogisticRegression(max_iter=1000),
+    n_jobs=-1,
+)
+evaluate_model(stacking, "Stacking", use_scaled=False)
+ensemble_information["Stacking"] = {
+    "Combination": ["Random Forest", "Extra Trees", "Gradient Boosting", "Meta: Logistic Regression"]
+}
+print("PART 4.4 COMPLETED")
+print("=" * 80)
+
+
+# ==============================================================
+#  PART 5 — FINAL MODEL COMPARISON
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 5 — FINAL MODEL COMPARISON")
+print("=" * 80)
+
+results_df = (pd.DataFrame(results).dropna(subset=["Weighted_F1"])
+                .sort_values("Weighted_F1", ascending=False).reset_index(drop=True))
+print(results_df[["Model", "Accuracy", "Precision", "Recall",
+                   "Weighted_F1", "Training_Time"]].to_string(index=True))
+
+
+# ==============================================================
+#  PART 6 — BEST INDIVIDUAL vs BEST ENSEMBLE
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 6 — BEST MODELS")
+print("=" * 80)
+
+ensemble_names  = {"Hard Voting", "Soft Voting", "Bagging", "AdaBoost", "Stacking"}
+individual_df   = results_df[~results_df["Model"].isin(ensemble_names)]
+ensemble_df     = results_df[ results_df["Model"].isin(ensemble_names)]
+
+best_individual = individual_df.iloc[0]
+best_ensemble   = ensemble_df.iloc[0] if len(ensemble_df) > 0 else None
+
+print("Best Individual :", best_individual["Model"],
+      " | F1:", round(best_individual["Weighted_F1"], 4))
+if best_ensemble is not None:
+    print("Best Ensemble   :", best_ensemble["Model"],
+          " | F1:", round(best_ensemble["Weighted_F1"], 4))
+
+
+# ==============================================================
+#  PART 7 — FINAL WINNER
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 7 — FINAL WINNER")
+print("=" * 80)
+
+if best_ensemble is not None and best_ensemble["Weighted_F1"] >= best_individual["Weighted_F1"]:
+    winner      = best_ensemble["Model"]
+    winner_type = "Ensemble Model"
+else:
+    winner      = best_individual["Model"]
+    winner_type = "Individual Model"
+
+print("Winner Type :", winner_type)
+print("Winner      :", winner)
+
+
+# ==============================================================
+#  PART 8 — WHY THIS MODEL WON
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 8 — WHY THIS MODEL WON")
+print("=" * 80)
+
+if winner_type == "Ensemble Model":
+    print("1. Combines multiple models → reduces bias & variance")
+    print("2. More stable predictions on unseen data")
+    print("3. Captures complex patterns from different learners")
+    print("4. Reduces overfitting risk")
+else:
+    print("1. Single model fits the dataset patterns very well")
+    print("2. Less complexity → better generalisation")
+    print("3. Ensemble did not add significant improvement")
+print("\nModel-specific reason:", MODEL_REASONS.get(winner, "N/A"))
+
+
+# ==============================================================
+#  PART 9 — SAVE FINAL RESULTS & MODEL
+# ==============================================================
+print("\n" + "=" * 80)
+print("PART 9 — SAVING OUTPUTS")
+print("=" * 80)
+
+results_df.to_csv("FINAL_RESULTS.csv", index=False)
+
+best_model_name = best_individual["Model"]
+if best_model_name in trained_models:
+    joblib.dump(trained_models[best_model_name], "BEST_MODEL.pkl")
+    print("Saved: BEST_MODEL.pkl  (", best_model_name, ")")
+
+model_results_export = results_df.to_dict(orient="records")
+
+full_report = {
+    "model_results":         model_results_export,
+    "ensemble_combinations": ensemble_information,
+    "best_individual_model": best_model_name,
+    "best_ensemble_model":   best_ensemble["Model"] if best_ensemble is not None else None,
+    "final_winner":          winner,
+    "winner_type":           winner_type,
+
+    "label_map": DATASET_LABEL_MAP,
+    "label_map_inv": DATASET_LABEL_MAP_INV,
+    "target_column": target_column,
+    "target_column_was_auto_binned": CONTINUOUS_TARGET_DETECTED,
+    "target_classes": [
+        {
+            "encoded":  int(i),
+            "raw":      str(cls),
+            "display":  _make_label(cls, target_column, DATASET_LABEL_MAP),
+        }
+        for i, cls in enumerate(target_encoder.classes_)
+    ],
+
+    "anomaly_detection": anomaly_summary,
+
+    "class_balancing": {
+        "method_used": balancing_method_used,
+        "applied_to":  "training fold only (test fold left untouched)",
+    },
+}
+
+with open("FULL_REPORT.json", "w") as f:
+    json.dump(full_report, f, indent=4, default=str)
+
+print("Saved: FINAL_RESULTS.csv")
+print("Saved: FULL_REPORT.json")
+if anomaly_summary.get("status") == "completed":
+    s = anomaly_summary
+    print(f"  → {s['summary']['anomalies']} anomalies "
+          f"({s['summary']['anomaly_rate_pct']}%)  "
+          f"| Top Attack: {s['top_attack']}  "
+          f"| Risk breakdown: {s['risk_breakdown']}")
+    print(f"  → Per-record detail in FULL_REPORT.json → 'records' array ({len(s['records'])} entries)")
+    print("  → anomalies_report.csv — detailed per-anomaly CSV with threat score, risk, reasons")
+
+print("\n" + "=" * 80)
+print("  SHIELD v3.2 PIPELINE COMPLETED SUCCESSFULLY")
+print("=" * 80)
