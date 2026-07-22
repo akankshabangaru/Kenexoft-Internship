@@ -1,0 +1,3619 @@
+{
+    "model_results": [
+        {
+            "Type": "Individual",
+            "Model": "Gradient Boosting",
+            "Accuracy": 1.0,
+            "Precision": 1.0,
+            "Recall": 1.0,
+            "Weighted_F1": 1.0,
+            "ROC_AUC": 1.0,
+            "Training_Time": 10.900559425354004,
+            "Prediction_Time": 0.016986370086669922,
+            "Reason": "Excellent separation. Heavier computation. Sequential boosting corrected previous mistakes."
+        },
+        {
+            "Type": "Individual",
+            "Model": "HistGradientBoosting",
+            "Accuracy": 0.9976133651551312,
+            "Precision": 0.9976191862157285,
+            "Recall": 0.9976133651551312,
+            "Weighted_F1": 0.9975520160170329,
+            "ROC_AUC": 0.9997555012224938,
+            "Training_Time": 22.379536628723145,
+            "Prediction_Time": 0.01684737205505371,
+            "Reason": "Excellent separation. Heavier computation. Histogram optimisation \u2014 efficient on large data."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Decision Tree",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": 0.9,
+            "Training_Time": 0.11532354354858398,
+            "Prediction_Time": 0.02091240882873535,
+            "Reason": "Excellent separation. Very fast training. Non-linear decision boundaries."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Hard Voting",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": NaN,
+            "Training_Time": 9.9304838180542,
+            "Prediction_Time": 0.03121328353881836,
+            "Reason": "Excellent separation. Heavier computation. Majority vote across top individual models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Bagging",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": 0.9995110024449878,
+            "Training_Time": 7.825135946273804,
+            "Prediction_Time": 0.6628143787384033,
+            "Reason": "Excellent separation. Heavier computation. Variance reduction via bootstrap aggregation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "AdaBoost",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": 0.9995110024449877,
+            "Training_Time": 15.448636770248413,
+            "Prediction_Time": 0.2880234718322754,
+            "Reason": "Excellent separation. Heavier computation. Iterative boosting of weak learners."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Stacking",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": 0.9985330073349633,
+            "Training_Time": 56.7977180480957,
+            "Prediction_Time": 0.15149736404418945,
+            "Reason": "Excellent separation. Heavier computation. Meta-learner combines diverse base models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Soft Voting",
+            "Accuracy": 0.9952267303102625,
+            "Precision": 0.9952499578999936,
+            "Recall": 0.9952267303102625,
+            "Weighted_F1": 0.99496736972143,
+            "ROC_AUC": 1.0,
+            "Training_Time": 18.772260904312134,
+            "Prediction_Time": 0.04444622993469238,
+            "Reason": "Excellent separation. Heavier computation. Probability-weighted vote across top models."
+        },
+        {
+            "Type": "Individual",
+            "Model": "XGBoost",
+            "Accuracy": 0.9928400954653938,
+            "Precision": 0.9925865559371585,
+            "Recall": 0.9928400954653938,
+            "Weighted_F1": 0.992656048051099,
+            "ROC_AUC": 0.9992665036674816,
+            "Training_Time": 4.650953769683838,
+            "Prediction_Time": 0.25594377517700195,
+            "Reason": "Excellent separation. Heavier computation. Gradient boosting with strong regularisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Extra Trees",
+            "Accuracy": 0.9928400954653938,
+            "Precision": 0.9925865559371585,
+            "Recall": 0.9928400954653938,
+            "Weighted_F1": 0.992656048051099,
+            "ROC_AUC": 0.9981662591687042,
+            "Training_Time": 3.3566370010375977,
+            "Prediction_Time": 0.09327816963195801,
+            "Reason": "Excellent separation. Heavier computation. Randomised splits \u2014 fast ensemble."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Random Forest",
+            "Accuracy": 0.9904534606205251,
+            "Precision": 0.9898916432939044,
+            "Recall": 0.9904534606205251,
+            "Weighted_F1": 0.9899347394428598,
+            "ROC_AUC": 0.9904645476772617,
+            "Training_Time": 4.782502889633179,
+            "Prediction_Time": 0.1018838882446289,
+            "Reason": "Excellent separation. Heavier computation. Ensemble bagging \u2014 reduced overfitting."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.9737470167064439,
+            "Precision": 0.9874985793840209,
+            "Recall": 0.9737470167064439,
+            "Weighted_F1": 0.978225880387017,
+            "ROC_AUC": 0.9997555012224939,
+            "Training_Time": 0.34532999992370605,
+            "Prediction_Time": 0.13530230522155762,
+            "Reason": "Excellent separation. Very fast training. Linear boundary. Good generalisation."
+        },
+        {
+            "Type": "Individual",
+            "Model": "Support Vector Machine",
+            "Accuracy": 0.02386634844868735,
+            "Precision": 0.000569602588274161,
+            "Recall": 0.02386634844868735,
+            "Weighted_F1": 0.0011126502773280817,
+            "ROC_AUC": 0.9136919315403423,
+            "Training_Time": 60.09248399734497,
+            "Prediction_Time": 1.6271138191223145,
+            "Reason": "Scope for improvement. Heavier computation. Max-margin classifier with RBF kernel."
+        }
+    ],
+    "ensemble_combinations": {
+        "Hard Voting": {
+            "Combination": [
+                "Gradient Boosting",
+                "Decision Tree"
+            ]
+        },
+        "Soft Voting": {
+            "Combination": [
+                "Gradient Boosting",
+                "HistGradientBoosting",
+                "Decision Tree"
+            ]
+        },
+        "Bagging": {
+            "Combination": [
+                "Decision Tree \u00d7 200 bootstrap samples"
+            ]
+        },
+        "AdaBoost": {
+            "Combination": [
+                "Weak Decision Tree (depth=2) \u00d7 200"
+            ]
+        },
+        "Stacking": {
+            "Combination": [
+                "Random Forest",
+                "Extra Trees",
+                "Gradient Boosting",
+                "Meta: Logistic Regression"
+            ]
+        }
+    },
+    "best_individual_model": "Gradient Boosting",
+    "best_ensemble_model": "Hard Voting",
+    "final_winner": "Gradient Boosting",
+    "winner_type": "Individual Model",
+    "label_map": {
+        "0.0": "Normal",
+        "1.0": "Malicious"
+    },
+    "label_map_inv": {
+        "Normal": "0.0",
+        "Malicious": "1.0"
+    },
+    "target_column": "share_cat_Service_Provider",
+    "target_classes": [
+        {
+            "encoded": 0,
+            "raw": "0.0",
+            "display": "Normal"
+        },
+        {
+            "encoded": 1,
+            "raw": "1.0",
+            "display": "Malicious"
+        }
+    ],
+    "anomaly_detection": {
+        "method": "IsolationForest",
+        "status": "completed",
+        "numeric_columns_used": [
+            "n_calls",
+            "n_active_days",
+            "calls_per_active_day",
+            "total_dur_sec",
+            "median_dur_sec",
+            "p90_dur_sec",
+            "max_dur_sec",
+            "long_call_share",
+            "recency_days",
+            "span_days",
+            "gap_mean_days",
+            "gap_p90_days",
+            "gap_max_days",
+            "share_business_hours",
+            "share_evening",
+            "share_late_night",
+            "share_early_morning",
+            "share_open_day",
+            "share_closed_day",
+            "share_cat_Unknown",
+            "share_cat_Family",
+            "share_cat_Supplier",
+            "share_cat_Important_Contacts"
+        ],
+        "contamination": 0.05,
+        "summary": {
+            "total_records": 2091,
+            "anomalies": 105,
+            "normal": 1986,
+            "anomaly_rate_pct": 5.02
+        },
+        "top_attack": "Normal",
+        "risk_breakdown": {
+            "Critical": 33,
+            "High": 72,
+            "Medium": 0,
+            "Low": 0
+        },
+        "score_stats": {
+            "isolation_score_min": -0.11228805344763093,
+            "isolation_score_max": 0.2301275136610706,
+            "isolation_score_mean": 0.1367164743707371,
+            "threat_score_mean": 77.53552380952381,
+            "confidence_mean": 15.36790476190476
+        },
+        "top_features": [
+            {
+                "feature": "share_cat_Family",
+                "contribution_pct": 12.0
+            },
+            {
+                "feature": "max_dur_sec",
+                "contribution_pct": 11.4
+            },
+            {
+                "feature": "share_cat_Unknown",
+                "contribution_pct": 11.0
+            },
+            {
+                "feature": "total_dur_sec",
+                "contribution_pct": 10.8
+            },
+            {
+                "feature": "p90_dur_sec",
+                "contribution_pct": 9.9
+            },
+            {
+                "feature": "share_open_day",
+                "contribution_pct": 9.8
+            },
+            {
+                "feature": "share_closed_day",
+                "contribution_pct": 9.8
+            },
+            {
+                "feature": "n_calls",
+                "contribution_pct": 8.6
+            },
+            {
+                "feature": "share_business_hours",
+                "contribution_pct": 8.5
+            },
+            {
+                "feature": "long_call_share",
+                "contribution_pct": 8.4
+            }
+        ],
+        "anomalies_by_target_class": [
+            {
+                "attack_class": "Malicious",
+                "anomalies": 6,
+                "total": 51,
+                "pct": 11.76
+            },
+            {
+                "attack_class": "Normal",
+                "anomalies": 99,
+                "total": 2040,
+                "pct": 4.85
+            }
+        ],
+        "records": [
+            {
+                "record_id": 19,
+                "prediction": "Normal",
+                "isolation_score": -0.0097,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 5.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 2.5,
+                "total_dur_sec": 471.0,
+                "median_dur_sec": 83.0,
+                "p90_dur_sec": 147.8,
+                "max_dur_sec": 159.0,
+                "long_call_share": 0.0,
+                "recency_days": 198.0375,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 44,
+                "prediction": "Malicious",
+                "isolation_score": -0.0795,
+                "threat_score": 90.4,
+                "risk_level": "Critical",
+                "confidence": 34.6,
+                "reasons": [
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "share_early_morning: High (3.1\u03c3)",
+                    "share_open_day: Low (3.07\u03c3)",
+                    "share_closed_day: High (3.07\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 5.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 2.5,
+                "total_dur_sec": 605.0,
+                "median_dur_sec": 15.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 342.0,
+                "long_call_share": 0.2,
+                "recency_days": 464.2117,
+                "span_days": 3.3163
+            },
+            {
+                "record_id": 51,
+                "prediction": "Normal",
+                "isolation_score": -0.0796,
+                "threat_score": 90.5,
+                "risk_level": "Critical",
+                "confidence": 34.6,
+                "reasons": [
+                    "share_late_night: High (6.64\u03c3)",
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 615.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 445.9344,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 83,
+                "prediction": "Normal",
+                "isolation_score": -0.0692,
+                "threat_score": 87.4,
+                "risk_level": "Critical",
+                "confidence": 30.1,
+                "reasons": [
+                    "share_cat_Important_Contacts: High (18.64\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.5625,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 18.0,
+                "p90_dur_sec": 71.8,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0044,
+                "recency_days": 61.3759,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 131,
+                "prediction": "Normal",
+                "isolation_score": -0.0831,
+                "threat_score": 91.5,
+                "risk_level": "Critical",
+                "confidence": 36.1,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "calls_per_active_day: High (2.18\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.9376,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 12.0,
+                "p90_dur_sec": 160.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0354,
+                "recency_days": 0.0293,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 156,
+                "prediction": "Normal",
+                "isolation_score": -0.0425,
+                "threat_score": 79.6,
+                "risk_level": "High",
+                "confidence": 18.4,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 32.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.2982,
+                "recency_days": 571.366,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 168,
+                "prediction": "Normal",
+                "isolation_score": -0.0552,
+                "threat_score": 83.3,
+                "risk_level": "Critical",
+                "confidence": 24.0,
+                "reasons": [
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 52.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.175,
+                "recency_days": 93.8837,
+                "span_days": 69.0906
+            },
+            {
+                "record_id": 176,
+                "prediction": "Normal",
+                "isolation_score": -0.0062,
+                "threat_score": 69.0,
+                "risk_level": "High",
+                "confidence": 2.7,
+                "reasons": [
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "long_call_share: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.6667,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.4375,
+                "recency_days": 962.022,
+                "span_days": 29.4313
+            },
+            {
+                "record_id": 192,
+                "prediction": "Normal",
+                "isolation_score": -0.0244,
+                "threat_score": 74.3,
+                "risk_level": "High",
+                "confidence": 10.6,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 429.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 775.1115,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 198,
+                "prediction": "Normal",
+                "isolation_score": -0.0844,
+                "threat_score": 91.9,
+                "risk_level": "Critical",
+                "confidence": 36.7,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "share_evening: High (2.25\u03c3)",
+                    "span_days: High (1.79\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 7.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 307.0,
+                "median_dur_sec": 50.0,
+                "p90_dur_sec": 61.0,
+                "max_dur_sec": 64.0,
+                "long_call_share": 0.0,
+                "recency_days": 278.1809,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 224,
+                "prediction": "Normal",
+                "isolation_score": -0.008,
+                "threat_score": 69.5,
+                "risk_level": "High",
+                "confidence": 3.5,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 338.0,
+                "median_dur_sec": 90.0,
+                "p90_dur_sec": 204.4,
+                "max_dur_sec": 233.0,
+                "long_call_share": 0.0,
+                "recency_days": 73.279,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 231,
+                "prediction": "Normal",
+                "isolation_score": -0.0222,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 9.7,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 384.0147,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 241,
+                "prediction": "Normal",
+                "isolation_score": -0.0384,
+                "threat_score": 78.4,
+                "risk_level": "High",
+                "confidence": 16.7,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "max_dur_sec: High (2.07\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.3333,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 32.5,
+                "p90_dur_sec": 69.5,
+                "max_dur_sec": 339.0,
+                "long_call_share": 0.0179,
+                "recency_days": 59.2075,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 271,
+                "prediction": "Normal",
+                "isolation_score": -0.0643,
+                "threat_score": 86.0,
+                "risk_level": "Critical",
+                "confidence": 27.9,
+                "reasons": [
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 426.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 187.4395,
+                "span_days": 82.5452
+            },
+            {
+                "record_id": 279,
+                "prediction": "Normal",
+                "isolation_score": -0.0011,
+                "threat_score": 67.5,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "share_early_morning: High (3.22\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.4909,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 43.0,
+                "p90_dur_sec": 107.6,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0244,
+                "recency_days": 95.2259,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 283,
+                "prediction": "Normal",
+                "isolation_score": -0.0023,
+                "threat_score": 67.9,
+                "risk_level": "High",
+                "confidence": 1.0,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 3.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 104.4178,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 295,
+                "prediction": "Normal",
+                "isolation_score": -0.0246,
+                "threat_score": 74.4,
+                "risk_level": "High",
+                "confidence": 10.7,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 295.9934,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 296,
+                "prediction": "Normal",
+                "isolation_score": -0.0476,
+                "threat_score": 81.1,
+                "risk_level": "Critical",
+                "confidence": 20.7,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.1122,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 10.0,
+                "p90_dur_sec": 161.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0435,
+                "recency_days": 0.4574,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 332,
+                "prediction": "Normal",
+                "isolation_score": -0.0295,
+                "threat_score": 75.8,
+                "risk_level": "High",
+                "confidence": 12.8,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.16\u03c3)",
+                    "median_dur_sec: High (1.91\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.5,
+                "total_dur_sec": 507.0,
+                "median_dur_sec": 155.0,
+                "p90_dur_sec": 268.6,
+                "max_dur_sec": 297.0,
+                "long_call_share": 0.0,
+                "recency_days": 602.3923,
+                "span_days": 35.0784
+            },
+            {
+                "record_id": 350,
+                "prediction": "Normal",
+                "isolation_score": -0.0316,
+                "threat_score": 76.4,
+                "risk_level": "High",
+                "confidence": 13.7,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.2,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 73.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.2626,
+                "recency_days": 616.2546,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 356,
+                "prediction": "Normal",
+                "isolation_score": -0.0234,
+                "threat_score": 74.0,
+                "risk_level": "High",
+                "confidence": 10.2,
+                "reasons": [
+                    "share_early_morning: High (8.04\u03c3)",
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "n_calls: Low (0.74\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 31.0,
+                "median_dur_sec": 31.0,
+                "p90_dur_sec": 31.0,
+                "max_dur_sec": 31.0,
+                "long_call_share": 0.0,
+                "recency_days": 355.5601,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 357,
+                "prediction": "Normal",
+                "isolation_score": -0.0732,
+                "threat_score": 88.6,
+                "risk_level": "Critical",
+                "confidence": 31.8,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.304,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 32.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1832,
+                "recency_days": 158.6001,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 367,
+                "prediction": "Malicious",
+                "isolation_score": -0.0168,
+                "threat_score": 72.1,
+                "risk_level": "High",
+                "confidence": 7.3,
+                "reasons": [
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "calls_per_active_day: High (2.77\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 3.3333,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.4,
+                "recency_days": 834.1591,
+                "span_days": 8.1443
+            },
+            {
+                "record_id": 381,
+                "prediction": "Normal",
+                "isolation_score": -0.0157,
+                "threat_score": 71.8,
+                "risk_level": "High",
+                "confidence": 6.8,
+                "reasons": [
+                    "share_early_morning: High (5.29\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "share_business_hours: Low (2.15\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 136.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 871.5355,
+                "span_days": 0.6178
+            },
+            {
+                "record_id": 382,
+                "prediction": "Normal",
+                "isolation_score": -0.0249,
+                "threat_score": 74.5,
+                "risk_level": "High",
+                "confidence": 10.8,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 479.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 278.1799,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 424,
+                "prediction": "Normal",
+                "isolation_score": -0.0415,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 18.1,
+                "reasons": [
+                    "share_open_day: Low (3.44\u03c3)",
+                    "share_closed_day: High (3.44\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (1.82\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 591.0,
+                "median_dur_sec": 32.0,
+                "p90_dur_sec": 169.0,
+                "max_dur_sec": 237.0,
+                "long_call_share": 0.0,
+                "recency_days": 839.3004,
+                "span_days": 83.1538
+            },
+            {
+                "record_id": 444,
+                "prediction": "Normal",
+                "isolation_score": -0.0682,
+                "threat_score": 87.1,
+                "risk_level": "Critical",
+                "confidence": 29.6,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9839,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 75.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.2385,
+                "recency_days": 63.2533,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 478,
+                "prediction": "Normal",
+                "isolation_score": -0.1123,
+                "threat_score": 100.0,
+                "risk_level": "Critical",
+                "confidence": 48.8,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 887.0842,
+                "span_days": 0.0069
+            },
+            {
+                "record_id": 480,
+                "prediction": "Normal",
+                "isolation_score": -0.005,
+                "threat_score": 68.7,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "n_calls: Low (0.74\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 33.0,
+                "median_dur_sec": 33.0,
+                "p90_dur_sec": 33.0,
+                "max_dur_sec": 33.0,
+                "long_call_share": 0.0,
+                "recency_days": 579.07,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 513,
+                "prediction": "Normal",
+                "isolation_score": -0.0509,
+                "threat_score": 82.1,
+                "risk_level": "Critical",
+                "confidence": 22.1,
+                "reasons": [
+                    "share_business_hours: Low (2.38\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "n_active_days: High (1.81\u03c3)",
+                    "share_evening: High (1.72\u03c3)",
+                    "recency_days: High (1.58\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.8333,
+                "total_dur_sec": 340.0,
+                "median_dur_sec": 5.0,
+                "p90_dur_sec": 73.0,
+                "max_dur_sec": 218.0,
+                "long_call_share": 0.0,
+                "recency_days": 942.0525,
+                "span_days": 39.0682
+            },
+            {
+                "record_id": 521,
+                "prediction": "Normal",
+                "isolation_score": -0.0421,
+                "threat_score": 79.5,
+                "risk_level": "High",
+                "confidence": 18.3,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "calls_per_active_day: High (2.27\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 3.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 20.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 621.2208,
+                "span_days": 0.0007
+            },
+            {
+                "record_id": 551,
+                "prediction": "Normal",
+                "isolation_score": -0.0039,
+                "threat_score": 68.3,
+                "risk_level": "High",
+                "confidence": 1.7,
+                "reasons": [
+                    "share_evening: High (2.68\u03c3)",
+                    "share_business_hours: Low (2.15\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 103.0,
+                "median_dur_sec": 35.0,
+                "p90_dur_sec": 35.8,
+                "max_dur_sec": 36.0,
+                "long_call_share": 0.0,
+                "recency_days": 460.4169,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 554,
+                "prediction": "Normal",
+                "isolation_score": -0.0688,
+                "threat_score": 87.3,
+                "risk_level": "Critical",
+                "confidence": 29.9,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (3.36\u03c3)",
+                    "share_early_morning: High (2.55\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 3.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.6667,
+                "recency_days": 467.4847,
+                "span_days": 0.0413
+            },
+            {
+                "record_id": 566,
+                "prediction": "Normal",
+                "isolation_score": -0.0284,
+                "threat_score": 75.5,
+                "risk_level": "High",
+                "confidence": 12.3,
+                "reasons": [
+                    "share_late_night: High (4.39\u03c3)",
+                    "share_open_day: Low (2.21\u03c3)",
+                    "share_closed_day: High (2.21\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.8,
+                "total_dur_sec": 304.0,
+                "median_dur_sec": 20.0,
+                "p90_dur_sec": 87.0,
+                "max_dur_sec": 103.0,
+                "long_call_share": 0.0,
+                "recency_days": 740.1731,
+                "span_days": 11.2548
+            },
+            {
+                "record_id": 597,
+                "prediction": "Normal",
+                "isolation_score": -0.0896,
+                "threat_score": 93.4,
+                "risk_level": "Critical",
+                "confidence": 38.9,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 28.0,
+                "p90_dur_sec": 112.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0145,
+                "recency_days": 59.3302,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 601,
+                "prediction": "Normal",
+                "isolation_score": -0.0494,
+                "threat_score": 81.6,
+                "risk_level": "Critical",
+                "confidence": 21.4,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.2424,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 67.5,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1486,
+                "recency_days": 152.197,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 604,
+                "prediction": "Normal",
+                "isolation_score": -0.0572,
+                "threat_score": 83.9,
+                "risk_level": "Critical",
+                "confidence": 24.9,
+                "reasons": [
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.3333,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 47.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1429,
+                "recency_days": 929.1411,
+                "span_days": 12.1628
+            },
+            {
+                "record_id": 618,
+                "prediction": "Normal",
+                "isolation_score": -0.0132,
+                "threat_score": 71.1,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "share_evening: High (2.38\u03c3)",
+                    "share_closed_day: High (1.96\u03c3)",
+                    "share_open_day: Low (1.96\u03c3)",
+                    "share_business_hours: Low (1.89\u03c3)",
+                    "span_days: High (1.79\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 5.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.6667,
+                "total_dur_sec": 79.0,
+                "median_dur_sec": 7.0,
+                "p90_dur_sec": 35.8,
+                "max_dur_sec": 45.0,
+                "long_call_share": 0.0,
+                "recency_days": 111.9966,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 632,
+                "prediction": "Normal",
+                "isolation_score": -0.059,
+                "threat_score": 84.4,
+                "risk_level": "Critical",
+                "confidence": 25.6,
+                "reasons": [
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 24.5,
+                "p90_dur_sec": 157.2,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0524,
+                "recency_days": 701.1054,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 642,
+                "prediction": "Normal",
+                "isolation_score": -0.0306,
+                "threat_score": 76.2,
+                "risk_level": "High",
+                "confidence": 13.3,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 105.0121,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 669,
+                "prediction": "Normal",
+                "isolation_score": -0.0404,
+                "threat_score": 79.0,
+                "risk_level": "High",
+                "confidence": 17.5,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 613.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 768.3405,
+                "span_days": 0.0024
+            },
+            {
+                "record_id": 679,
+                "prediction": "Normal",
+                "isolation_score": -0.0094,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 4.1,
+                "reasons": [
+                    "share_late_night: High (4.39\u03c3)",
+                    "long_call_share: High (3.36\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.2857,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.6667,
+                "recency_days": 286.4163,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 683,
+                "prediction": "Normal",
+                "isolation_score": -0.005,
+                "threat_score": 68.7,
+                "risk_level": "High",
+                "confidence": 2.1,
+                "reasons": [
+                    "share_late_night: High (3.26\u03c3)",
+                    "n_active_days: High (1.81\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 99.0,
+                "median_dur_sec": 27.5,
+                "p90_dur_sec": 39.8,
+                "max_dur_sec": 41.0,
+                "long_call_share": 0.0,
+                "recency_days": 746.498,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 699,
+                "prediction": "Normal",
+                "isolation_score": -0.0175,
+                "threat_score": 72.3,
+                "risk_level": "High",
+                "confidence": 7.6,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "share_open_day: Low (2.12\u03c3)",
+                    "share_closed_day: High (2.12\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 7.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.75,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 4.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1429,
+                "recency_days": 99.9975,
+                "span_days": 18.2064
+            },
+            {
+                "record_id": 718,
+                "prediction": "Normal",
+                "isolation_score": -0.0046,
+                "threat_score": 68.5,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.03\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_calls: High (1.92\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 114.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 335.0,
+                "long_call_share": 0.25,
+                "recency_days": 301.2175,
+                "span_days": 0.3884
+            },
+            {
+                "record_id": 767,
+                "prediction": "Normal",
+                "isolation_score": -0.0235,
+                "threat_score": 74.1,
+                "risk_level": "High",
+                "confidence": 10.2,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 96.0,
+                "p90_dur_sec": 172.8,
+                "max_dur_sec": 244.0,
+                "long_call_share": 0.0,
+                "recency_days": 225.482,
+                "span_days": 26.9756
+            },
+            {
+                "record_id": 809,
+                "prediction": "Normal",
+                "isolation_score": -0.0003,
+                "threat_score": 67.3,
+                "risk_level": "High",
+                "confidence": 0.1,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "share_late_night: High (2.13\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 6.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.2,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 22.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1667,
+                "recency_days": 654.2454,
+                "span_days": 67.1863
+            },
+            {
+                "record_id": 845,
+                "prediction": "Normal",
+                "isolation_score": -0.0073,
+                "threat_score": 69.3,
+                "risk_level": "High",
+                "confidence": 3.1,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 6.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.2,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 269.2889,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 846,
+                "prediction": "Normal",
+                "isolation_score": -0.0189,
+                "threat_score": 72.7,
+                "risk_level": "High",
+                "confidence": 8.2,
+                "reasons": [
+                    "long_call_share: High (3.0\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.6,
+                "recency_days": 800.5176,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 875,
+                "prediction": "Normal",
+                "isolation_score": -0.0059,
+                "threat_score": 68.9,
+                "risk_level": "High",
+                "confidence": 2.6,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 351.0,
+                "median_dur_sec": 101.0,
+                "p90_dur_sec": 214.6,
+                "max_dur_sec": 243.0,
+                "long_call_share": 0.0,
+                "recency_days": 59.4683,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 883,
+                "prediction": "Malicious",
+                "isolation_score": -0.1009,
+                "threat_score": 96.7,
+                "risk_level": "Critical",
+                "confidence": 43.9,
+                "reasons": [
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "long_call_share: High (3.15\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "share_late_night: High (2.2\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.6286,
+                "recency_days": 695.3033,
+                "span_days": 1.7138
+            },
+            {
+                "record_id": 892,
+                "prediction": "Normal",
+                "isolation_score": -0.0275,
+                "threat_score": 75.2,
+                "risk_level": "High",
+                "confidence": 11.9,
+                "reasons": [
+                    "share_cat_Important_Contacts: High (18.64\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9412,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 115.5,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 0.0,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 926,
+                "prediction": "Normal",
+                "isolation_score": -0.0189,
+                "threat_score": 72.7,
+                "risk_level": "High",
+                "confidence": 8.2,
+                "reasons": [
+                    "long_call_share: High (2.55\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5185,
+                "recency_days": 83.3682,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 928,
+                "prediction": "Normal",
+                "isolation_score": -0.0739,
+                "threat_score": 88.8,
+                "risk_level": "Critical",
+                "confidence": 32.1,
+                "reasons": [
+                    "share_cat_Important_Contacts: High (18.64\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.7812,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 20.0,
+                "p90_dur_sec": 65.6,
+                "max_dur_sec": 164.0,
+                "long_call_share": 0.0,
+                "recency_days": 493.4539,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 944,
+                "prediction": "Normal",
+                "isolation_score": -0.0382,
+                "threat_score": 78.4,
+                "risk_level": "High",
+                "confidence": 16.6,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.2581,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 18.0,
+                "p90_dur_sec": 250.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0769,
+                "recency_days": 6.3344,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 946,
+                "prediction": "Normal",
+                "isolation_score": -0.001,
+                "threat_score": 67.5,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 45.0,
+                "p90_dur_sec": 152.6,
+                "max_dur_sec": 288.0,
+                "long_call_share": 0.0,
+                "recency_days": 582.0212,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 975,
+                "prediction": "Normal",
+                "isolation_score": -0.105,
+                "threat_score": 97.9,
+                "risk_level": "Critical",
+                "confidence": 45.6,
+                "reasons": [
+                    "share_early_morning: High (7.01\u03c3)",
+                    "share_open_day: Low (3.91\u03c3)",
+                    "share_closed_day: High (3.91\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "share_business_hours: Low (2.94\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 252.0,
+                "median_dur_sec": 13.5,
+                "p90_dur_sec": 73.0,
+                "max_dur_sec": 73.0,
+                "long_call_share": 0.0,
+                "recency_days": 918.1246,
+                "span_days": 46.4436
+            },
+            {
+                "record_id": 996,
+                "prediction": "Normal",
+                "isolation_score": -0.0324,
+                "threat_score": 76.7,
+                "risk_level": "High",
+                "confidence": 14.1,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "recency_days: Low (1.24\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 80.0,
+                "median_dur_sec": 80.0,
+                "p90_dur_sec": 80.0,
+                "max_dur_sec": 80.0,
+                "long_call_share": 0.0,
+                "recency_days": 96.0389,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1002,
+                "prediction": "Normal",
+                "isolation_score": -0.0224,
+                "threat_score": 73.7,
+                "risk_level": "High",
+                "confidence": 9.7,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "recency_days: High (1.65\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 5.0,
+                "median_dur_sec": 5.0,
+                "p90_dur_sec": 5.0,
+                "max_dur_sec": 5.0,
+                "long_call_share": 0.0,
+                "recency_days": 964.0719,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1003,
+                "prediction": "Normal",
+                "isolation_score": -0.0198,
+                "threat_score": 73.0,
+                "risk_level": "High",
+                "confidence": 8.6,
+                "reasons": [
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 18.0,
+                "p90_dur_sec": 179.2,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0308,
+                "recency_days": 824.1169,
+                "span_days": 37.2453
+            },
+            {
+                "record_id": 1004,
+                "prediction": "Normal",
+                "isolation_score": -0.0492,
+                "threat_score": 81.6,
+                "risk_level": "Critical",
+                "confidence": 21.4,
+                "reasons": [
+                    "share_late_night: High (6.64\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 681.9369,
+                "span_days": 0.0835
+            },
+            {
+                "record_id": 1029,
+                "prediction": "Normal",
+                "isolation_score": -0.0011,
+                "threat_score": 67.5,
+                "risk_level": "High",
+                "confidence": 0.5,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "share_late_night: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9091,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 48.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1429,
+                "recency_days": 187.439,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1073,
+                "prediction": "Normal",
+                "isolation_score": -0.0586,
+                "threat_score": 84.3,
+                "risk_level": "Critical",
+                "confidence": 25.5,
+                "reasons": [
+                    "share_early_morning: High (5.98\u03c3)",
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "share_business_hours: Low (2.46\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 253.0,
+                "median_dur_sec": 73.0,
+                "p90_dur_sec": 85.0,
+                "max_dur_sec": 88.0,
+                "long_call_share": 0.0,
+                "recency_days": 922.3739,
+                "span_days": 0.1571
+            },
+            {
+                "record_id": 1081,
+                "prediction": "Normal",
+                "isolation_score": -0.0374,
+                "threat_score": 78.1,
+                "risk_level": "High",
+                "confidence": 16.3,
+                "reasons": [
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "share_closed_day: High (1.96\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 57.0,
+                "p90_dur_sec": 224.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0667,
+                "recency_days": 809.3739,
+                "span_days": 3.7959
+            },
+            {
+                "record_id": 1082,
+                "prediction": "Normal",
+                "isolation_score": -0.003,
+                "threat_score": 68.1,
+                "risk_level": "High",
+                "confidence": 1.3,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.3333,
+                "total_dur_sec": 479.0,
+                "median_dur_sec": 110.5,
+                "p90_dur_sec": 213.2,
+                "max_dur_sec": 242.0,
+                "long_call_share": 0.0,
+                "recency_days": 337.3552,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1083,
+                "prediction": "Malicious",
+                "isolation_score": -0.0238,
+                "threat_score": 74.2,
+                "risk_level": "High",
+                "confidence": 10.3,
+                "reasons": [
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "share_late_night: High (3.26\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.25,
+                "recency_days": 447.8841,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1095,
+                "prediction": "Normal",
+                "isolation_score": -0.0135,
+                "threat_score": 71.1,
+                "risk_level": "High",
+                "confidence": 5.8,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 489.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 896.3866,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1126,
+                "prediction": "Normal",
+                "isolation_score": -0.0328,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 14.2,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.4565,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 68.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1493,
+                "recency_days": 3.4546,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1151,
+                "prediction": "Normal",
+                "isolation_score": -0.0193,
+                "threat_score": 72.8,
+                "risk_level": "High",
+                "confidence": 8.4,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "share_closed_day: High (2.03\u03c3)",
+                    "share_open_day: Low (2.03\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.2143,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 37.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1176,
+                "recency_days": 5.4833,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1168,
+                "prediction": "Normal",
+                "isolation_score": -0.024,
+                "threat_score": 74.2,
+                "risk_level": "High",
+                "confidence": 10.4,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.3389,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 40.0,
+                "p90_dur_sec": 103.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0048,
+                "recency_days": 2.3178,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1181,
+                "prediction": "Normal",
+                "isolation_score": -0.0269,
+                "threat_score": 75.0,
+                "risk_level": "High",
+                "confidence": 11.7,
+                "reasons": [
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "share_early_morning: High (1.87\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 132.5,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.25,
+                "recency_days": 859.2284,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1213,
+                "prediction": "Malicious",
+                "isolation_score": -0.0508,
+                "threat_score": 82.0,
+                "risk_level": "Critical",
+                "confidence": 22.1,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 693.9737,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1327,
+                "prediction": "Normal",
+                "isolation_score": -0.0473,
+                "threat_score": 81.0,
+                "risk_level": "Critical",
+                "confidence": 20.6,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.0909,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 50.0,
+                "p90_dur_sec": 205.6,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0435,
+                "recency_days": 59.1626,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1350,
+                "prediction": "Normal",
+                "isolation_score": -0.005,
+                "threat_score": 68.7,
+                "risk_level": "High",
+                "confidence": 2.2,
+                "reasons": [
+                    "share_evening: High (2.68\u03c3)",
+                    "share_business_hours: Low (2.15\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)",
+                    "gap_p90_days: High (1.71\u03c3)",
+                    "share_open_day: Low (1.59\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 90.0,
+                "median_dur_sec": 36.0,
+                "p90_dur_sec": 45.6,
+                "max_dur_sec": 48.0,
+                "long_call_share": 0.0,
+                "recency_days": 153.2032,
+                "span_days": 79.8321
+            },
+            {
+                "record_id": 1352,
+                "prediction": "Normal",
+                "isolation_score": -0.0094,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 4.1,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "p90_dur_sec: Low (0.98\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 8.0,
+                "median_dur_sec": 8.0,
+                "p90_dur_sec": 8.0,
+                "max_dur_sec": 8.0,
+                "long_call_share": 0.0,
+                "recency_days": 642.0549,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1362,
+                "prediction": "Normal",
+                "isolation_score": -0.0651,
+                "threat_score": 86.2,
+                "risk_level": "Critical",
+                "confidence": 28.3,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9945,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 68.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.2853,
+                "recency_days": 4.1421,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1385,
+                "prediction": "Normal",
+                "isolation_score": -0.0042,
+                "threat_score": 68.5,
+                "risk_level": "High",
+                "confidence": 1.8,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.973,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 49.0,
+                "p90_dur_sec": 127.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0034,
+                "recency_days": 2.45,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1386,
+                "prediction": "Normal",
+                "isolation_score": -0.0515,
+                "threat_score": 82.2,
+                "risk_level": "Critical",
+                "confidence": 22.4,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.8824,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 37.5,
+                "p90_dur_sec": 206.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0625,
+                "recency_days": 152.225,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1401,
+                "prediction": "Normal",
+                "isolation_score": -0.0054,
+                "threat_score": 68.8,
+                "risk_level": "High",
+                "confidence": 2.4,
+                "reasons": [
+                    "share_evening: High (3.06\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "share_business_hours: Low (2.46\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 99.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.25,
+                "recency_days": 787.0786,
+                "span_days": 0.0931
+            },
+            {
+                "record_id": 1412,
+                "prediction": "Normal",
+                "isolation_score": -0.0337,
+                "threat_score": 77.0,
+                "risk_level": "High",
+                "confidence": 14.7,
+                "reasons": [
+                    "share_open_day: Low (3.07\u03c3)",
+                    "share_closed_day: High (3.07\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 5.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 321.0,
+                "long_call_share": 0.4,
+                "recency_days": 537.3875,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1429,
+                "prediction": "Normal",
+                "isolation_score": -0.0001,
+                "threat_score": 67.2,
+                "risk_level": "High",
+                "confidence": 0.1,
+                "reasons": [
+                    "share_late_night: High (2.21\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.9333,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 5.0,
+                "p90_dur_sec": 141.6,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.069,
+                "recency_days": 3.5255,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1543,
+                "prediction": "Normal",
+                "isolation_score": -0.0398,
+                "threat_score": 78.8,
+                "risk_level": "High",
+                "confidence": 17.3,
+                "reasons": [
+                    "share_early_morning: High (8.04\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 793.511,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 1574,
+                "prediction": "Normal",
+                "isolation_score": -0.0334,
+                "threat_score": 77.0,
+                "risk_level": "High",
+                "confidence": 14.5,
+                "reasons": [
+                    "share_cat_Important_Contacts: High (18.64\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.8491,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 4.5,
+                "p90_dur_sec": 186.2,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0408,
+                "recency_days": 82.1057,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1589,
+                "prediction": "Normal",
+                "isolation_score": -0.0293,
+                "threat_score": 75.8,
+                "risk_level": "High",
+                "confidence": 12.7,
+                "reasons": [
+                    "share_late_night: High (6.64\u03c3)",
+                    "share_business_hours: Low (2.46\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 4.0,
+                "n_active_days": 3.0,
+                "calls_per_active_day": 1.3333,
+                "total_dur_sec": 463.0,
+                "median_dur_sec": 122.5,
+                "p90_dur_sec": 147.4,
+                "max_dur_sec": 154.0,
+                "long_call_share": 0.0,
+                "recency_days": 159.0134,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1591,
+                "prediction": "Normal",
+                "isolation_score": -0.0888,
+                "threat_score": 93.2,
+                "risk_level": "Critical",
+                "confidence": 38.6,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.4882,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 48.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1113,
+                "recency_days": 4.2328,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1593,
+                "prediction": "Normal",
+                "isolation_score": -0.0671,
+                "threat_score": 86.8,
+                "risk_level": "Critical",
+                "confidence": 29.2,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.4625,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 32.0,
+                "p90_dur_sec": 223.5,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0714,
+                "recency_days": 1.0817,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1622,
+                "prediction": "Normal",
+                "isolation_score": -0.0749,
+                "threat_score": 89.1,
+                "risk_level": "Critical",
+                "confidence": 32.6,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.4094,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 76.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1838,
+                "recency_days": 0.1244,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1663,
+                "prediction": "Normal",
+                "isolation_score": -0.0327,
+                "threat_score": 76.8,
+                "risk_level": "High",
+                "confidence": 14.2,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.4706,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 33.5,
+                "p90_dur_sec": 174.5,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.07,
+                "recency_days": 87.4917,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1668,
+                "prediction": "Normal",
+                "isolation_score": -0.0605,
+                "threat_score": 84.9,
+                "risk_level": "Critical",
+                "confidence": 26.3,
+                "reasons": [
+                    "share_cat_Important_Contacts: High (18.64\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.4421,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 49.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.1752,
+                "recency_days": 0.0731,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1729,
+                "prediction": "Normal",
+                "isolation_score": -0.0295,
+                "threat_score": 75.8,
+                "risk_level": "High",
+                "confidence": 12.8,
+                "reasons": [
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 271.4371,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1755,
+                "prediction": "Normal",
+                "isolation_score": -0.0352,
+                "threat_score": 77.5,
+                "risk_level": "High",
+                "confidence": 15.3,
+                "reasons": [
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "long_call_share: High (2.45\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.5,
+                "recency_days": 797.1721,
+                "span_days": 83.305
+            },
+            {
+                "record_id": 1761,
+                "prediction": "Normal",
+                "isolation_score": -0.0079,
+                "threat_score": 69.5,
+                "risk_level": "High",
+                "confidence": 3.4,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.1538,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 144.5,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3214,
+                "recency_days": 224.2316,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1769,
+                "prediction": "Malicious",
+                "isolation_score": -0.0085,
+                "threat_score": 69.7,
+                "risk_level": "High",
+                "confidence": 3.7,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 738.4436,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1795,
+                "prediction": "Normal",
+                "isolation_score": -0.0046,
+                "threat_score": 68.5,
+                "risk_level": "High",
+                "confidence": 2.0,
+                "reasons": [
+                    "share_cat_Supplier: High (7.16\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.0556,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 29.0,
+                "p90_dur_sec": 94.0,
+                "max_dur_sec": 231.0,
+                "long_call_share": 0.0,
+                "recency_days": 67.3185,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1803,
+                "prediction": "Normal",
+                "isolation_score": -0.0402,
+                "threat_score": 79.0,
+                "risk_level": "High",
+                "confidence": 17.5,
+                "reasons": [
+                    "share_late_night: High (2.24\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "n_active_days: High (1.81\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.7746,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 5.0,
+                "p90_dur_sec": 178.0,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0556,
+                "recency_days": 6.3321,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1814,
+                "prediction": "Normal",
+                "isolation_score": -0.0097,
+                "threat_score": 70.0,
+                "risk_level": "High",
+                "confidence": 4.2,
+                "reasons": [
+                    "calls_per_active_day: High (2.36\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "p90_dur_sec: High (1.87\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.0588,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 40.5,
+                "p90_dur_sec": 243.9,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0769,
+                "recency_days": 763.0593,
+                "span_days": 46.1919
+            },
+            {
+                "record_id": 1834,
+                "prediction": "Normal",
+                "isolation_score": -0.0312,
+                "threat_score": 76.3,
+                "risk_level": "High",
+                "confidence": 13.6,
+                "reasons": [
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "share_evening: High (4.19\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)",
+                    "gap_mean_days: Low (1.14\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 43.0,
+                "median_dur_sec": 21.5,
+                "p90_dur_sec": 35.5,
+                "max_dur_sec": 39.0,
+                "long_call_share": 0.0,
+                "recency_days": 544.0569,
+                "span_days": 0.0028
+            },
+            {
+                "record_id": 1882,
+                "prediction": "Normal",
+                "isolation_score": -0.0678,
+                "threat_score": 87.0,
+                "risk_level": "Critical",
+                "confidence": 29.5,
+                "reasons": [
+                    "share_cat_Family: High (11.04\u03c3)",
+                    "share_cat_Unknown: Low (4.16\u03c3)",
+                    "calls_per_active_day: High (3.01\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "n_calls: High (2.11\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 3.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 36.0,
+                "p90_dur_sec": 121.2,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0063,
+                "recency_days": 59.1425,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1903,
+                "prediction": "Normal",
+                "isolation_score": -0.0131,
+                "threat_score": 71.0,
+                "risk_level": "High",
+                "confidence": 5.7,
+                "reasons": [
+                    "share_late_night: High (4.39\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)",
+                    "total_dur_sec: High (2.0\u03c3)",
+                    "gap_mean_days: High (1.73\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.5,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 73.0,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.3333,
+                "recency_days": 83.8478,
+                "span_days": 36.6211
+            },
+            {
+                "record_id": 1927,
+                "prediction": "Normal",
+                "isolation_score": -0.0085,
+                "threat_score": 69.7,
+                "risk_level": "High",
+                "confidence": 3.7,
+                "reasons": [
+                    "share_early_morning: High (2.55\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "share_business_hours: Low (2.15\u03c3)",
+                    "p90_dur_sec: High (1.99\u03c3)",
+                    "span_days: High (1.79\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 3.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.5,
+                "total_dur_sec": 580.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 254.4,
+                "max_dur_sec": 264.0,
+                "long_call_share": 0.0,
+                "recency_days": 744.0626,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1932,
+                "prediction": "Normal",
+                "isolation_score": -0.017,
+                "threat_score": 72.2,
+                "risk_level": "High",
+                "confidence": 7.4,
+                "reasons": [
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "share_evening: High (1.93\u03c3)",
+                    "span_days: High (1.79\u03c3)",
+                    "gap_max_days: High (1.76\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 99.0,
+                "median_dur_sec": 49.5,
+                "p90_dur_sec": 72.3,
+                "max_dur_sec": 78.0,
+                "long_call_share": 0.0,
+                "recency_days": 354.3536,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 1984,
+                "prediction": "Normal",
+                "isolation_score": -0.0415,
+                "threat_score": 79.3,
+                "risk_level": "High",
+                "confidence": 18.1,
+                "reasons": [
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_closed_day: High (2.52\u03c3)",
+                    "share_open_day: Low (2.52\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 2.0,
+                "n_active_days": 2.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 1.0,
+                "recency_days": 348.215,
+                "span_days": 90.9841
+            },
+            {
+                "record_id": 2004,
+                "prediction": "Normal",
+                "isolation_score": -0.1005,
+                "threat_score": 96.6,
+                "risk_level": "Critical",
+                "confidence": 43.7,
+                "reasons": [
+                    "share_early_morning: High (8.04\u03c3)",
+                    "share_open_day: Low (5.3\u03c3)",
+                    "share_closed_day: High (5.3\u03c3)",
+                    "long_call_share: High (5.18\u03c3)",
+                    "share_business_hours: Low (3.42\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 1.0,
+                "n_active_days": 1.0,
+                "calls_per_active_day": 1.0,
+                "total_dur_sec": 344.0,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 344.0,
+                "long_call_share": 1.0,
+                "recency_days": 467.568,
+                "span_days": 0.0
+            },
+            {
+                "record_id": 2025,
+                "prediction": "Normal",
+                "isolation_score": -0.0467,
+                "threat_score": 80.8,
+                "risk_level": "Critical",
+                "confidence": 20.3,
+                "reasons": [
+                    "share_open_day: Low (3.21\u03c3)",
+                    "share_closed_day: High (3.21\u03c3)",
+                    "n_calls: High (1.92\u03c3)",
+                    "n_active_days: High (1.81\u03c3)",
+                    "share_late_night: High (1.57\u03c3)"
+                ],
+                "recommendation": [
+                    "Block source IP immediately",
+                    "Inspect DNS / network traffic logs",
+                    "Review and tighten firewall rules",
+                    "Escalate to Tier-2 SOC analyst",
+                    "Enable rate limiting on affected endpoint"
+                ],
+                "n_calls": 8.0,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 2.0,
+                "total_dur_sec": 455.0,
+                "median_dur_sec": 12.0,
+                "p90_dur_sec": 176.1,
+                "max_dur_sec": 181.0,
+                "long_call_share": 0.0,
+                "recency_days": 747.1684,
+                "span_days": 5.8274
+            },
+            {
+                "record_id": 2029,
+                "prediction": "Normal",
+                "isolation_score": -0.0125,
+                "threat_score": 70.9,
+                "risk_level": "High",
+                "confidence": 5.5,
+                "reasons": [
+                    "share_evening: High (3.81\u03c3)",
+                    "share_business_hours: Low (3.1\u03c3)",
+                    "median_dur_sec: High (2.32\u03c3)",
+                    "p90_dur_sec: High (2.19\u03c3)",
+                    "max_dur_sec: High (2.15\u03c3)"
+                ],
+                "recommendation": [
+                    "Investigate user / device activity",
+                    "Monitor traffic for 24 hours",
+                    "Review authentication logs",
+                    "Alert network security team"
+                ],
+                "n_calls": 8.5,
+                "n_active_days": 3.5,
+                "calls_per_active_day": 1.7143,
+                "total_dur_sec": 630.5,
+                "median_dur_sec": 176.125,
+                "p90_dur_sec": 270.875,
+                "max_dur_sec": 348.0,
+                "long_call_share": 0.0833,
+                "recency_days": 77.0478,
+                "span_days": 90.9841
+            }
+        ],
+        "anomalies_report_file": "anomalies_report.csv"
+    },
+    "class_balancing": {
+        "method_used": "SMOTE",
+        "applied_to": "training fold only (test fold left untouched)"
+    }
+}
